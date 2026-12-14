@@ -69,8 +69,9 @@ Analysis entry points behind the text: `wheatgs_rules.py` (thresholds with evide
 * **GS-ready packs** (matrices, marker lists, phenotype tables, manifests, QC reports): distributed with the
   data release, not with this code. Each pack README and manifest state the source of every file.
 * **Benchmark ledger** (`results/m2/`): per-fit records behind Figs. 3–4 and Tables S4–S7.
-* **External panels**: D1 (Dryad `10.5061/dryad.vx0k6dk3p`, CC0 1.0), D2 (Zenodo `10.5281/zenodo.23162912`,
-  CC BY 4.0), and the Fig. S6 panels (cropGBM tutorial; EasyGeSe, Zenodo `10.5281/zenodo.15348871`).
+* **External panels**: D1 (Dryad `10.5061/dryad.vx0k6dk3p`, CC0 1.0) and D2 (Zenodo `10.5281/zenodo.23162912`,
+  CC BY 4.0); for Fig. S6, the maize panel comes from the Zenodo record accompanying the cropGBM study
+  (`10.5281/zenodo.5431934`) and the rice and soybean panels from EasyGeSe (Zenodo `10.5281/zenodo.15348871`).
 
 ## Paths
 
