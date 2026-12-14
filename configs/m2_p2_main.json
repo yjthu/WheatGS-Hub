@@ -1,0 +1,21 @@
+{
+ "stage": "P2 representative main experiment",
+ "tag": "p2",
+ "freeze": "docs/m2_p1_freeze.tsv",
+ "models": ["rrblup", "rkhs", "rf", "lightgbm", "dnngp", "menet"],
+ "schemes": ["fold_random", "fold_grouped", "fold_env"],
+ "k_per_token": 1,
+ "no_full_column_experiment": true,
+ "representative_units_expected": 802,
+ "min_train": 30,
+ "min_test": 10,
+ "marker_cap": 100000,
+ "marker_r2_preference": ["0.9", "0.3"],
+ "marker_set_policy": "docs/marker_set_policy.md",
+ "task_timeout_seconds": 900,
+ "solver": {
+  "exact_n": 3000,
+  "n_components": 1024
+ },
+ "notes": "Hyperparameters are frozen from P1-A (docs/m2_p1_freeze.tsv). No inner grid. RR-BLUP uses dual form with CG for n>3000; RKHS uses Nystroem above the same threshold. menet rows are labelled menet_minimal_single_env until the official two-stage adapter gate passes."
+}

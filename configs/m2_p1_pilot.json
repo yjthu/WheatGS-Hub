@@ -1,0 +1,119 @@
+{
+ "stage": "P1-A",
+ "created": "2026-11-06",
+ "seed": 20261106,
+ "packages": [
+  "OV-J1",
+  "T3_TCAP90K_HWWAMP",
+  "GP502_4K",
+  "Brazil_Panel",
+  "WW_AGRO_GWAS",
+  "T3_NSGCwheat9K_spring"
+ ],
+ "package_reasons": {
+  "OV-J1": "small f32 T3 panel, 5-fold, 7 env groups, P0 baseline",
+  "T3_TCAP90K_HWWAMP": "small int8 T3 panel, 5-fold, 40 env groups, many usable columns, P0 baseline",
+  "GP502_4K": "csv.gz matrix format, 5-fold, 3 env groups",
+  "Brazil_Panel": "f32 matrix, 5-fold, duplicate-genotype overrides and all-NA training-row caveats",
+  "WW_AGRO_GWAS": "f32 matrix, 10-fold small panel, 2 env groups",
+  "T3_NSGCwheat9K_spring": "large int8 T3 panel, 2147 rows, 33 env groups, duplicate-genotype overrides"
+ },
+ "topk": 3,
+ "models": [
+  "rrblup",
+  "rkhs",
+  "rf",
+  "lightgbm",
+  "dnngp",
+  "menet"
+ ],
+ "schemes": [
+  "fold_random",
+  "fold_grouped",
+  "fold_env"
+ ],
+ "inner_fraction": 0.25,
+ "min_inner_train": 20,
+ "min_inner_val": 5,
+ "min_train": 20,
+ "min_test": 5,
+ "representative_main_tasks_per_model": 2406,
+ "no_full_column_experiment": true,
+ "large_panel_p2_gate_n": 5000,
+ "hypergrid": {
+  "rrblup": [
+   {}
+  ],
+  "rkhs": [
+   {
+    "alpha": 1.0,
+    "gamma": null
+   },
+   {
+    "alpha": 0.1,
+    "gamma": "auto_p"
+   }
+  ],
+  "rf": [
+   {
+    "n_estimators": 300,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1,
+    "n_jobs": 4
+   },
+   {
+    "n_estimators": 200,
+    "max_features": 0.3,
+    "min_samples_leaf": 2,
+    "n_jobs": 4
+   }
+  ],
+  "lightgbm": [
+   {
+    "n_estimators": 400,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "n_jobs": 4
+   },
+   {
+    "n_estimators": 200,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "n_jobs": 4
+   }
+  ],
+  "dnngp": [
+   {
+    "epochs": 30,
+    "lr": 0.001,
+    "dropout": 0.3
+   },
+   {
+    "epochs": 50,
+    "lr": 0.0005,
+    "dropout": 0.2
+   }
+  ],
+  "menet": [
+   {
+    "epochs": 30,
+    "lr": 0.001,
+    "dropout": 0.3
+   },
+   {
+    "epochs": 50,
+    "lr": 0.0005,
+    "dropout": 0.2
+   }
+  ]
+ },
+ "official_menet": {
+  "repo": "src/MENET",
+  "commit": "06456e4542ab26716c4db8dd8f17517aa5155ff4",
+  "branch": "Version2.0",
+  "gate": "P1-B before P2; P1-A uses the minimal single-environment MeNet adapter and does not claim official SOTA performance"
+ },
+ "p2_solver_gate": "Exact n-by-n eigendecomposition and KernelRidge are not valid for 8000-10000 row panels; before P2, implement iterative/approximate rrBLUP and RKHS solvers for n > 5000.",
+ "scope_note": "Representative-trait-only M2; do not run 14,434 usable columns.",
+ "output_tag": "p1a"
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# run outputs (figures, ledgers, packs) are produced outside the repository
+work/
+figures/
+results/
+data/
+*.pdf
+*.png
+
+# editor / OS
+.DS_Store
+Thumbs.db
