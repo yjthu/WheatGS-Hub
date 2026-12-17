@@ -298,7 +298,7 @@ _PANEL_SHORT={"GABI_35K":"GABI35K","T3_WDP":"WDP","GABI_TROST_135K":"TROST",
 # 键必须与 trait_token 逐字符一致（注意 "content -  %" 有两个空格、
 # "reflectance ratio" 有后缀）；对不上会静默落到 fallback 并被截断。
 _TRAIT_SHORT={"PH":"PH","HD":"HD",
-              "Grain protein content -  %":"Grain protein",
+              "Grain protein content -  %":"Protein",
               "Heading time - day":"Heading time",
               "Grain hardness - skcs index":"Grain hardness",
               "Anthesis time - Julian date (JD)":"Anthesis",
@@ -309,7 +309,11 @@ _TRAIT_SHORT={"PH":"PH","HD":"HD",
               "Canopy Reflectance - NIR - UAS - reflectance ratio":"NIR",
               "Canopy Reflectance - Red Edge - UAS - reflectance ratio":"Red edge",
               "Forage ash content - %":"Forage ash",
-              "Forage NDF content - %":"Forage NDF"}
+              "Forage NDF content - %":"Forage NDF",
+              # 前 10 新进入的 2 行：GABI35K 的 SDS 为原始性状缩写（沉降值，mL），保留源码；
+              # 茎秆实心度全名过长，用短名并免去 fallback 的截断告警。
+              "SDS":"SDS",
+              "Stem solidness - 5 Stem Adjusted 5-25 Solidness Rating":"Solidness"}
 def _short(s, table):
     if s in table: return table[s]
     print("WARN unmapped label:", repr(s))   # 静默截断过一次，别再犯
@@ -319,29 +323,30 @@ def _short(s, table):
 CMAP_TRAIT=LinearSegmentedColormap.from_list("trait",["#c8873f","#f6f1ea","#1b3f66"])
 
 def panel_e(ax,p2f):
-    head(ax,2,111,"d","Mean $r$ for 12 trait\u2013panel pairs, six models")
+    # 2026-12-18: 只展示 mean r 最高的 10 对（628 对里排名前 10；底 4 对为低 h2 小样本的负尾噪声，
+    # 正文/图注不再引用该负尾；全 628 对的范围与低值来源写进图注 (d) 以保持透明）。
+    head(ax,2,111,"d","Mean $r$ for the ten highest-ranked trait\u2013panel pairs")
     rows=_trait_rows(p2f)
-    sel=rows[:8]+rows[-4:]
-    x0,xlab,cw,rh=29.0,27.5,6.6,3.15
-    ytop=101.5
+    sel=rows[:10]
+    x0,xlab,cw,rh=29.0,27.5,6.6,3.7
+    ytop=101.0
     MCOL=("#1b3f66","#5b87ab","#c8873f","#d9c6a4","#9dc0b2","#5a6672")  # 与 b/g 一致的族色
     abbr=("RR","RK","RF","LGB","MLP","DN")
     # 列头
     for j,a in enumerate(abbr):
-        ax.text(x0+j*cw+cw/2,ytop+2.6,a,fontsize=F(2.5),color=INK,ha="center",va="center",
+        ax.text(x0+j*cw+cw/2,ytop+rh/2+1.75,a,fontsize=F(2.5),color=INK,ha="center",va="center",
                 fontweight="bold")
-    ax.plot([xlab,x0+6*cw],[ytop+1.2,ytop+1.2],color=INK,lw=0.5,solid_capstyle="butt")
-    norm=plt.Normalize(-0.40,0.85)
+    ax.plot([xlab,x0+6*cw],[ytop+rh/2+0.35,ytop+rh/2+0.35],color=INK,lw=0.5,solid_capstyle="butt")
+    # 全部为正（0.718-0.849）：改用与 (b) 同族的单色 Blues，范围 0.70-0.86；
+    # 若沿用原双向着色（-0.40..0.85），十行会全部落在深蓝端，格间差异看不出来。
+    norm=plt.Normalize(0.70,0.86)
     y=ytop
     for i,(mean_r,n,panel,trait,per) in enumerate(sel):
-        if i==8:
-            y-=1.9
-            ax.plot([2,x0+6*cw],[y+1.35,y+1.35],color=RULE,lw=0.5,ls=(0,(1.5,1.5)))
         lab="%s \u00b7 %s"%(_short(trait,_TRAIT_SHORT),_short(panel,_PANEL_SHORT))
         ax.text(xlab,y,lab,fontsize=F(2.5),color=INK,ha="right",va="center")
         best=max(ORDER,key=lambda m:per[m])
         for j,m in enumerate(ORDER):
-            fc=CMAP_TRAIT(norm(per[m]))
+            fc=CMAP_HEAT(norm(per[m]))
             ax.add_patch(Rectangle((x0+j*cw,y-rh/2+0.25),cw-0.35,rh-0.5,
                 facecolor=fc,edgecolor="white",lw=0.4,zorder=1))
             # 深底写白字，浅底写黑字——否则深蓝格上的数值等于看不见
@@ -350,17 +355,15 @@ def panel_e(ax,p2f):
                     color="white" if lum<0.55 else INK,ha="center",va="center",zorder=4,
                     fontweight="bold" if m==best else "normal")
             if m==best:
-                # 统一用亮红：深蓝底(亮度0.22)与橙底(0.57)都能拉开，且不落在色阶两端
                 ax.add_patch(Rectangle((x0+j*cw,y-rh/2+0.25),cw-0.35,rh-0.5,
                     facecolor="none",edgecolor="#d64545",lw=1.4,zorder=3))
         y-=rh
-    # 色标：双向色阶的零点落在暖/冷之间的哪一侧，靠一句"spans -0.40 to 0.85"说不清
-    # 循环结束时 y 已越过最后一行 rh，色标要按首末行的实际中心算
+    # 色标按十行首末行的实际中心算
     _ctop=ytop+rh/2
-    _cbot=ytop-11*rh-1.9-rh/2
+    _cbot=ytop-9*rh-rh/2
     _cax=FIG.add_axes([70.5/W,_cbot/H,2.4/W,(_ctop-_cbot)/H])
-    _cb=FIG.colorbar(plt.cm.ScalarMappable(norm=norm,cmap=CMAP_TRAIT),cax=_cax,orientation="vertical")
-    _cb.set_ticks([-0.4,0.0,0.4,0.8])
+    _cb=FIG.colorbar(plt.cm.ScalarMappable(norm=norm,cmap=CMAP_HEAT),cax=_cax,orientation="vertical")
+    _cb.set_ticks([0.70,0.75,0.80,0.85])
     _cb.ax.tick_params(labelsize=F(2.4),length=0.8,pad=0.8,width=0.3)
     _cb.outline.set_linewidth(0.3)
     # 原来这里有两行小字（"numbers = mean r; boxed = best of six" 与合格对数）。
