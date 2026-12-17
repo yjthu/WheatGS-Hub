@@ -165,10 +165,13 @@ def panel_b(ax,heat):
     ax.text(101.5,TY+4.6,"chance 6.7 = 40/6",fontsize=F(2.5),color=WARN,va="center")
 
 def panel_c(ax,idx,reg):
-    head(ax,123,156,"c","Screening versus reported half, by tier")
+    # 左侧 131→134、宽 43→40（右边线仍落在 174）：b 的 rank-1 数值（最右 "21" 到 117.2）
+    # 与 c 的 y 轴标题（122.8）原只隔 5.6 mm，收窄并右移后留出 8.6 mm；
+    # 下面两行色块图例同步下移 2.2 mm，与 "r (screening half)" 拉开。
+    head(ax,126,156,"c","Screening versus reported half, by tier")
     # 高 25 而不是 29：给两行色块图例腾出 xlabel 之下的空间（图例压住
     # "r (screening half)" 是排版事故，不是数值问题）
-    a=sub([131/W,126/H,43/W,25/H])
+    a=sub([134/W,126/H,40/W,25/H])
     sh=np.array([float(r["r_screen"]) for r in idx]); rv=np.array([float(r["r_value"]) for r in idx])
     lv=np.array([r.get("level","") for r in idx])
     # 2026-11-18：0.30 不再是准入门槛（三级闸门按 grouped-fold r 定级），而这两根轴都
@@ -196,51 +199,56 @@ def panel_c(ax,idx,reg):
            float(np.median(np.abs(rv-sh)))),transform=a.transAxes,
            fontsize=F(2.6),color=INK,ha="right",va="bottom",zorder=6,
            bbox=dict(facecolor="white",edgecolor="none",pad=1.2,alpha=0.82))
-    # 文字图例读者对不上颜色，必须配真实色块；两行四组，宽度按 178 mm 右边界核过
+    # 文字图例读者对不上颜色，必须配真实色块；两行四组。
+    # 下移后不再与 xlabel 相碰，字号引擎把第一行也放到 7.5 pt（此前被压到 6.86）——
+    # 所以列宽必须按 7.5 pt 排：recommended 1,008 宽 24.3 mm，色块 1.6 + 间隔 0.6；
+    # 第一列 x=121.6、第二列 x=149.6，最右 not published 1,593 落在 174.9（与原右缘一致）。
     n={k:int((lv==k).sum()) for k in ("recommended","usable","archive")}
-    for lab,cnt,col,x,y in (("recommended",n["recommended"],ACC,123.0,118.7),
-                            ("usable",n["usable"],"#4d7a9e",149.0,118.7),
-                            ("archive",n["archive"],"#9cb8ce",123.0,115.8),
-                            ("not published",len(ex),"#d3dae0",149.0,115.8)):
-        ax.add_patch(Rectangle((x,y),1.8,1.8,facecolor=col,edgecolor="none"))
-        ax.text(x+2.7,y+0.9,"%s %s"%(lab,format(cnt,",")),fontsize=F(2.5),color=MUTE,va="center")
+    for lab,cnt,col,x,y in (("recommended",n["recommended"],ACC,121.6,116.5),
+                            ("usable",n["usable"],"#4d7a9e",149.6,116.5),
+                            ("archive",n["archive"],"#9cb8ce",121.6,113.6),
+                            ("not published",len(ex),"#d3dae0",149.6,113.6)):
+        ax.add_patch(Rectangle((x,y),1.6,1.6,facecolor=col,edgecolor="none"))
+        ax.text(x+2.2,y+0.8,"%s %s"%(lab,format(cnt,",")),fontsize=F(2.5),color=MUTE,va="center")
 
 def panel_d(ax,summ,med,sch):
-    head(ax,82,111,"e","Median $r$ by model and fold scheme")
+    # 整块右移 3 mm（色块/模型名/点阵/r PUB 与 N 列）：d 的色标刻度（-0.4 右缘 78.7）
+    # 与色块（79）原只隔 0.3 mm，右移后 3.3 mm；图例行距 5.4→5.6、色块到模型名 3.8→4.8 mm。
+    head(ax,85,111,"e","Median $r$ by model and fold scheme")
     # 表格换成点阵：读者要看的是"六族之间挤不挤"和"三个折方案之间开不开"，
     # 这两件事在 24 个三位小数里看不出来，在一条横轴上却是显然的。
     ORD_S=sorted(ORDER,key=lambda m:-sch[(m,"fold_grouped")])
     # 收窄到 146：原来 160 让整块撑满右半页，视觉上比别的面板重
-    x0,x1=97.0,149.0
+    x0,x1=100.0,152.0
     LO,HI=0.25,0.55
     def X(v): return x0+(float(v)-LO)/(HI-LO)*(x1-x0)
-    # 5.4 而不是 6.0：六行之间本来没有额外信息，行距一松整块就散
-    ytop,dy=99.5,5.4
+    # 5.6 而不是 6.0：六行之间本来没有额外信息，行距一松整块就散
+    ytop,dy=99.5,5.6
     ybot=ytop-5*dy
     # 0.30 / 0.40 是 usable / recommended 的下界：画出来才看得出 grouped 中位数
     # 整段落在 0.30-0.40 之内，而 random / env 都在这条带之上。
     for v in (0.30,0.40):
         ax.plot([X(v),X(v)],[ybot-4.4,ytop+3.0],color=RULE,lw=0.5,ls=(0,(1.6,1.6)),zorder=0)
-    ax.plot([79,170],[ybot-3.2,ybot-3.2],color=INK,lw=0.6,solid_capstyle="butt")
+    ax.plot([82,173],[ybot-3.2,ybot-3.2],color=INK,lw=0.6,solid_capstyle="butt")
     for v in (0.30,0.40,0.50):
         # 只有数字没有 tick，读者看不出数字落在轴上哪一点；短线从轴线往下伸 1.2 mm
         ax.plot([X(v),X(v)],[ybot-3.2,ybot-3.95],color=INK,lw=0.6,solid_capstyle="butt")
         ax.text(X(v),ybot-5.7,"%.2f"%v,fontsize=F(2.7),color=MUTE,ha="center",va="center")
-    ax.text(157,ytop+4.3,"$r$ PUB",fontsize=F(2.6),color=INK,ha="right",va="center",
+    ax.text(160,ytop+4.3,"$r$ PUB",fontsize=F(2.6),color=INK,ha="right",va="center",
             fontweight="bold")
-    ax.text(169,ytop+4.3,"N",fontsize=F(2.6),color=INK,ha="right",va="center",
+    ax.text(172,ytop+4.3,"N",fontsize=F(2.6),color=INK,ha="right",va="center",
             fontweight="bold")
     # 行带 + 上下界：点阵图没有坐标轴框，六行会漂在空白里，读者看不出这是一张表
     for i in range(len(ORD_S)):
         if i%2==0:
-            ax.add_patch(Rectangle((79,ytop-i*dy-dy/2),91,dy,facecolor="#f7f9fb",
+            ax.add_patch(Rectangle((82,ytop-i*dy-dy/2),91,dy,facecolor="#f7f9fb",
                                    edgecolor="none",zorder=-2))
-    ax.plot([79,170],[ytop+dy/2,ytop+dy/2],color=INK,lw=0.6,solid_capstyle="butt")
+    ax.plot([82,173],[ytop+dy/2,ytop+dy/2],color=INK,lw=0.6,solid_capstyle="butt")
     for i,m in enumerate(ORD_S):
         y=ytop-i*dy
-        ax.add_patch(Rectangle((79,y-1.1),2.2,2.2,facecolor=COLOR[m],edgecolor="none",
+        ax.add_patch(Rectangle((82,y-1.1),2.2,2.2,facecolor=COLOR[m],edgecolor="none",
                                zorder=1))
-        ax.text(85,y,LABEL[m],fontsize=F(3.1),color=INK,va="center",
+        ax.text(89,y,LABEL[m],fontsize=F(3.1),color=INK,va="center",
                 fontweight="bold" if m=="rrblup" else "normal")
         rnd,grp,env=sch[(m,"fold_random")],sch[(m,"fold_grouped")],sch[(m,"fold_env")]
         # 连线只连 random->grouped：同一批单元上换折结构，差值就是折结构本身的代价；
@@ -251,10 +259,10 @@ def panel_d(ax,summ,med,sch):
         # env 用竖线而不是方块：DNNGP 的 random(0.382) 与 env(0.391) 只差 2 mm，
         # 两个面状标记会叠成一个，竖线穿过圆点时两者都还看得见
         ax.plot([X(env)],[y],marker="|",ms=5.4,mew=1.1,color=COLOR[m],zorder=4)
-        ax.text(157,y,"%.3f"%med[m],fontsize=F(3.0),color=INK,va="center",ha="right")
-        ax.text(169,y,"%d"%summ["by_model"][m],fontsize=F(2.9),color=MUTE,va="center",ha="right")
+        ax.text(160,y,"%.3f"%med[m],fontsize=F(3.0),color=INK,va="center",ha="right")
+        ax.text(172,y,"%d"%summ["by_model"][m],fontsize=F(2.9),color=MUTE,va="center",ha="right")
     # 图例用真实标记画，不用 unicode 字符 —— 字重和大小才与图内点一致
-    yl=ybot-9.2; lx=97.0
+    yl=ybot-9.2; lx=100.0
     for mk,fc,ec,lab in (("o","white",INK,"random"),("o",INK,INK,"grouped"),
                          ("|",INK,INK,"env")):
         ax.plot([lx],[yl],marker=mk,ms=2.2,mfc=fc,mec=ec,mew=0.6,zorder=5)

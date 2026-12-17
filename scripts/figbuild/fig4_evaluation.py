@@ -54,9 +54,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import figstyle as S                                      # noqa: E402
 
 MM = S.MM
-W, H = 180.0, 210.0
+W, H = 180.0, 161.0
 GAP = 2.5                       # gap between rows
-ROW1, RC, RD, BAND = 52.0, 42.0, 42.0, 66.5
+ROW1, RC, ROW3 = 52.0, 52.0, 52.0
 FIG = None
 CANVAS = None
 DATA = None
@@ -131,7 +131,7 @@ def ptitle(x, y_top, letter, title):
     S.remember(letter, title)
     CANVAS.text(max(x, 0.8), min(y_top, H - 0.9), letter, fontsize=8, color="black", fontweight="bold",
                 va="top", ha="left")
-    if os.environ.get("FIG_TITLES", "1") != "0":
+    if os.environ.get("FIG_TITLES", "0") != "0":
         CANVAS.text(x + 6.2, y_top - 0.3, title, fontsize=FS_TITLE, color=INK,
                     fontweight="bold", va="top", ha="left")
 
@@ -169,7 +169,7 @@ def panel_a(y0, h):
     """
     ptitle(0, y0 + h, "a", "Variance explained by each factor")
     rows = rd("fig4_a_variance.tsv")
-    label = {"panel": "panel", "trait": "trait x env", "model": "model",
+    label = {"panel": "panel", "trait": "trait × env", "model": "model",
              "scheme": "fold scheme", "residual": "residual"}
     order = ["panel", "trait", "model", "scheme", "residual"]
     ck = lambda k: "resid" if k == "residual" else k
@@ -192,7 +192,7 @@ def panel_a(y0, h):
         for xx in (lo, hi):
             a1.plot([xx, xx], [ypos[k] - 0.20, ypos[k] + 0.20], color=INK,
                     lw=1.0, zorder=6)
-        a1.text(hi + 0.8, ypos[k], "%.1f" % v, fontsize=F(3.1), color=INK,
+        a1.text(hi + 1.4, ypos[k], "%.1f" % v, fontsize=F(3.1), color=INK,
                 va="center", ha="left")
     a1.set_yticks(list(ypos.values()))
     a1.set_yticklabels([label[k] for k in order], fontsize=FS_TICK)
@@ -214,7 +214,7 @@ def panel_a(y0, h):
         for xx in (lo, hi):
             a2.plot([xx, xx], [y - 0.18, y + 0.18], color=INK, lw=0.9, zorder=4)
         a2.scatter(v, y, s=16, color=ACC, zorder=5)
-        a2.text(hi + 0.5, y, "%.1f" % v, fontsize=F(2.9), color=INK,
+        a2.text(hi + 0.8, y, "%.1f" % v, fontsize=F(2.9), color=INK,
                 va="center", ha="left")
     a2.set_yticks([1, 0])
     a2.set_yticklabels(["model first", "scheme first"], fontsize=F(2.8))
@@ -223,7 +223,7 @@ def panel_a(y0, h):
     a2.set_xticks([0, 5, 10])
     frame(a2, xlabel="model share (%)")
     a2.tick_params(axis="y", length=0)
-    stitle(a2, "model share under two entry orders")
+    stitle(a2, "Model share under two entry orders")
 
 
 # ================================================================== b
@@ -248,10 +248,10 @@ def panel_b(y0, h):
     b1.set_yticks([0, 0.4, 0.8])
     frame(b1, xlabel="$\\sqrt{h^2}$, the attainable ceiling",
           ylabel="mean $r$")
-    stitle(b1, "accuracy against the ceiling")
-    b1.text(0.97, 0.06, "median capture %.2f" % med, transform=b1.transAxes,
-            fontsize=F(3.0), color=WARN, va="bottom", ha="right")
-    b1.text(0.04, 0.95, "%d units, %d panels" % (len(u), len(p)),
+    stitle(b1, "Accuracy against the ceiling")
+    b1.text(0.04, 0.79, "median $r/\\sqrt{h^2}$ = %.2f" % med, transform=b1.transAxes,
+            fontsize=F(3.0), color=WARN, va="top", ha="left")
+    b1.text(0.04, 0.95, "n = %d units, %d panels" % (len(u), len(p)),
             transform=b1.transAxes, fontsize=F(2.9), color=MUTE,
             ha="left", va="top")
 
@@ -270,15 +270,14 @@ def panel_b(y0, h):
     b2.set_yticks([0.6, 0.8, 1.0])
     frame(b2, xlabel="lines with genotype and phenotype (log)",
           ylabel="unit $h^2$")
-    stitle(b2, "where the ceiling saturates")
+    stitle(b2, "Unit $h^2$ by training-set size")
     nmax = max(float(r["n_train"]) for r in u if float(r["h2"]) >= 0.99) if sat.any() else 0
     # 原注记写 "none above %d lines"，暗示饱和来自"行少"。实测饱和单元的
     # n_train 中位 186（未饱和 210），最小两者都是 31 —— 它们是估计量触到
     # 上界（B_boundary），与"行太少"（C_underpowered, <80 行）是两回事。
-    b2.text(0.96, 0.10, "%d at $h^2\\geq$0.99:\nboundary, not line-poor"
-            % int(sat.sum()),
+    b2.text(0.03, 0.02, "%d units at $h^2\\geq$0.99" % int(sat.sum()),
             transform=b2.transAxes, fontsize=F(2.8), color=WARN,
-            ha="right", va="bottom", linespacing=1.4)
+            ha="left", va="bottom")
 
 
 # ================================================================== c
@@ -287,7 +286,7 @@ def panel_c(y0, h):
     # c1 units won
     w = {r["model"]: int(r["wins"]) for r in rd("fig4_c_wins.tsv")}
     sm = {r["stat"]: float(r["value"]) for r in rd("fig4_c_summary.tsv")}
-    c1 = ax_at(13, y0 + 6.8, 46, 28.0)
+    c1 = ax_at(13, y0 + 7.0, 46, 37.0)
     order = sorted(w, key=lambda m: -w[m])
     ypos = np.arange(len(order))[::-1]
     for m, y in zip(order, ypos):
@@ -298,15 +297,15 @@ def panel_c(y0, h):
     c1.set_yticklabels([SHORT[m] for m in order], fontsize=F(2.9))
     c1.set_xlim(0, max(w.values()) * 1.26)
     c1.set_ylim(-0.55, len(order) - 0.45)
-    frame(c1, xlabel="units won of %d" % int(sm["units"]), grid_axis="x")
+    frame(c1, xlabel="units ranked first (n = %d)" % int(sm["units"]), grid_axis="x")
     # the x label already says "units won of N"; a panel title repeating it is dropped
-    c1.text(0.97, 0.10, "margin %.3f\nfold SD %.3f"
+    c1.text(0.97, 0.06, "median gap between\nfamilies %.3f; fold SD %.3f"
             % (sm["median_margin"], sm["median_fold_sd"]),
             transform=c1.transAxes, fontsize=F(2.8), color=WARN,
             ha="right", va="bottom", linespacing=1.4)
 
     # c2 cost against accuracy
-    c2 = ax_at(70, y0 + 6.8, 47, 28.0)
+    c2 = ax_at(70, y0 + 7.0, 47, 37.0)
     # six labels in 47 mm: MLP sits on top of LGB (5.17 vs 5.07), so the pair is
     # split up/down and rkhs moves above its dot to clear rrblup's label
     # 2026-11-24: 成本改成配对独占测量后，DNNGP 从 28.75x 变成 126x（IQR 95-277），
@@ -330,15 +329,15 @@ def panel_c(y0, h):
     c2.set_ylim(0.30, 0.42)
     c2.set_xticks([0.5, 1, 5, 20, 100])
     c2.set_xticklabels(["0.5", "1", "5", "20", "100"])
-    frame(c2, xlabel="fit time, RR-BLUP = 1 (log)", ylabel="mean $r$")
-    stitle(c2, "accuracy against cost")
+    frame(c2, xlabel="fit time relative to RR-BLUP (log)", ylabel="mean $r$")
+    stitle(c2, "Accuracy against fit time")
 
     # c3 price of switching
-    c3 = ax_at(127, y0 + 6.8, 49, 28.0)
+    c3 = ax_at(127, y0 + 7.0, 49, 37.0)
     rows = {r["layer"]: r for r in rd("fig4_e_price.tsv")}
     order3 = ["apparent", "honest", "le3folds", "route"]
     label3 = {"apparent": "apparent", "honest": "LOFO",
-              "le3folds": "\u22643 folds", "route": "route"}
+              "le3folds": "\u22643 folds", "route": "routing"}
     for i, k in enumerate(order3):
         r = rows[k]
         mean, median = float(r["mean_gain"]), float(r["median_gain"])
@@ -358,24 +357,61 @@ def panel_c(y0, h):
     c3.set_ylim(-0.016, 0.082)
     c3.set_yticks([0, 0.02, 0.04, 0.06])
     frame(c3, ylabel="gain in mean $r$")
-    stitle(c3, "gain in $r$ by selection procedure")
+    stitle(c3, "Gain in $r$ by selection procedure")
     share = float(rows["route"]["share_gt0"])
-    c3.text(0.97, 0.97, "route: %.0f%% of units gain" % (100 * share),
+    c3.text(0.97, 0.97, "routing: %.0f%% of units improve" % (100 * share),
             transform=c3.transAxes, fontsize=F(2.7), color=WARN,
             ha="right", va="top")
 
 
 # ================================================================== d
 def panel_d(y0, h):
-    ptitle(0, y0 + h, "d", "Cross-panel prediction and pooling")
-    # d1 borrowed against own
-    d1 = ax_at(13, y0 + 6.8, 46, 28.0)
+    ptitle(0, y0 + h, "d", "Model ranks by metric and cost")
+    rows = rd("fig4_m_ranks.tsv")
+    metrics = ["mean_r", "spearman", "nrmse", "sel10", "cost"]
+    label = {"mean_r": "$r$", "spearman": "Sp", "nrmse": "NRMSE",
+             "sel10": "SEL", "cost": "cost"}
+    rank = {(r["model"], r["metric"]): int(float(r["rank"])) for r in rows}
+    ord_d = ["rf", "rkhs", "rrblup", "lightgbm", "menet", "dnngp"]
+    M = np.array([[rank[(m, k)] for k in metrics] for m in ord_d], float)
+    d1 = ax_at(12, y0 + 10.5, 44, 36.5)
+    from matplotlib.colors import LinearSegmentedColormap
+    cmap = LinearSegmentedColormap.from_list(
+        "rank", ["#1b3f66", "#5b87ab", "#c9d7e2", "#eef2f6"])
+    d1.imshow(M, aspect="auto", cmap=cmap, vmin=1, vmax=6.4, zorder=2)
+    for i in range(M.shape[0]):
+        for j in range(M.shape[1]):
+            d1.text(j, i, "%d" % M[i, j], ha="center", va="center",
+                    fontsize=F(2.9), color="white" if M[i, j] <= 2.5 else INK,
+                    zorder=3)
+    for j in range(M.shape[1] + 1):
+        d1.axvline(j - 0.5, color="white", lw=0.6, zorder=4)
+    for i in range(M.shape[0] + 1):
+        d1.axhline(i - 0.5, color="white", lw=0.6, zorder=4)
+    d1.set_xticks(range(len(metrics)))
+    d1.set_xticklabels([label[k] for k in metrics], fontsize=F(2.5), rotation=90,
+                       ha="center", va="top")
+    d1.set_yticks(range(len(ord_d)))
+    d1.set_yticklabels([SHORT[m] for m in ord_d], fontsize=F(2.7))
+    d1.tick_params(length=0, pad=1.4)
+    for sp in ("top", "right", "left", "bottom"):
+        d1.spines[sp].set_visible(False)
+    d1.axvline(3.5, color=WARN, lw=0.9, zorder=5)
+    d1.set_ylim(len(ord_d) - 0.5, -0.5)
+    d1.text(1.5, -0.62, "accuracy", ha="center", va="bottom", fontsize=F(2.6),
+            color=INK)
+    d1.text(4.0, -0.62, "cost", ha="center", va="bottom", fontsize=F(2.6),
+            color=WARN)
+
+
+# ================================================================== e
+def panel_e(y0, h):
+    ptitle(61, y0 + h, "e", "Retention across panels")
+    e1 = ax_at(69, y0 + 10.5, 49, 38.0)
     tr = [r for r in rd("fig4_f_transfer.tsv")
           if r["r_dstCV"] not in ("", "None") and r["r_cross"] not in ("", "None")]
-    # 四条口径，不是四个编号：同一环境列（同 study / 跨芯片族）、跨环境、池化。
-    # 纵轴直接画保留率——那正是期望值里乘上去的那个数，比"借用 vs 自身"散点更接近决策。
-    GROUPS = [("T1", "same env\nsame study", "#1b3f66", "o"),
-              ("T4", "same env\ncross chip", "#5b87ab", "s"),
+    GROUPS = [("T1", "same env\nsame\nstudy", "#1b3f66", "o"),
+              ("T4", "same env\nother\nchip", "#5b87ab", "s"),
               ("T2", "across\nenv", "#8a6d3b", "o"),
               ("T3", "pooled", "#9dc0b2", "v")]
     rng = np.random.default_rng(20261121)
@@ -385,220 +421,45 @@ def panel_d(y0, h):
         if not v:
             continue
         x = i + rng.uniform(-0.16, 0.16, len(v))
-        d1.scatter(x, v, s=9, marker=mk, color=col, alpha=0.55,
+        e1.scatter(x, v, s=9, marker=mk, color=col, alpha=0.55,
                    linewidths=0, zorder=3)
         m = float(np.median(v))
-        d1.plot([i - 0.30, i + 0.30], [m, m], color=INK, lw=1.5, zorder=6,
+        e1.plot([i - 0.30, i + 0.30], [m, m], color=INK, lw=1.5, zorder=6,
                 solid_capstyle="butt")
-        # 数值放在中位线右端之外：组内散点只占 i±0.16，右端 0.34 是空的，
-        # 放上方会压住散点，放左侧会挤掉第一组。
-        d1.text(i + 0.34, m, "%.2f" % m, fontsize=F(2.6), color=INK,
+        e1.text(i + 0.34, m, "%.2f" % m, fontsize=F(2.6), color=INK,
                 ha="left", va="center", zorder=7)
-        d1.text(i, 1.47, "n=%d" % len(v), fontsize=F(2.4), color=MUTE,
+        e1.text(i, 1.47, "n=%d" % len(v), fontsize=F(2.4), color=MUTE,
                 ha="center", va="top")
-    # 1.0 = 借来的模型与目标自己训练的一样好；低于它是损失
-    d1.axhline(1.0, color=FAINT, lw=0.7, ls=(0, (3, 2)), zorder=2)
-    d1.text(3.44, 1.0, "no loss", fontsize=F(2.3), color=MUTE, ha="right",
-            va="bottom")
-    d1.set_xlim(-0.55, 3.95)
-    d1.set_ylim(-0.34, 1.54)
-    d1.set_xticks(range(len(GROUPS)))
-    d1.set_xticklabels([g[1] for g in GROUPS], fontsize=F(2.5))
-    d1.set_yticks([-0.2, 0.0, 0.5, 1.0])
-    frame(d1, ylabel="retention")
-    stitle(d1, "retention by trait scale")
-    for lbl in d1.get_xticklabels():
+    e1.axhline(1.0, color=FAINT, lw=0.7, ls=(0, (3, 2)), zorder=2)
+    e1.text(3.44, 1.0, "1.0 = local model", fontsize=F(2.3), color=MUTE,
+            ha="right", va="bottom")
+    e1.set_xlim(-0.42, 3.42)
+    e1.set_ylim(-0.34, 1.54)
+    e1.set_xticks(range(len(GROUPS)))
+    e1.set_xticklabels([g[1] for g in GROUPS], fontsize=5.0, linespacing=1.15)
+    e1.set_yticks([-0.2, 0.0, 0.5, 1.0])
+    frame(e1, ylabel="retention ($r_{cross}/r_{CV}$)")
+    for lbl in e1.get_xticklabels():
         lbl.set_linespacing(1.15)
 
-    # d2 shared lines against shared markers
-    d2 = ax_at(70, y0 + 6.8, 47, 28.0)
-    pairs = rd("fig4_g_pairs.tsv")
-    keep = [r for r in pairs if float(r["jaccard"]) > 0]
-    zero = [r for r in pairs if float(r["jaccard"]) == 0]
-    if keep:
-        d2.scatter([float(r["n_common_lines"]) for r in keep],
-                   [float(r["jaccard"]) for r in keep], s=17, color=ACC,
-                   linewidths=0, zorder=4)
-    if zero:
-        d2.scatter([float(r["n_common_lines"]) for r in zero],
-                   [float(r["jaccard"]) for r in zero], s=17, facecolor="white",
-                   edgecolor=WARN, lw=0.8, zorder=4)
-    d2.set_xscale("log")
-    d2.set_xlim(150, 12000)
-    d2.set_ylim(-0.06, 0.86)
-    d2.set_xticks([200, 1000, 5000])
-    d2.set_xticklabels(["200", "1k", "5k"])
-    d2.set_yticks([0, 0.25, 0.5, 0.75])
-    frame(d2, xlabel="lines shared (log)", ylabel="Jaccard of markers")
-    stitle(d2, "same lines, different chip")
-    if zero:
-        d2.text(0.96, 0.22, "%d pairs, 0 markers" % len(zero),
-                transform=d2.transAxes, fontsize=F(2.7), color=WARN,
-                ha="right", va="top")
 
-    # d3 gain belongs to pairs
-    d3 = ax_at(127, y0 + 6.8, 49, 28.0)
-    pr = rd("fig4_h_pairs.tsv")
-    kp = np.array([float(r["kp90"]) for r in pr])
-    g = np.array([float(r["mean_delta"]) for r in pr])
-    n = np.array([float(r["n_units"]) for r in pr])
-    d3.scatter(kp, g, s=3 + 24 * (n / n.max()), color=ACC, alpha=0.4,
-               linewidths=0, zorder=3)
-    d3.axhline(0, color=INK, lw=0.6, zorder=2)
-    d3.axvline(0.10, color=S.LGREY, lw=0.6, ls=(0, (2, 1.6)), zorder=1)
-    d3.set_xlim(-0.04, 0.17)
-    d3.set_ylim(-0.10, 0.34)
-    d3.set_xticks([0, 0.05, 0.10, 0.15])
-    d3.set_yticks([-0.05, 0, 0.1, 0.2, 0.3])
-    frame(d3, xlabel="pair kinship kp90", ylabel="pair mean $\\Delta r$")
-    stitle(d3, "pooling gain by panel-pair kinship")
-    k = sum(1 for r in pr if float(r["mean_delta"]) > 0.05)
-    d3.text(0.06, 0.96, "%d of %d >0.05" % (k, len(pr)),
-            transform=d3.transAxes, fontsize=F(2.7), color=INK,
-            ha="left", va="top")
-
-
-# ================================================================== e
-def panel_e():
-    ptitle(0, BAND, "e", "Models against carry-forward")
-    e1 = ax_at(8, 36.6, 45, 24.0)
+# ================================================================== f
+def panel_f(y0, h):
+    ptitle(123, y0 + h, "f", "Models against carry-forward")
+    f1 = ax_at(131, y0 + 11.0, 42, 36.0)
     rows = sorted(rd("fig4_i_env.tsv"), key=lambda r: -float(r["mean_r_model"]))
     ys = np.arange(len(rows))[::-1]
     carry = float(rows[0]["mean_r_carry"])
     for r, y in zip(rows, ys):
-        e1.barh(y, float(r["mean_r_model"]), height=0.64, color=COLOR[r["model"]],
+        f1.barh(y, float(r["mean_r_model"]), height=0.64, color=COLOR[r["model"]],
                 edgecolor="none", zorder=3)
-    e1.axvline(carry, color=WARN, lw=0.9, ls=(0, (3, 2)), zorder=4)
-    e1.set_yticks(ys)
-    e1.set_yticklabels([SHORT[r["model"]] for r in rows], fontsize=F(2.8))
-    e1.set_xlim(0, 0.66)
-    e1.set_ylim(-0.55, len(rows) - 0.45)
-    frame(e1, xlabel="mean $r$", grid_axis="x")
-    stitle(e1, "models against carry %.3f" % carry)
-
-    e2 = ax_at(13, 7.0, 40, 18.4)
-    d = {r["metric"]: float(r["value"]) for r in rd("fig4_j_calib.tsv")}
-    ks = ["r2_before", "r2_after", "r2_oracle"]
-    labs = ["before", "after 10%", "oracle"]
-    for i, k in enumerate(ks):
-        v = d[k]
-        e2.plot([0, v], [2 - i, 2 - i], color=S.LGREY, lw=1.8,
-                solid_capstyle="butt", zorder=2)
-        if k == "r2_oracle":
-            e2.scatter(v, 2 - i, s=15, facecolor="white", edgecolor=WARN,
-                       lw=0.8, zorder=5)
-        else:
-            e2.scatter(v, 2 - i, s=15, color=ACC, zorder=4)
-        e2.text(v, 2 - i + 0.13, ("%.2f" % v).replace("-", "\u2212"),
-                fontsize=F(2.6),
-                color=WARN if k == "r2_oracle" else INK,
-                ha="center", va="bottom")
-    e2.axvline(0, color=INK, lw=0.6, zorder=3)
-    e2.set_yticks([0, 1, 2])
-    e2.set_yticklabels(labs[::-1], fontsize=F(2.8))
-    e2.set_xlim(-0.72, 0.44)
-    e2.set_ylim(-0.55, 2.55)
-    e2.set_xticks([-0.6, -0.3, 0, 0.3])
-    frame(e2, xlabel="calibration $R^2$")
-    stitle(e2, "Calibration before and after")
-    e2.text(0.02, 0.05, "median $\\Delta r$ = %s"
-            % ("%.4f" % d["delta_r"]).replace("-", "\u2212"),
-            transform=e2.transAxes, fontsize=F(2.6), color=MUTE,
-            ha="left", va="bottom")
-
-
-# ================================================================== f
-def panel_f():
-    ptitle(58, BAND, "f", "Prediction gains from pooling")
-    f1 = ax_at(69, 36.6, 45, 24.0)
-    rows = rd("fig4_k_dcliff.tsv")
-    xs = np.arange(len(rows))
-    for i, r in enumerate(rows):
-        f1.plot([i, i], [float(r["ci_lo"]), float(r["ci_hi"])], color=GREY,
-                lw=0.7, zorder=3)
-        f1.scatter(i, float(r["mean_delta"]), s=11, color=ACC, zorder=4)
-    f1.axhline(0, color=INK, lw=0.6, zorder=2)
-    f1.axvline(3.5, color=WARN, lw=0.9, ls=(0, (3, 2)), zorder=1)
-    f1.set_xticks(xs)
-    f1.set_xticklabels(["0", ".05", ".1", ".15", ".2", ".3", ">.5"],
-                       fontsize=F(2.4))
-    f1.set_xlim(-0.6, len(rows) - 0.4)
-    f1.set_ylim(-0.10, 0.28)
-    f1.set_yticks([-0.08, 0, 0.08, 0.16, 0.24])
-    frame(f1, xlabel="|Cohen's $d$|", ylabel="$\\Delta r$")
-    stitle(f1, "phenotype gate")
-    # 虚线是 PH_MAX = 0.20（wheatgs_rules）；不标数值的话读者只能猜它落在
-    # .15 与 .2 中间是"0.175"——bins 的刻度是左边界，线在 3.5 才是 0.20。
-    f1.text(3.56, -0.094, "0.20", fontsize=F(2.5), color=WARN,
-            ha="left", va="bottom")
-
-    f2 = ax_at(78, 7.0, 36, 18.4)
-    # 原来这里是"同一对面板两个方向的增益"，与 Fig2 e 右侧完全同源同画法
-    # （73 对 → 2 对，WDP/HWWAMP/SpringAM/NSGC）。图 2 已冻结，所以改图 4：
-    # 换成合并规则本身的判别力，Fig2 e 没有这块。
-    rules = {r["rule"]: r for r in rd("fig4_l_rule.tsv")}
-    order2 = ["kp90_only", "r_base_only", "kp90+r_base", "fst+r_base",
-              "full_panel_covariates"]
-    lab2 = {"kp90_only": "kp90", "r_base_only": "r base",
-            "kp90+r_base": "kp90 + r", "fst+r_base": "Fst + r",
-            "full_panel_covariates": "full"}
-    for i, k in enumerate(order2):
-        y = len(order2) - 1 - i
-        v = float(rules[k]["auc"])
-        f2.plot([0.5, v], [y, y], color=S.LGREY, lw=1.2, zorder=2)
-        f2.scatter(v, y, s=14, color=ACC, zorder=4)
-        f2.text(v + 0.009, y, "%.2f" % v, fontsize=F(2.5), color=INK,
-                va="center", ha="left")
-    f2.axvline(0.5, color=INK, lw=0.6, zorder=3)
-    f2.set_yticks(np.arange(len(order2)))
-    # tick order runs bottom-up; order2 is listed strongest-last
-    f2.set_yticklabels([lab2[k] for k in order2[::-1]], fontsize=F(2.5))
-    f2.set_xlim(0.44, 0.78)
-    f2.set_ylim(-0.55, len(order2) - 0.45)
-    f2.set_xticks([0.5, 0.6, 0.7])
-    frame(f2, xlabel="AUC for gain > 0, 0.5 = chance", grid_axis="x")
-    stitle(f2, "AUC of five merge rules")
-
-
-# ================================================================== g
-def panel_g():
-    ptitle(124, BAND, "g", "Ranks by metric and fit time")
-    rows = rd("fig4_m_ranks.tsv")
-    metrics = ["mean_r", "spearman", "nrmse", "sel10", "cost"]
-    label = {"mean_r": "$r$", "spearman": "Sp", "nrmse": "NRMSE",
-             "sel10": "SEL", "cost": "cost"}
-    rank = {(r["model"], r["metric"]): int(float(r["rank"])) for r in rows}
-    M = np.array([[rank[(m, k)] for k in metrics] for m in ORDER], float)
-    g1 = ax_at(128, 13.0, 50, 47.0)
-    from matplotlib.colors import LinearSegmentedColormap
-    cmap = LinearSegmentedColormap.from_list(
-        "rank", ["#1b3f66", "#5b87ab", "#c9d7e2", "#eef2f6"])
-    g1.imshow(M, aspect="auto", cmap=cmap, vmin=1, vmax=6.4, zorder=2)
-    for i in range(M.shape[0]):
-        for j in range(M.shape[1]):
-            g1.text(j, i, "%d" % M[i, j], ha="center", va="center",
-                    fontsize=F(2.9), color="white" if M[i, j] <= 2.5 else INK,
-                    zorder=3)
-    for j in range(M.shape[1] + 1):
-        g1.axvline(j - 0.5, color="white", lw=0.6, zorder=4)
-    for i in range(M.shape[0] + 1):
-        g1.axhline(i - 0.5, color="white", lw=0.6, zorder=4)
-    g1.set_xticks(range(len(metrics)))
-    g1.set_xticklabels([label[k] for k in metrics], fontsize=F(2.5), rotation=30,
-                       ha="right")
-    g1.set_yticks(range(len(ORDER)))
-    g1.set_yticklabels([SHORT[m] for m in ORDER], fontsize=F(2.7))
-    g1.tick_params(length=0, pad=1.4)
-    for sp in ("top", "right", "left", "bottom"):
-        g1.spines[sp].set_visible(False)
-    g1.axvline(3.5, color=WARN, lw=0.9, zorder=5)
-    g1.set_ylim(len(ORDER) - 0.5, -0.5)
-    g1.text(1.0, -0.62, "accuracy", ha="center", va="bottom", fontsize=F(2.6),
-            color=INK)
-    g1.text(4.0, -0.62, "cost", ha="center", va="bottom", fontsize=F(2.6),
-            color=WARN)
-    g1.text(0.0, len(ORDER) + 0.12, "1 = best", fontsize=F(2.5), color=MUTE,
-            ha="left", va="top")
+    f1.axvline(carry, color=WARN, lw=0.9, ls=(0, (3, 2)), zorder=4)
+    f1.set_yticks(ys)
+    f1.set_yticklabels([SHORT[r["model"]] for r in rows], fontsize=F(2.8))
+    f1.set_xlim(0, 0.66)
+    f1.set_ylim(-0.55, len(rows) - 0.45)
+    frame(f1, xlabel="mean $r$", grid_axis="x")
+    stitle(f1, "Carry-forward baseline %.3f" % carry)
 
 
 # ================================================================== main
@@ -628,14 +489,11 @@ def main():
     panel_b(y, ROW1)
     y -= GAP + RC
     panel_c(y, RC)
-    y -= GAP + RD
-    panel_d(y, RD)
-    y -= GAP
-    # the last band holds three panels side by side, all based at y=0
-    assert abs(y - BAND) < 0.01, "row budget drifted: %.2f mm left" % y
-    panel_e()
-    panel_f()
-    panel_g()
+    y -= GAP + ROW3
+    assert abs(y) < 0.01, "row budget drifted: %.2f mm left" % y
+    panel_d(y, ROW3)
+    panel_e(y, ROW3)
+    panel_f(y, ROW3)
 
     S.save(FIG, out, "Fig4_evaluation", png_dpi=a.png_dpi)
     print("wrote", os.path.join(out, "Fig4_evaluation.pdf"))

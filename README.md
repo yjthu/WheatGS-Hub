@@ -47,7 +47,7 @@ Scripts are run from the repository root and take the pack root explicitly, e.g.
 | Fig. 4 | `figbuild/fig4_evaluation.py` | reads the benchmark ledger |
 | Fig. 5 | `figbuild/fig5_match.py` | reads the match tickets |
 | Fig. 6 | `figbuild/fig6_merge.py` | reads the merge ledger |
-| Fig. 7 | `fig7_platform_run.py --panel d1|d2`, `fig7_platform_h2.py`, `fig7_v9_qcjson.py`, `figbuild/fig7a_workflow.py`, `figbuild/fig7_v4_panels.py`, `figbuild/fig7_v4_compose.py` | platform runs first; `fig7_v9_qcjson.py` must run after `fig7_v9_post.py` |
+| Fig. 7 | `fig7_platform_run.py --panel d1|d2`, `fig7_platform_h2.py`, `fig7_v9_qcjson.py`, `figbuild/fig7a_workflow.py`, `figbuild/fig7_v4_panels.py`, `figbuild/fig7_v4_compose.py`, `figbuild/fig7_tight_compose.py` | platform runs first; `fig7_v9_qcjson.py` must run after `fig7_v9_post.py`; `fig7_tight_compose.py` crops the blank bands of the panel PDF/PNG files placed in `figbuild/src/` and stacks them into the final 180 x 157.7 mm figure in `figbuild/out/` |
 | Fig. S1 | `figS1_data.py` | |
 | Fig. S2 | `figS2_data.py`, `figS2_gp502_extract.py` | |
 | Fig. S3 | `figS3_selection.py` | writes `FigS3_dnngp` |

@@ -231,8 +231,15 @@ def panel_b(ax, qc, maf_hist):
     S.despine(a1)
     ax.text(9.5, top + 0.8, "MAF spectrum", fontsize=F(4.6), color=INK,
             fontweight="bold", va="bottom")
-    ax.text(9.5, bot - 8.2, "band = p25\u2013p75, line = median",
-            fontsize=F(3.4), color=MUTE, va="top")
+    ly = bot - 9.2                      # centre of the legend row
+    ax.add_patch(Rectangle((9.5, ly - 1.15), 6.0, 2.3, facecolor=ACC,
+                           alpha=0.15, edgecolor="none", zorder=2))
+    ax.text(16.3, ly, "p25\u2013p75", fontsize=F(3.4), color=MUTE, va="center",
+            ha="left")
+    ax.plot([26.6, 32.0], [ly, ly], color=ACC, lw=0.8, solid_capstyle="butt",
+            zorder=3)
+    ax.text(32.8, ly, "median", fontsize=F(3.4), color=MUTE, va="center",
+            ha="left")
 
     # b2 marker missingness（按类别计数，给出 y 轴）
     a2 = fig_ax([52.7 / W, bot / H, 36.6 / W, (top - bot) / H])
@@ -314,8 +321,15 @@ def panel_b(ax, qc, maf_hist):
     # 0 值列与对数段之间是 symlog 的线性区（0 → 0.01%），不放断轴标记
     ax.text(BX, top + 0.8, "residual heterozygosity", fontsize=F(4.6), color=INK,
             fontweight="bold", va="bottom")
-    ax.text(BX, bot - 8.2, "dot = panel \u00b7 \u25cb no het class / source-imputed",
-            fontsize=F(3.1), color=MUTE, va="top")
+    ly3 = bot - 9.2
+    ax.scatter([BX + 1.1], [ly3], s=6.8, color=ACC, linewidths=0, zorder=4)
+    ax.text(BX + 2.8, ly3, "panel", fontsize=F(3.1), color=MUTE, va="center",
+            ha="left")
+    xo = BX + 10.6
+    ax.scatter([xo], [ly3], s=6.8, facecolor="white", edgecolor=WARN,
+               linewidths=0.55, zorder=4)
+    ax.text(xo + 1.7, ly3, "no het class / source-imputed", fontsize=F(3.1),
+            color=MUTE, va="center", ha="left")
 
     # 编码族：三族 + 无 gs_core 层。2026-11-18 起交付 gs_core 的缺失码统一为 NaN，
     # 不再有 −1 哨兵，所以这里只按"哪些取值构成本面板的剂量刻度"分类，

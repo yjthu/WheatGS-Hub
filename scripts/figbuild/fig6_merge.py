@@ -46,8 +46,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import figstyle as S                                        # noqa: E402
 
 MM = S.MM
-W, H = 180.0, 137.5
-A_H, BC_H, GAP = 33.5, 96.0, 3.0
+W, H = 180.0, 147.0
+A_H, BC_H, GAP = 33.0, 107.0, 2.0
+RC_GAP = (2.5, 4.5)          # gaps c-d and d-e
+RC_H = (36.0, 33.0, 31.0)   # c, d, e: verdict, phenotype gate, kinship gate
 FIG = None
 CANVAS = None
 DATA = None
@@ -150,7 +152,7 @@ def ptitle(x, y_top, letter, title):
     S.remember(letter, title)
     CANVAS.text(max(x, 0.8), y_top, letter, fontsize=8.4, color="black",
                 fontweight="bold", va="top", ha="left")
-    if os.environ.get("FIG_TITLES", "1") != "0":
+    if os.environ.get("FIG_TITLES", "0") != "0":
         CANVAS.text(x + 6.4, y_top - 0.3, title, fontsize=FS_TITLE, color=INK,
                     fontweight="bold", va="top", ha="left")
 
@@ -319,7 +321,7 @@ def panel_b(y0, h):
                     ha="center", va="bottom")
     CANVAS.plot([1.6, 103.0], [ytop - 1.4] * 2, color=RULE, lw=0.5)
 
-    rh, sq = 8.6, 3.2
+    rh, sq = 10.0, 3.2
     SC = 35.0                      # mm per unit of delta; zero sits at C_ZERO
     for i, r in enumerate(rows):
         y = ytop - 4.2 - i * rh
@@ -375,7 +377,7 @@ def panel_c(x0, y0, h):
     ptitle(x0, y0 + h, "c", "Verdict against measured gain")
     rows = rd("fig5_g_verdicts.tsv")
     order = ["refused", "same lines", "unmeasured", "passed"]
-    ax = ax_at(x0 + 9.5, y0 + 7.0, 56.5, 28.0)
+    ax = ax_at(x0 + 9.5, y0 + 7.0, 56.5, 21.5)
     rng = np.random.default_rng(20261121)
     for i, g in enumerate(order):
         v = [float(r["mean_delta"]) for r in rows if r["group"] == g]
@@ -445,9 +447,45 @@ def panel_c(x0, y0, h):
 
 # ================================================================== d
 def panel_d(x0, y0, h):
-    ptitle(x0, y0 + h, "d", "Kinship threshold and retained units")
+    """L1, the phenotype gate: pooling gain across |d| bins."""
+    ptitle(x0, y0 + h, "d", "Phenotype threshold and pooling gain")
+    rows = rd("fig4_k_dcliff.tsv")
+    ax = ax_at(x0 + 9.5, y0 + 8.0, 56.5, 20.3)
+    y = np.array([float(r["mean_delta"]) for r in rows])
+    lo = np.array([float(r["ci_lo"]) for r in rows])
+    hi = np.array([float(r["ci_hi"]) for r in rows])
+    x = np.arange(len(rows))
+    for i in range(len(rows)):
+        ax.plot([i, i], [lo[i], hi[i]], color=ACC, lw=0.9, zorder=2,
+                solid_capstyle="butt")
+        ax.plot([i - 0.10, i + 0.10], [lo[i], lo[i]], color=ACC, lw=0.8,
+                zorder=2)
+        ax.plot([i - 0.10, i + 0.10], [hi[i], hi[i]], color=ACC, lw=0.8,
+                zorder=2)
+        ax.scatter(x[i], y[i], s=17, color=ACC, edgecolor="white", lw=0.45,
+                   zorder=4)
+    ax.axhline(0, color=INK, lw=0.7, zorder=2)
+    ax.axvline(3.5, color=WARN, lw=0.9, ls=(0, (2.4, 1.8)), zorder=1)
+    ax.text(3.42, 0.265, "0.20 default", fontsize=F(2.5), color=WARN,
+            ha="right", va="top")
+    ax.set_xlim(-0.6, 6.6)
+    ax.set_ylim(-0.085, 0.275)
+    ax.set_xticks(x)
+    ax.set_xticklabels(["0\u20130.05", "0.05\u20130.10", "0.10\u20130.15",
+                        "0.15\u20130.20", "0.20\u20130.30", "0.30\u20130.50",
+                        ">0.50"], fontsize=5.2, rotation=35, ha="right",
+                       rotation_mode="anchor")
+    ax.set_yticks([0, 0.1, 0.2])
+    ax.set_yticklabels(["0", "0.1", "0.2"])
+    frame(ax, xlabel="$|d|$ bin (target vs donor phenotype)",
+          ylabel="mean pooling $\\Delta r$")
+
+
+# ================================================================== e
+def panel_e(x0, y0, h):
+    ptitle(x0, y0 + h, "e", "Kinship threshold and retained units")
     rows = rd("fig6_d_kp90.tsv")
-    ax = ax_at(x0 + 9.5, y0 + 9.0, 56.5, 29.0)
+    ax = ax_at(x0 + 9.5, y0 + 8.0, 56.5, 17.5)
     x = [float(r["threshold"]) for r in rows]
     y = [float(r["mean_delta_kept"]) for r in rows]
     n = [int(r["n_kept"]) for r in rows]
@@ -463,38 +501,33 @@ def panel_d(x0, y0, h):
                        Line2D([], [], marker="o", ms=2.6, ls="none", color=WARN,
                               alpha=0.75, label="< 300 units"),
                        Line2D([], [], color=WARN, lw=0.9, ls=(0, (2.4, 1.8)),
-                              label="0.10 gate")],
-              loc="lower left", frameon=False, fontsize=5.0, handlelength=1.6,
-              handletextpad=0.5, labelspacing=0.32, borderaxespad=0.3)
+                              label="0.10 default")],
+              loc="lower left", frameon=False, fontsize=4.8, handlelength=1.4,
+              handletextpad=0.5, labelspacing=0.22, borderaxespad=0.15)
     best = max(rows, key=lambda r: float(r["mean_delta_kept"]))
-    # 一行而不是两行：轴高 27 mm，标题底边到峰值点顶边只剩 5.9 mm，
-    # 两行标注（5.2 mm）放进去必然压到轴标题（_qa_fig6_text 抓到 1.28 mm2 重叠）。
-    # 两行、整块落在 0.10 竖虚线左侧：一行版会横穿虚线（文字压线，文字相交检查抓不到）
-    ax.annotate("0.10: %+.3f\n%d retained, %.0f%% positive"
+    ax.annotate("0.10: %+.3f\n%d kept, %.0f%% positive"
                 % (float(best["mean_delta_kept"]), int(best["n_kept"]),
                    100 * float(best["share_positive_kept"])),
                 xy=(0.10, float(best["mean_delta_kept"])),
-                xytext=(0.053, 0.130), fontsize=F(2.5), color=WARN,
+                xytext=(0.111, 0.140), fontsize=F(2.5), color=WARN,
                 ha="left", va="center", linespacing=1.35,
                 arrowprops=dict(arrowstyle="-", color=WARN, lw=0.5,
                                 shrinkA=0, shrinkB=3))
     turn = [r for r in rows if abs(float(r["threshold"]) - 0.12) < 1e-6][0]
-    # 一行、压在水段下方：两行版会顶到 y = -0.031 那条水平段
     ax.annotate("0.12: \u2212%.3f \u00b7 %d units"
                 % (abs(float(turn["mean_delta_kept"])), int(turn["n_kept"])),
                 xy=(0.12, float(turn["mean_delta_kept"])),
-                xytext=(0.124, -0.052), fontsize=F(2.5), color=WARN,
-                ha="left", va="center", linespacing=1.35,
+                xytext=(0.170, -0.082), fontsize=F(2.5), color=WARN,
+                ha="right", va="center", linespacing=1.35,
                 arrowprops=dict(arrowstyle="-", color=WARN, lw=0.5,
                                 shrinkA=0, shrinkB=3))
     ax.set_xlim(0.052, 0.172)
-    ax.set_ylim(-0.066, 0.152)
+    ax.set_ylim(-0.155, 0.185)
     ax.set_xticks([0.06, 0.08, 0.10, 0.12, 0.15])
     ax.set_yticks([-0.04, 0, 0.04, 0.08, 0.12])
     ax.set_yticklabels(["\u22120.04", "0", "0.04", "0.08", "0.12"])
-    frame(ax, xlabel="kinship gate (kp90 must exceed)",
+    frame(ax, xlabel="kinship threshold (kp90)",
           ylabel="mean $\\Delta r$ retained")
-    stitle(ax, "marker area, units retained;  one pool of 856 units")
 
 
 # ================================================================== main
@@ -521,11 +554,15 @@ def main():
     y = H - 2.5
     y -= A_H
     panel_a(y, A_H)
-    y -= GAP + BC_H
-    assert abs(y - 2.5) < 0.02, "row budget drifted: %.2f mm left" % y
-    panel_b(y, BC_H)
-    panel_c(107.5, y + 46.0 + 3.0, 47.0)
-    panel_d(107.5, y, 46.0)
+    panel_b(2.5, BC_H)
+    hc, hd, he = RC_H
+    gcd, gde = RC_GAP
+    rtop = H - 2.5 - A_H - GAP
+    assert abs((rtop - 2.5) - (hc + hd + he + gcd + gde)) < 0.01, \
+        "right column budget drifted: %.2f mm" % (rtop - 2.5)
+    panel_c(107.5, rtop - hc, hc)
+    panel_d(107.5, rtop - hc - gcd - hd, hd)
+    panel_e(107.5, 2.5, he)
 
     S.save(FIG, out, "Fig6_merge", png_dpi=a.png_dpi)
     print("wrote", os.path.join(out, "Fig6_merge.pdf"))
