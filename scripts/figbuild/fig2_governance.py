@@ -570,7 +570,7 @@ def panel_e(ax, merged, gate):
     # 左：合并筛选流程（四道门，数字是主角，判据挂在其后的短句里）
     cascade = [("73", "directional comparisons"),
                ("37", "same genotyping platform"),
-               ("6", "share a trait with |Cohen\u2019s $d$| < 0.20"),
+               ("6", "directions passing all four criteria"),
                ("2", "panels built: kp90 > 0.10, no shared lines, gain > 0")]
     cy = [50.4, 46.2, 42.0, 37.8]
     for i, (n, crit) in enumerate(cascade):
@@ -710,7 +710,7 @@ def panel_e(ax, merged, gate):
     # pm 是 main() 的局部变量，panel_e 只能从 gate 里取
     _pm = gate["pm"]
     _n_used = sum(1 for r in _pm if r["verdict"] in ("can_pool", "passes_but_no_gain"))
-    ax.text(66.0, 7.2, "%d of %d comparisons share no usable trait"
+    ax.text(66.0, 7.2, "%d of %d directions did not pass all four criteria"
             % (len(_pm) - _n_used, len(_pm)),
             fontsize=F(3.0), color=MUTE, va="center")
 
