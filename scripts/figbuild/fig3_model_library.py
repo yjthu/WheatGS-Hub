@@ -60,6 +60,7 @@ def rd(p):
     with open(p, encoding="utf-8") as fh: return list(csv.DictReader(fh, delimiter="\t"))
 def head(ax,x,y,letter,title,sub=None):
     S.remember(letter,title)
+    letter = letter.upper()
     ax.text(x,y,letter,fontsize=8,fontweight="bold",color="black",va="top")
     if os.environ.get("FIG_TITLES", "1") != "0":
         ax.text(x+6.5,y-0.4,title,fontsize=F(5),color=INK,va="top",fontweight="bold")

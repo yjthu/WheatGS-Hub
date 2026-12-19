@@ -65,6 +65,7 @@ def ax_at(x, y, w, h):
 
 def ptitle(x, y, letter, title):
     S.remember(letter, title)
+    letter = letter.upper()
     CANVAS.text(x, y, letter, fontsize=8.4, color="black",
                 fontweight="bold", va="top", ha="left")
     if os.environ.get("FIG_TITLES", "1") != "0":

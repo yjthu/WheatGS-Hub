@@ -30,6 +30,7 @@ plt.rcParams.update({"font.size": 7.5, "pdf.fonttype": 42, "text.color": INK,
 
 
 def head(fig, letter, title):
+    letter = letter.upper()
     fig.text(0.022, 0.965, letter, fontsize=FS_LETTER, fontweight="bold", color=INK, va="top")
     if os.environ.get("FIG_TITLES", "1") != "0":
         fig.text(0.083, 0.956, title, fontsize=FS_TITLE, color=INK, va="top")
@@ -104,12 +105,12 @@ def _pk(key):
 
 def panel_c():
     """Phenotype distributions: D1 shares one unit, D2 does not."""
-    p1 = str(Path(__file__).resolve().parents[2] / "data_public/fig7_v4/prepared/pheno_f32.npy")
-    p2 = str(Path(__file__).resolve().parents[2] / "data_public/fig7_v4/kasib/prepared/blue_f32.npy")
+    p1 = "/data/YanJ/Project/workbuddy/wheatgs/data_public/fig7_v4/prepared/pheno_f32.npy"
+    p2 = "/data/YanJ/Project/workbuddy/wheatgs/data_public/fig7_v4/kasib/prepared/blue_f32.npy"
     P1 = np.load(p1)
     P2 = np.load(p2)
     cols2 = [l.split("\t") for l in
-             open(str(Path(__file__).resolve().parents[2] / "data_public/fig7_v4/kasib/prepared/blue_cols.tsv"),
+             open("/data/YanJ/Project/workbuddy/wheatgs/data_public/fig7_v4/kasib/prepared/blue_cols.tsv",
                   encoding="utf-8").read().splitlines()[1:]]
     envs = D1_ENVS
 

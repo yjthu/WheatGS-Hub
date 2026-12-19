@@ -153,7 +153,7 @@ mid = (cards[0]["top"] + cards[0]["bot"]) / 2.0
 for a, b in zip(cards[:-1], cards[1:]):
     arrow([(a["right"], mid), (b["x"], mid)])
 
-ax.text(2.6, 41.4, "a", fontsize=9.5, color=INK, fontweight="bold", ha="left", va="bottom")
+ax.text(2.6, 41.4, "A", fontsize=9.5, color=INK, fontweight="bold", ha="left", va="bottom")
 if os.environ.get("FIG_TITLES", "1") != "0":
     ax.text(8.0, 41.6, "Analysis workflow",
         fontsize=8.4, color=INK, ha="left", va="bottom")

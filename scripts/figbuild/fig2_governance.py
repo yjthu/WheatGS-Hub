@@ -91,6 +91,7 @@ def icon(ax, name, cx, cy, size, color=FAINT, lw_u=0.75):
 
 def band(ax, y_top, letter, title, sub=None):
     S.remember(letter, title)
+    letter = letter.upper()
     if letter:
         ax.text(2.0, min(y_top, H - 0.9), letter, fontsize=S.FS["panel"], fontweight="bold",
                 color="black", va="top", ha="left", zorder=20)
@@ -483,7 +484,7 @@ def panel_c(ax, imp, ldb):
 def panel_d(ax, qc, traits):
     y = CD_TOP
     x0 = 121.0
-    ax.text(x0 + 1.0, y, "d", fontsize=S.FS["panel"], fontweight="bold", va="top")
+    ax.text(x0 + 1.0, y, "D", fontsize=S.FS["panel"], fontweight="bold", va="top")
     _t = "Phenotype columns: retention and size"
     S.remember("d", _t)
     ax.text(x0 + 6.0, y - 0.4, _t, fontsize=F(6.0), color=INK,
@@ -717,7 +718,7 @@ def panel_f(ax, qc, have_model):
     """42 包 × 5 指标的条带。行 = 面板（按质量分层排序），列 = 指标。"""
     y = EF_TOP
     x0 = 121.0
-    ax.text(x0 + 1.0, y, "f", fontsize=S.FS["panel"], fontweight="bold", va="top")
+    ax.text(x0 + 1.0, y, "F", fontsize=S.FS["panel"], fontweight="bold", va="top")
     _t = "Quality metrics for the 42 panels"
     S.remember("f", _t)
     ax.text(x0 + 6.0, y - 0.4, _t, fontsize=F(6.0),

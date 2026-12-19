@@ -56,6 +56,7 @@ plt.rcParams.update({"font.size": 6.2, "pdf.fonttype": 42, "text.color": INK,
 
 
 def head(fig, letter, title):
+    letter = letter.upper()
     fig.text(0.022, 0.925, letter, fontsize=FS_LETTER, fontweight="bold", color=INK, va="top")
     if os.environ.get("FIG_TITLES", "1") != "0":
         fig.text(0.040, 0.955, title, fontsize=FS_TITLE, color=INK, va="top")

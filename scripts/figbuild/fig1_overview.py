@@ -82,6 +82,7 @@ def F(v):
 
 def band_head(ax, y_top, letter, title):
     S.remember(letter, title)
+    letter = letter.upper()
     ax.text(2.0, y_top, letter, fontsize=S.FS["panel"], fontweight="bold", color="black",
             va="top", ha="left", zorder=20)
     # 带标题不得大过面板字母（Fig4/5/6 都是"字母 > 标题"）；6.0 的字号下限会把

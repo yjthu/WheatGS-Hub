@@ -129,6 +129,7 @@ def ax_at(x, y, w, h):
 def ptitle(x, y_top, letter, title):
     """Panel letter and title on the canvas, in mm (Fig3 convention)."""
     S.remember(letter, title)
+    letter = letter.upper()
     CANVAS.text(max(x, 0.8), min(y_top, H - 0.9), letter, fontsize=8, color="black", fontweight="bold",
                 va="top", ha="left")
     if os.environ.get("FIG_TITLES", "0") != "0":

@@ -50,6 +50,7 @@ D = json.load(open(os.path.join(OUT, "s6_v2_stats.json"), encoding="utf-8"))
 
 
 def head(fig, letter, title):
+    letter = letter.upper()
     fig.text(0.030, 0.932, letter, fontsize=FS_LETTER, fontweight="bold", color=INK, va="top")
     if os.environ.get("FIG_TITLES", "1") != "0":
         fig.text(0.098, 0.955, title, fontsize=FS_TITLE, color=INK, va="top")
