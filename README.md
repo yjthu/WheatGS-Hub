@@ -48,11 +48,11 @@ Scripts are run from the repository root and take the pack root explicitly, e.g.
 | Fig. 5 | `figbuild/fig5_match.py` | reads the match tickets |
 | Fig. 6 | `figbuild/fig6_merge.py` | reads the merge ledger |
 | Fig. 7 | `fig7_platform_run.py --panel d1|d2`, `fig7_platform_h2.py`, `fig7_v9_qcjson.py`, `figbuild/fig7a_workflow.py`, `figbuild/fig7_v4_panels.py`, `figbuild/fig7_v4_compose.py`, `figbuild/fig7_tight_compose.py` | platform runs first; `fig7_v9_qcjson.py` must run after `fig7_v9_post.py`; `fig7_tight_compose.py` crops the blank bands of the panel PDF/PNG files placed in `figbuild/src/` and stacks them into the final 180 x 157.7 mm figure in `figbuild/out/` |
-| Fig. S1 | `figS1_data.py` | |
-| Fig. S2 | `figS2_data.py`, `figS2_gp502_extract.py` | |
-| Fig. S3 | `figS3_selection.py` | writes `FigS3_dnngp` |
-| Fig. S4 | `figS4_data.py` | coverage data |
-| Fig. S5 | `figbuild/figS4_criteria.py` | writes `FigS4_criteria.pdf`; renamed on delivery |
+| Fig. S1 | `figbuild/figS1_assets.py` (data: `figS1_data.py`) | writes `FigS1_assets` |
+| Fig. S2 | `figbuild/figS2_phenotype.py` (data: `figS2_data.py`, `figS2_gp502_extract.py`) | writes `FigS2_phenotype` |
+| Fig. S3 | `figS3_selection.py` (repository root, not `figbuild/`) | writes `FigS3_dnngp`; do not use the archived `figS3_service.py` |
+| Fig. S4 | `figbuild/figS4_coverage.py` (data: `figS4_data.py`) | writes `FigS4_coverage` |
+| Fig. S5 | `figbuild/figS4_criteria.py` | writes `FigS4_criteria.pdf`; renamed to `FigS5_criteria` on delivery |
 | Fig. S6 | `figbuild/figS6_bc.py`, `figbuild/figS6_de.py`, `figbuild/figS6_compose.py` | panels then compose |
 
 Tooling shared by the figures: `figbuild/figstyle.py`, `figbuild/icons.py`,
@@ -101,3 +101,6 @@ Outputs go under the repository itself (`work/`, `figures/`), which are ignored 
 ## Licence
 
 Code: MIT (see `LICENSE`). The released data packs and the external datasets keep their own licences.
+
+
+Builder-to-output mapping is authoritative in `scripts/figbuild/FIGURE_MAP.tsv`; legacy builders were archived under `scripts/figbuild/_archive_20261219/` on the build machine and must not be used for figures.
