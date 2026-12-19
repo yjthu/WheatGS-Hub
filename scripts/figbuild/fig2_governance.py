@@ -487,8 +487,9 @@ def panel_d(ax, qc, traits):
     ax.text(x0 + 1.0, y, "D", fontsize=S.FS["panel"], fontweight="bold", va="top")
     _t = "Phenotype columns: retention and size"
     S.remember("d", _t)
-    ax.text(x0 + 6.0, y - 0.4, _t, fontsize=F(6.0), color=INK,
-            va="top", fontweight="bold")
+    if os.environ.get("FIG_TITLES", "1") != "0":
+        ax.text(x0 + 6.0, y - 0.4, _t, fontsize=F(6.0), color=INK,
+                va="top", fontweight="bold")
     ax.text(x0 + 1.0, y - 4.2, "94,725 trait \u00d7 statistic \u00d7 environment columns",
             fontsize=F(3.5), color=MUTE, va="top")
 
@@ -721,8 +722,9 @@ def panel_f(ax, qc, have_model):
     ax.text(x0 + 1.0, y, "F", fontsize=S.FS["panel"], fontweight="bold", va="top")
     _t = "Quality metrics for the 42 panels"
     S.remember("f", _t)
-    ax.text(x0 + 6.0, y - 0.4, _t, fontsize=F(6.0),
-            color=INK, va="top", fontweight="bold")
+    if os.environ.get("FIG_TITLES", "1") != "0":
+        ax.text(x0 + 6.0, y - 0.4, _t, fontsize=F(6.0),
+                color=INK, va="top", fontweight="bold")
 
     order = {"A": 0, "B": 1, "C": 2, "R": 3, "?": 4}
     rows = sorted(qc, key=lambda r: (order.get(r["tier"], 9),
