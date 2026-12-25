@@ -1,0 +1,6 @@
+tier	src	dst	trait	column	r_expected	model	cov	n_cross	r_cross	r_dstCV	transfer_eff	col_pair
+T4	CIMMYT_GCA1205	CIMMYT_130K	LDG	LDG|BLUE|irrigated_Mexico	0.2452	lightgbm	0.5546	6240	0.0976	0.5523	0.177	same_env_col
+T4	CIMMYT_GCA1205	CIMMYT_130K	YLD	YLD|BLUE|Pusa_India	0.6171	menet	0.5546	814	0.5739	0.7697	0.746	same_env_col
+T4	CIMMYT_GCA1205	CIMMYT_130K	TKW	TKW|BLUE|g	0.5937	menet	0.5546	1689	0.518	0.6897	0.751	same_env_col
+T4	CIMMYT_GCA1205	CIMMYT_130K	HD	HD|BLUE|irrigated_Mexico	0.4917	rf	0.5546	1689	0.3836	0.6483	0.592	same_env_col
+T4	CIMMYT_GCA1205	CIMMYT_130K	GPC	GPC|BLUE|on_a_12.5%_moisture_basis	0.563	rkhs	0.5546	1689	0.5634	0.7119	0.791	same_env_col

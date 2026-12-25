@@ -1,0 +1,85 @@
+{
+ "artifacts": 1793,
+ "bytes": 7182773428,
+ "gb": 6.69,
+ "panels": 31,
+ "traits": 192,
+ "panel_trait": 350,
+ "by_model": {
+  "lightgbm": 305,
+  "rf": 312,
+  "rrblup": 305,
+  "menet": 296,
+  "rkhs": 310,
+  "dnngp": 265
+ },
+ "by_level": {
+  "recommended": 1008,
+  "usable": 410,
+  "archive": 375
+ },
+ "by_model_level": {
+  "lightgbm": {
+   "recommended": 165,
+   "usable": 76,
+   "archive": 64
+  },
+  "rf": {
+   "recommended": 187,
+   "usable": 67,
+   "archive": 58
+  },
+  "rrblup": {
+   "recommended": 169,
+   "usable": 69,
+   "archive": 67
+  },
+  "menet": {
+   "recommended": 173,
+   "usable": 58,
+   "archive": 65
+  },
+  "rkhs": {
+   "recommended": 183,
+   "usable": 63,
+   "archive": 64
+  },
+  "dnngp": {
+   "recommended": 131,
+   "usable": 77,
+   "archive": 57
+  }
+ },
+ "by_format": {
+  "model.txt": 305,
+  "model.joblib": 622,
+  "artifact.npz": 601,
+  "torch_dnngp_v1": 265
+ },
+ "bytes_by_model": {
+  "lightgbm": 109559210,
+  "rf": 519846897,
+  "rrblup": 52372510,
+  "menet": 4619352961,
+  "rkhs": 532179881,
+  "dnngp": 1349461969
+ },
+ "missing_on_disk": 0,
+ "skipped": 0,
+ "failed": 0,
+ "failure_reasons": {
+  "ok": 1793
+ },
+ "median_r_value": 0.4392,
+ "share_r_value_ge_030": 0.7635,
+ "flag_below": 424,
+ "git_commit": "",
+ "models_per_panel_trait": {
+  "6": 244,
+  "2": 22,
+  "5": 26,
+  "4": 21,
+  "3": 17,
+  "1": 20
+ }
+}

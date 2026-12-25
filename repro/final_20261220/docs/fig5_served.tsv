@@ -1,0 +1,12 @@
+panel	label	n_lines	n_markers	best_coverage	best_panel	served_coverage	served_panel	status	self_train_cv	self_train_trait	self_train_lines	borrowed_lo	borrowed_hi
+CIMMYT_130K	CIMMYT 130K	8018	5439	0.5546	CIMMYT_GCA1205	0.5546	CIMMYT_GCA1205	scored				0.0976	0.5739
+IARI_35K	IARI 35K	282	10466	0.3526	GABI_35K			refused	0.269	Fe	282		
+OV-J1	OV-J1	187	1958	0.0	Wheat_6			refused	0.451	YrIT	179		
+OV-P1	OV-P1	187	2952	0.0108	CIMMYT_GCA1205			refused	0.511	YrIT	180		
+SC224	SC224	224	269247	0.0002	CIMMYT_GBS24k			refused	0.377	PH	224		
+T3_NSGCwheat9K_spring	NSGC spring	2149	5036	0.8712	MERGED_WDP_plus_HWWAMP	0.8641	MERGED_WDP_plus_SpringAM_panel	scored				-0.1009	0.4418
+T3_NSGCwheat9K_winter_fac	NSGC winter	1543	4571	0.8262	MERGED_WDP_plus_HWWAMP	0.7952	MERGED_WDP_plus_SpringAM_panel	scored				0.0338	0.2419
+T3_TCAP90K_HWWAMP_SRPN	HWWAMP SRPN	18	16840	0.9356	T3_TCAP90K_HWWAMP			too_few					
+T3_TCAP90K_NAMparents	NAM parents	45	27451	0.9975	MERGED_WDP_plus_SpringAM_panel			too_few					
+T3_TCAP90K_SWWpanel	SWWpanel	305	22326	0.8792	MERGED_WDP_plus_SpringAM_panel	0.8792	MERGED_WDP_plus_SpringAM_panel	scored				0.0553	0.2206
+T3_WDP	WDP (the donor)	788	5901	0.9979	MERGED_WDP_plus_HWWAMP			donor	0.805	Canopy NDVI - index	113		

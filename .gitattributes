@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.xlsx binary
+
+# frozen archive is stored verbatim (its MANIFEST hashes the working bytes)
+repro/** -text

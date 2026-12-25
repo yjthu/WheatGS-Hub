@@ -1,0 +1,1521 @@
+model_panel	query_panel	trait_token	r_transfer	n_train	n_test	n_markers	same_platform	r_cv_source	retention	kp90	fst
+CIMMYT_130K	CIMMYT_GCA1205	BLAST	0.8685	204	88	4055	True	0.4781	1.8167	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	GPC	0.7848	2171	585	4055	True	0.6064	1.2942	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	HD	0.7251	2171	585	4055	True	0.4254	1.7045	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	LDG	0.5181	6363	149	4055	True	0.4491	1.1535	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	LEAFRUST	0.8685	1422	373	4055	True	0.6356	1.3665	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	MD	0.7399	2171	585	4055	True	0.437	1.6933	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	PHT	0.5708	6363	149	4055	True	0.4246	1.3442	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	SEPTORIA	0.6351	1012	276	4055	True	0.3342	1.9003	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	SPOTBLOT	0.7465	1012	276	4055	True	0.4179	1.786	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	STEMRUST	0.8771	2170	585	4055	True	0.495	1.7719	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	STRIPERU	0.6229	2171	585	4055	True	0.4477	1.3911	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	TKW	0.7983	2171	585	4055	True	0.6179	1.2921	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	TW	0.7354	2171	585	4055	True	0.5819	1.2638	0.1138	0.0074
+CIMMYT_130K	CIMMYT_GCA1205	YLD	0.8232	1247	551	4055	True	0.4651	1.7699	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	BLAST	0.5902	88	204	4055	True	0.6488	0.9096	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	GPC	0.6328	585	2171	4055	True	0.5742	1.102	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	HD	0.5066	585	2171	4055	True	0.4066	1.2461	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	LDG	0.1706	149	6363	4055	True	0.2438	0.6998	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	LEAFRUST	0.6381	373	1422	4055	True	0.5378	1.1864	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	MD	0.547	585	2171	4055	True	0.3757	1.4558	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	PHT	0.1978	149	6363	4055	True	0.0978	2.0219	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	SEPTORIA	0.4154	276	1012	4055	True	0.198	2.0984	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	SPOTBLOT	0.4586	276	1012	4055	True	0.4239	1.0818	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	STEMRUST	0.7275	585	2170	4055	True	0.5482	1.327	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	STRIPERU	0.4808	585	2171	4055	True	0.2992	1.6073	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	TKW	0.6098	585	2171	4055	True	0.5567	1.0953	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	TW	0.5667	585	2171	4055	True	0.5738	0.9876	0.1138	0.0074
+CIMMYT_GCA1205	CIMMYT_130K	YLD	0.7157	551	1247	4055	True	0.4234	1.6903	0.1138	0.0074
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Anthesis time - Julian date (JD)	0.2621	472	2085	3360	True	0.6592	0.3976	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Barley yellow dwarf plant response - 1-9 response scale	-0.0839	168	349	3360	True	0.1661	-0.5053	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Flag leaf angle - 1-9 Leaf Angle Rating	0.0741	485	1139	3360	True	0.3191	0.2321	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Glaucousness - 1-9 Glaucousness Rating	0.1055	482	1147	3360	True	0.5781	0.1825	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Glume pubescence presence - 0-1 Absence/Presence	0.1029	485	1149	3360	True	0.469	0.2193	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Grain weight - 1000 kernels - g/1000 grain	0.1515	468	1955	3360	True	0.531	0.2853	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Heading time - Julian date (JD)	0.0661	485	901	3360	True	0.6674	0.099	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Hessian fly damage - 1-9 response scale	0.0703	168	345	3360	True	0.2987	0.2352	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Leaf rust plant response - 0-9 Mc Neal scale	0.1855	184	421	3360	True	0.4918	0.3772	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Lodging incidence - 0-9 percentage scale	-0.1826	150	518	3360	True	0.2306	-0.7919	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Plant height - cm	0.1077	485	1149	3360	True	0.6844	0.1573	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Rachis length - mm	-0.0216	170	946	3360	True	0.1462	-0.1478	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Soil borne mosaic plant response - 0-9 Response Scale	-0.5479	33	27	3360	True			0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Spike shattering - %	0.0822	485	1149	3360	True	0.0688	1.1949	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Spikelet number - spikelet/spike	-0.0017	148	868	3360	True	0.3497	-0.0048	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Stem rust severity - 0-9 percentage scale	0.1028	310	1248	3360	True	0.5958	0.1726	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Stripe rust plant response - 0-9 Mc Neal scale	-0.0495	485	2092	3360	True	0.5678	-0.0872	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_spring	Stripe rust severity - %	0.1315	485	2092	3360	True	0.7277	0.1807	0.0602	0.3156
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Anthesis time - Julian date (JD)	0.1272	472	1091	3099	True	0.6592	0.193	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Barley yellow dwarf plant response - 1-9 response scale	-0.1073	168	283	3099	True	0.1661	-0.6459	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Grain weight - 1000 kernels - g/1000 grain	-0.0118	468	1418	3099	True	0.531	-0.0222	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Heading time - Julian date (JD)	0.1035	485	621	3099	True	0.6674	0.1551	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Heading time - day	0.1559	37	1510	3099	True			-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Hessian fly damage - 1-9 response scale	-0.0534	168	215	3099	True	0.2987	-0.1787	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Leaf rust plant response - 0-9 Mc Neal scale	-0.0073	184	265	3099	True	0.4918	-0.0148	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Lodging incidence - 0-9 percentage scale	0.0825	150	176	3099	True	0.2306	0.3579	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Plant height - cm	0.1519	485	1100	3099	True	0.6844	0.2219	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Rachis length - mm	0.0554	170	580	3099	True	0.1462	0.3791	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Soil borne mosaic plant response - 0-9 Response Scale	0.0062	33	248	3099	True			-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Spikelet number - spikelet/spike	-0.0331	148	548	3099	True	0.3497	-0.0946	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Stem rust severity - 0-9 percentage scale	0.0079	310	46	3099	True	0.5958	0.0132	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Stripe rust plant response - 0-9 Mc Neal scale	-0.237	485	1306	3099	True	0.5678	-0.4175	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_NSGCwheat9K_winter_fac	Stripe rust severity - %	0.0369	485	1306	3099	True	0.7277	0.0507	-0.0106	0.3555
+T3_NSGCwheat9K_4X	T3_TCAP90K_CSRVAL14	Anthesis time - Julian date (JD)	0.2962	472	120	2052	False	0.6592	0.4493	0.1082	0.3765
+T3_NSGCwheat9K_4X	T3_TCAP90K_CSRVAL14	Plant height - cm	0.0987	485	120	2052	False	0.6844	0.1442	0.1082	0.3765
+T3_NSGCwheat9K_4X	T3_TCAP90K_HWWAMP	Anthesis time - Julian date (JD)	0.254	472	282	2156	False	0.6592	0.3853	0.0153	0.3809
+T3_NSGCwheat9K_4X	T3_TCAP90K_HWWAMP	Grain weight - 1000 kernels - g/1000 grain	-0.0502	468	282	2156	False	0.531	-0.0946	0.0153	0.3809
+T3_NSGCwheat9K_4X	T3_TCAP90K_HWWAMP	Heading time - Julian date (JD)	0.0015	485	282	2156	False	0.6674	0.0022	0.0153	0.3809
+T3_NSGCwheat9K_4X	T3_TCAP90K_HWWAMP	Heading time - day	0.0447	37	282	2156	False			0.0153	0.3809
+T3_NSGCwheat9K_4X	T3_TCAP90K_HWWAMP	Plant height - cm	0.033	485	281	2156	False	0.6844	0.0483	0.0153	0.3809
+T3_NSGCwheat9K_4X	T3_TCAP90K_HWWAMP	Spikelet number - spikelet/spike	-0.0953	148	282	2156	False	0.3497	-0.2725	0.0153	0.3809
+T3_NSGCwheat9K_4X	T3_TCAP90K_HWWAMP	Stripe rust severity - %	0.1918	485	41	2156	False	0.7277	0.2636	0.0153	0.3809
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Anthesis time - Julian date (JD)	0.2091	472	30	2792	False	0.6592	0.3172	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Flag leaf angle - 1-9 Leaf Angle Rating	0.442	485	30	2792	False	0.3191	1.385	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Glaucousness - 1-9 Glaucousness Rating	0.1421	482	30	2792	False	0.5781	0.2458	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels - g/1000 grain	0.2812	468	30	2792	False	0.531	0.5295	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Heading time - Julian date (JD)	0.3913	485	30	2792	False	0.6674	0.5863	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Lodging incidence - 0-9 percentage scale	0.2314	150	30	2792	False	0.2306	1.0031	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Plant height - cm	0.1345	485	30	2792	False	0.6844	0.1965	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Spike shattering - %	0.2074	485	16	2792	False	0.0688	3.0147	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Spikelet number - spikelet/spike	0.3249	148	30	2792	False	0.3497	0.929	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_LeafRustPanel	Stripe rust plant response - 0-9 Mc Neal scale	-0.0751	485	16	2792	False	0.5678	-0.1323	0.0105	0.2914
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Flag leaf angle - 1-9 Leaf Angle Rating	0.2722	485	30	2604	False	0.3191	0.8529	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Grain weight - 1000 kernels - g/1000 grain	0.0128	468	259	2604	False	0.531	0.0241	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Heading time - Julian date (JD)	0.0039	485	255	2604	False	0.6674	0.0059	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Lodging incidence - 0-9 percentage scale	0.3397	150	19	2604	False	0.2306	1.4727	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Plant height - cm	0.1115	485	259	2604	False	0.6844	0.1629	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Spike shattering - %	0.1611	485	30	2604	False	0.0688	2.3419	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Spikelet number - spikelet/spike	0.0358	148	30	2604	False	0.3497	0.1023	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Stripe rust plant response - 0-9 Mc Neal scale	0.0014	485	30	2604	False	0.5678	0.0024	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SWWpanel	Stripe rust severity - %	-0.1668	485	30	2604	False	0.7277	-0.2292	0.0181	0.3355
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Anthesis time - Julian date (JD)	0.1371	472	234	2861	False	0.6592	0.208	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Flag leaf angle - 1-9 Leaf Angle Rating	0.1118	485	234	2861	False	0.3191	0.3502	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Glaucousness - 1-9 Glaucousness Rating	0.2421	482	234	2861	False	0.5781	0.4189	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels - g/1000 grain	0.2169	468	234	2861	False	0.531	0.4084	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Heading time - Julian date (JD)	0.0866	485	234	2861	False	0.6674	0.1298	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Lodging incidence - 0-9 percentage scale	-0.0167	150	228	2861	False	0.2306	-0.0723	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.2197	485	234	2861	False	0.6844	0.321	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Spike shattering - %	-0.0011	485	137	2861	False	0.0688	-0.0155	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Spikelet number - spikelet/spike	0.0819	148	124	2861	False	0.3497	0.2342	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Stripe rust plant response - 0-9 Mc Neal scale	0.0177	485	137	2861	False	0.5678	0.0312	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_SpringAM_panel	Stripe rust severity - %	-0.068	485	234	2861	False	0.7277	-0.0935	0.0415	0.2887
+T3_NSGCwheat9K_4X	T3_TCAP90K_YQV14	Anthesis time - Julian date (JD)	0.219	472	199	2045	False	0.6592	0.3322	0.0477	0.3939
+T3_NSGCwheat9K_4X	T3_TCAP90K_YQV14	Plant height - cm	-0.108	485	219	2045	False	0.6844	-0.1578	0.0477	0.3939
+T3_NSGCwheat9K_4X	T3_WDP	Anthesis time - Julian date (JD)	0.3645	472	77	3472	False	0.6592	0.553	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Flag leaf angle - 1-9 Leaf Angle Rating	0.0706	485	83	3472	False	0.3191	0.2211	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Glaucousness - 1-9 Glaucousness Rating	0.1348	482	83	3472	False	0.5781	0.2333	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Glume pubescence presence - 0-1 Absence/Presence	-0.1655	485	25	3472	False	0.469	-0.3528	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Grain weight - 1000 kernels - g/1000 grain	0.1183	468	83	3472	False	0.531	0.2228	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Heading time - Julian date (JD)	0.0595	485	77	3472	False	0.6674	0.0892	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Heading time - day	0.0278	37	77	3472	False			-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Lodging incidence - 0-9 percentage scale	-0.1316	150	81	3472	False	0.2306	-0.5704	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Plant height - cm	-0.1136	485	105	3472	False	0.6844	-0.166	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Rachis length - mm	-0.1071	170	16	3472	False	0.1462	-0.7325	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Spike shattering - %	0.1388	485	105	3472	False	0.0688	2.0182	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Spikelet number - spikelet/spike	0.0531	148	83	3472	False	0.3497	0.1519	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Stem rust severity - 0-9 percentage scale	0.2239	310	15	3472	False	0.5958	0.3758	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Stripe rust plant response - 0-9 Mc Neal scale	-0.1439	485	105	3472	False	0.5678	-0.2534	-0.0273	0.3178
+T3_NSGCwheat9K_4X	T3_WDP	Stripe rust severity - %	-0.0516	485	105	3472	False	0.7277	-0.0709	-0.0273	0.3178
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Anthesis time - Julian date (JD)	0.212	2085	472	3360	True	0.6875	0.3084	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Barley yellow dwarf plant response - 1-9 response scale	0.0113	349	168	3360	True	0.2244	0.0506	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Flag leaf angle - 1-9 Leaf Angle Rating	0.0483	1139	485	3360	True	0.4771	0.1012	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Glaucousness - 1-9 Glaucousness Rating	-0.0284	1147	482	3360	True	0.5925	-0.048	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Glume pubescence presence - 0-1 Absence/Presence	0.098	1149	485	3360	True	0.5876	0.1667	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Grain weight - 1000 kernels - g/1000 grain	0.1999	1955	468	3360	True	0.7351	0.272	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Heading time - Julian date (JD)	0.2166	901	485	3360	True	0.1924	1.1255	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Hessian fly damage - 1-9 response scale	0.0663	345	168	3360	True	0.0731	0.9068	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Leaf rust plant response - 0-9 Mc Neal scale	-0.1482	421	184	3360	True	0.4938	-0.3	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Lodging incidence - 0-9 percentage scale	0.0785	518	150	3360	True	0.6344	0.1237	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Plant height - cm	0.181	1149	485	3360	True	0.6383	0.2835	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Rachis length - mm	0.0784	946	170	3360	True	0.2786	0.2814	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Spike shattering - %	0.052	1149	485	3360	True	0.4011	0.1297	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Spikelet number - spikelet/spike	-0.0036	868	148	3360	True	0.4104	-0.0088	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Stem rust severity - 0-9 percentage scale	0.3193	1248	310	3360	True	0.7219	0.4423	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Stripe rust plant response - 0-9 Mc Neal scale	0.1433	2092	485	3360	True	0.7273	0.197	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_4X	Stripe rust severity - %	0.3011	2092	485	3360	True	0.7486	0.4022	0.0602	0.3156
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Anthesis time - Julian date (JD)	0.5315	2085	1091	4420	True	0.6875	0.7732	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Barley yellow dwarf plant response - 1-9 response scale	0.349	349	283	4420	True	0.2244	1.5558	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Common bunt spike incidence - %	0.1729	260	138	4420	True	0.5374	0.3217	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Grain lysine content - %	0.1684	418	217	4420	True	0.1091	1.5439	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Grain protein content -  %	0.3023	518	510	4420	True	0.4822	0.6269	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Grain test weight - g/L	0.102	518	482	4420	True	0.1137	0.8976	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Grain weight - 1000 kernels - g/1000 grain	0.3736	1955	1418	4420	True	0.7351	0.5082	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Grain yield - kg/ha	0.2698	518	514	4420	True	0.45	0.5995	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Heading time - Julian date (JD)	-0.2375	901	621	4420	True	0.1924	-1.234	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Hessian fly damage - 1-9 response scale	-0.017	345	215	4420	True	0.0731	-0.2329	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Leaf rust plant response - 0-9 Mc Neal scale	0.0842	421	265	4420	True	0.4938	0.1705	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Lodging incidence - %	-0.186	518	87	4420	True	0.6973	-0.2667	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Lodging incidence - 0-9 percentage scale	0.4695	518	176	4420	True	0.6344	0.7401	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Plant height - cm	0.0118	1149	1100	4420	True	0.6383	0.0184	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Powdery mildew plant response - 0-10 response scale	0.3989	40	432	4420	True	0.3045	1.3099	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Rachis length - mm	0.1172	946	580	4420	True	0.2786	0.4207	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Spikelet number - spikelet/spike	0.1625	868	548	4420	True	0.4104	0.396	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Stem rust severity - 0-9 percentage scale	0.3674	1248	46	4420	True	0.7219	0.5089	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Stripe rust plant response - 0-9 Mc Neal scale	0.3444	2092	1306	4420	True	0.7273	0.4736	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_NSGCwheat9K_winter_fac	Stripe rust severity - %	0.4353	2092	1306	4420	True	0.7486	0.5815	0.156	0.0284
+T3_NSGCwheat9K_spring	T3_TCAP90K_CSRVAL14	Anthesis time - Julian date (JD)	-0.0112	2085	120	2534	False	0.6875	-0.0163	0.1053	0.1392
+T3_NSGCwheat9K_spring	T3_TCAP90K_CSRVAL14	Grain protein content -  %	0.0601	518	120	2534	False	0.4822	0.1247	0.1053	0.1392
+T3_NSGCwheat9K_spring	T3_TCAP90K_CSRVAL14	Grain test weight - g/L	0.0808	518	120	2534	False	0.1137	0.7104	0.1053	0.1392
+T3_NSGCwheat9K_spring	T3_TCAP90K_CSRVAL14	Grain yield - kg/ha	0.1404	518	120	2534	False	0.45	0.312	0.1053	0.1392
+T3_NSGCwheat9K_spring	T3_TCAP90K_CSRVAL14	Plant height - cm	0.0753	1149	120	2534	False	0.6383	0.118	0.1053	0.1392
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Anthesis time - Julian date (JD)	0.1056	2085	282	2672	False	0.6875	0.1537	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Grain protein content -  %	0.0095	518	281	2672	False	0.4822	0.0198	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Grain test weight - g/L	0.1598	518	282	2672	False	0.1137	1.4058	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Grain weight - 1000 kernels - g/1000 grain	0.1313	1955	282	2672	False	0.7351	0.1786	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Grain yield - kg/ha	-0.1884	518	282	2672	False	0.45	-0.4186	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Heading time - Julian date (JD)	0.1021	901	282	2672	False	0.1924	0.5303	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Lodging incidence - %	0.5418	518	15	2672	False	0.6973	0.777	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Plant height - cm	0.2281	1149	281	2672	False	0.6383	0.3573	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Spikelet number - spikelet/spike	-0.0005	868	282	2672	False	0.4104	-0.0012	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_HWWAMP	Stripe rust severity - %	-0.0596	2092	41	2672	False	0.7486	-0.0796	0.0923	0.131
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Anthesis time - Julian date (JD)	0.2073	2085	30	3496	False	0.6875	0.3016	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Flag leaf angle - 1-9 Leaf Angle Rating	0.3134	1139	30	3496	False	0.4771	0.657	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Flag leaf lamina length - cm	-0.4692	866	30	3496	False	0.5909	-0.7941	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Flag leaf lamina width - cm	0.0959	866	30	3496	False	0.5499	0.1743	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Glaucousness - 1-9 Glaucousness Rating	0.0894	1147	30	3496	False	0.5925	0.1509	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Grain protein content -  %	0.4707	518	30	3496	False	0.4822	0.976	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Grain test weight - g/L	-0.5476	518	30	3496	False	0.1137	-4.8178	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels - g/1000 grain	0.2825	1955	30	3496	False	0.7351	0.3843	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Grain yield - kg/ha	0.641	518	30	3496	False	0.45	1.4245	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Heading time - Julian date (JD)	0.7022	901	30	3496	False	0.1924	3.6487	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Lodging incidence - %	0.025	518	30	3496	False	0.6973	0.0359	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Lodging incidence - 0-9 percentage scale	-0.0558	518	30	3496	False	0.6344	-0.0879	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Peduncle length - cm	0.2522	983	30	3496	False	0.6129	0.4115	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Plant height - cm	0.3201	1149	30	3496	False	0.6383	0.5015	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Spike shattering - %	0.2296	1149	16	3496	False	0.4011	0.5724	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Spikelet number - spikelet/spike	-0.4924	868	30	3496	False	0.4104	-1.1997	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_LeafRustPanel	Stripe rust plant response - 0-9 Mc Neal scale	-0.3349	2092	16	3496	False	0.7273	-0.4605	0.1144	0.1161
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	FHB disease index - %	0.4693	189	18	3170	False	0.2097	2.2383	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Flag leaf angle - 1-9 Leaf Angle Rating	-0.0281	1139	30	3170	False	0.4771	-0.0589	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Grain test weight - g/L	-0.2862	518	18	3170	False	0.1137	-2.5181	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Grain weight - 1000 kernels - g/1000 grain	-0.1139	1955	259	3170	False	0.7351	-0.1549	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Grain yield - kg/ha	0.0373	518	258	3170	False	0.45	0.083	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Heading time - Julian date (JD)	0.0409	901	255	3170	False	0.1924	0.2124	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Lodging incidence - 0-9 percentage scale	0.1624	518	19	3170	False	0.6344	0.256	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Plant height - cm	0.1148	1149	259	3170	False	0.6383	0.1798	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Powdery mildew plant response - 0-10 response scale	0.3077	40	17	3170	False	0.3045	1.0102	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Spike shattering - %	0.2243	1149	30	3170	False	0.4011	0.5592	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Spikelet number - spikelet/spike	0.2014	868	30	3170	False	0.4104	0.4908	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Stripe rust plant response - 0-9 Mc Neal scale	0.3183	2092	30	3170	False	0.7273	0.4376	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SWWpanel	Stripe rust severity - %	0.1953	2092	30	3170	False	0.7486	0.2609	0.0769	0.116
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Anthesis time - Julian date (JD)	0.0871	2085	234	3574	False	0.6875	0.1267	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Flag leaf angle - 1-9 Leaf Angle Rating	0.0069	1139	234	3574	False	0.4771	0.0146	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Flag leaf lamina length - cm	-0.049	866	234	3574	False	0.5909	-0.0829	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Flag leaf lamina width - cm	0.0498	866	234	3574	False	0.5499	0.0906	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Glaucousness - 1-9 Glaucousness Rating	0.0608	1147	234	3574	False	0.5925	0.1026	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Grain protein content -  %	0.6067	518	234	3574	False	0.4822	1.2581	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Grain test weight - g/L	-0.1921	518	232	3574	False	0.1137	-1.6902	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels - g/1000 grain	0.2636	1955	234	3574	False	0.7351	0.3586	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Grain yield - kg/ha	0.4245	518	234	3574	False	0.45	0.9434	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Heading time - Julian date (JD)	0.3795	901	234	3574	False	0.1924	1.9721	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Lodging incidence - %	0.125	518	234	3574	False	0.6973	0.1793	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Lodging incidence - 0-9 percentage scale	0.1934	518	228	3574	False	0.6344	0.3049	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Peduncle length - cm	0.0245	983	234	3574	False	0.6129	0.04	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.4253	1149	234	3574	False	0.6383	0.6662	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Spike shattering - %	0.1696	1149	137	3574	False	0.4011	0.4228	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Spikelet number - spikelet/spike	0.0036	868	124	3574	False	0.4104	0.0088	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Stripe rust plant response - 0-9 Mc Neal scale	0.1429	2092	137	3574	False	0.7273	0.1965	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_SpringAM_panel	Stripe rust severity - %	0.0616	2092	234	3574	False	0.7486	0.0823	0.112	0.0902
+T3_NSGCwheat9K_spring	T3_TCAP90K_YQV14	Anthesis time - Julian date (JD)	0.0249	2085	199	2495	False	0.6875	0.0363	0.0852	0.1358
+T3_NSGCwheat9K_spring	T3_TCAP90K_YQV14	Grain protein content -  %	0.0758	518	219	2495	False	0.4822	0.1573	0.0852	0.1358
+T3_NSGCwheat9K_spring	T3_TCAP90K_YQV14	Grain test weight - g/L	-0.0887	518	171	2495	False	0.1137	-0.7803	0.0852	0.1358
+T3_NSGCwheat9K_spring	T3_TCAP90K_YQV14	Grain yield - kg/ha	0.2565	518	199	2495	False	0.45	0.5701	0.0852	0.1358
+T3_NSGCwheat9K_spring	T3_TCAP90K_YQV14	Plant height - cm	-0.1552	1149	219	2495	False	0.6383	-0.2432	0.0852	0.1358
+T3_NSGCwheat9K_spring	T3_WDP	Anthesis time - Julian date (JD)	0.2716	2085	77	4248	False	0.6875	0.3951	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	FHB disease index - %	-0.2723	189	37	4248	False	0.2097	-1.2987	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Flag leaf angle - 1-9 Leaf Angle Rating	-0.0137	1139	83	4248	False	0.4771	-0.0288	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Flag leaf lamina length - cm	-0.142	866	83	4248	False	0.5909	-0.2403	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Flag leaf lamina width - cm	0.0009	866	83	4248	False	0.5499	0.0016	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Glaucousness - 1-9 Glaucousness Rating	-0.0336	1147	83	4248	False	0.5925	-0.0567	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Glume pubescence presence - 0-1 Absence/Presence	0.7892	1149	25	4248	False	0.5876	1.343	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Grain protein content -  %	0.6267	518	83	4248	False	0.4822	1.2995	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Grain test weight - g/L	0.3612	518	77	4248	False	0.1137	3.178	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Grain weight - 1000 kernels - g/1000 grain	0.1396	1955	83	4248	False	0.7351	0.1899	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Grain yield - kg/ha	0.0349	518	104	4248	False	0.45	0.0775	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Heading time - Julian date (JD)	0.1167	901	77	4248	False	0.1924	0.6065	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Lodging incidence - %	-0.1535	518	83	4248	False	0.6973	-0.2201	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Lodging incidence - 0-9 percentage scale	0.0081	518	81	4248	False	0.6344	0.0127	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Peduncle length - cm	-0.1535	983	83	4248	False	0.6129	-0.2504	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Plant height - cm	0.1841	1149	105	4248	False	0.6383	0.2884	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Rachis length - mm	-0.1072	946	16	4248	False	0.2786	-0.3849	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Spike shattering - %	0.1371	1149	105	4248	False	0.4011	0.3419	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Spikelet number - spikelet/spike	0.0757	868	83	4248	False	0.4104	0.1845	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Stem rust severity - 0-9 percentage scale	0.4248	1248	15	4248	False	0.7219	0.5885	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Stripe rust plant response - 0-9 Mc Neal scale	-0.0541	2092	105	4248	False	0.7273	-0.0744	0.0893	0.0516
+T3_NSGCwheat9K_spring	T3_WDP	Stripe rust severity - %	0.003	2092	105	4248	False	0.7486	0.004	0.0893	0.0516
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Anthesis time - Julian date (JD)	0.0821	1091	472	3099	True	0.78	0.1053	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Barley yellow dwarf plant response - 1-9 response scale	0.0765	283	168	3099	True	0.3405	0.2247	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Grain number per spike - grain/spike	0.1569	65	25	3099	True	0.0855	1.8363	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Grain weight - 1000 kernels - g/1000 grain	-0.0982	1418	468	3099	True	0.6527	-0.1504	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Heading time - Julian date (JD)	0.0924	621	485	3099	True	0.4993	0.1851	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Heading time - day	0.0918	1510	37	3099	True	0.8119	0.113	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Hessian fly damage - 1-9 response scale	-0.0861	215	168	3099	True	-0.0137	6.2802	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Leaf rust plant response - 0-9 Mc Neal scale	0.074	265	184	3099	True	0.289	0.2561	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Lodging incidence - 0-9 percentage scale	0.1583	176	150	3099	True	0.4584	0.3454	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Plant height - cm	0.0481	1100	485	3099	True	0.4784	0.1006	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Rachis length - mm	0.0697	580	170	3099	True	0.4838	0.144	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Soil borne mosaic plant response - 0-9 Response Scale	0.1602	248	33	3099	True	0.0644	2.4886	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Spikelet number - spikelet/spike	-0.0406	548	148	3099	True	0.2628	-0.1546	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Stem rust severity - 0-9 percentage scale	-0.1647	46	310	3099	True	0.4758	-0.3462	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Stripe rust plant response - 0-9 Mc Neal scale	0.0721	1306	485	3099	True	0.5791	0.1246	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_4X	Stripe rust severity - %	0.1049	1306	485	3099	True	0.7001	0.1499	-0.0106	0.3555
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Anthesis time - Julian date (JD)	0.2463	1091	2085	4420	True	0.78	0.3158	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Barley yellow dwarf plant response - 1-9 response scale	0.2018	283	349	4420	True	0.3405	0.5925	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Common bunt spike incidence - %	-0.0544	138	260	4420	True	0.2647	-0.2056	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Grain lysine content - %	0.1275	217	418	4420	True	0.2898	0.4399	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Grain number per spike - grain/spike	-0.0944	65	24	4420	True	0.0855	-1.1041	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Grain protein content -  %	0.2701	510	518	4420	True	0.4111	0.6571	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Grain test weight - g/L	0.121	482	518	4420	True	0.7152	0.1692	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Grain weight - 1000 kernels - g/1000 grain	0.3513	1418	1955	4420	True	0.6527	0.5383	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Grain yield - kg/ha	0.2294	514	518	4420	True	0.4531	0.5063	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Heading time - Julian date (JD)	0.0774	621	901	4420	True	0.4993	0.1551	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Hessian fly damage - 1-9 response scale	-0.0203	215	345	4420	True	-0.0137	1.4828	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Leaf rust plant response - 0-9 Mc Neal scale	0.1008	265	421	4420	True	0.289	0.3489	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Lodging incidence - %	-0.5955	87	518	4420	True	0.1005	-5.9221	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Lodging incidence - 0-9 percentage scale	0.4637	176	518	4420	True	0.4584	1.0115	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Plant height - cm	0.3347	1100	1149	4420	True	0.4784	0.6995	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Powdery mildew plant response - 0-10 response scale	0.3465	432	40	4420	True	0.4767	0.727	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Rachis length - mm	0.0451	580	946	4420	True	0.4838	0.0933	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Soil borne mosaic plant response - 0-9 Response Scale	0.2976	248	27	4420	True	0.0644	4.6232	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Spikelet number - spikelet/spike	0.1026	548	868	4420	True	0.2628	0.3904	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Stem rust severity - 0-9 percentage scale	-0.0208	46	1248	4420	True	0.4758	-0.0437	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Stripe rust plant response - 0-9 Mc Neal scale	0.1479	1306	2092	4420	True	0.5791	0.2553	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_NSGCwheat9K_spring	Stripe rust severity - %	0.2009	1306	2092	4420	True	0.7001	0.2869	0.156	0.0284
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_CSRVAL14	Anthesis time - Julian date (JD)	0.0559	1091	120	2444	False	0.78	0.0716	0.1401	0.1304
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_CSRVAL14	Grain protein content -  %	-0.1257	510	120	2444	False	0.4111	-0.3056	0.1401	0.1304
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_CSRVAL14	Grain test weight - g/L	0.1568	482	120	2444	False	0.7152	0.2192	0.1401	0.1304
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_CSRVAL14	Grain yield - kg/ha	0.1903	514	120	2444	False	0.4531	0.42	0.1401	0.1304
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_CSRVAL14	Plant height - cm	0.0384	1100	120	2444	False	0.4784	0.0802	0.1401	0.1304
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Anthesis time - Julian date (JD)	0.0866	1091	282	2588	False	0.78	0.111	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Grain number per spike - grain/spike	0.0527	65	282	2588	False	0.0855	0.617	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Grain protein content -  %	-0.1017	510	281	2588	False	0.4111	-0.2473	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Grain test weight - g/L	0.0379	482	282	2588	False	0.7152	0.0531	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Grain weight - 1000 kernels - g/1000 grain	0.1007	1418	282	2588	False	0.6527	0.1542	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Grain yield - kg/ha	0.1149	514	282	2588	False	0.4531	0.2537	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Heading time - Julian date (JD)	0.1873	621	282	2588	False	0.4993	0.3752	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Heading time - day	0.3067	1510	282	2588	False	0.8119	0.3778	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Lodging incidence - %	-0.0151	87	15	2588	False	0.1005	-0.1499	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Plant height - cm	0.4026	1100	281	2588	False	0.4784	0.8414	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Spikelet number - spikelet/spike	0.0739	548	282	2588	False	0.2628	0.2813	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_HWWAMP	Stripe rust severity - %	-0.1314	1306	41	2588	False	0.7001	-0.1877	0.1195	0.122
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Anthesis time - Julian date (JD)	0.0283	1091	30	3186	False	0.78	0.0363	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Grain number per spike - grain/spike	-0.2021	65	16	3186	False	0.0855	-2.3644	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Grain protein content -  %	0.1574	510	30	3186	False	0.4111	0.3829	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Grain test weight - g/L	0.0764	482	30	3186	False	0.7152	0.1069	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels - g/1000 grain	0.2289	1418	30	3186	False	0.6527	0.3507	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Grain yield - kg/ha	0.1592	514	30	3186	False	0.4531	0.3513	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Heading time - Julian date (JD)	0.3492	621	30	3186	False	0.4993	0.6994	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Lodging incidence - %	-0.1209	87	30	3186	False	0.1005	-1.2022	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Lodging incidence - 0-9 percentage scale	-0.0762	176	30	3186	False	0.4584	-0.1662	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Plant height - cm	0.1622	1100	30	3186	False	0.4784	0.3391	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Spikelet number - spikelet/spike	-0.0294	548	30	3186	False	0.2628	-0.1119	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_LeafRustPanel	Stripe rust plant response - 0-9 Mc Neal scale	0.0261	1306	16	3186	False	0.5791	0.0451	0.0708	0.148
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Grain number per spike - grain/spike	0.0045	65	30	3018	False	0.0855	0.0521	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Grain test weight - g/L	0.5108	482	18	3018	False	0.7152	0.7142	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Grain weight - 1000 kernels - g/1000 grain	-0.0213	1418	259	3018	False	0.6527	-0.0327	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Grain yield - kg/ha	0.0699	514	258	3018	False	0.4531	0.1543	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Heading time - Julian date (JD)	0.253	621	255	3018	False	0.4993	0.5068	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Lodging incidence - 0-9 percentage scale	-0.0175	176	19	3018	False	0.4584	-0.0381	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Plant height - cm	-0.0044	1100	259	3018	False	0.4784	-0.0093	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Powdery mildew plant response - 0-10 response scale	0.1728	432	17	3018	False	0.4767	0.3625	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Spikelet number - spikelet/spike	0.1073	548	30	3018	False	0.2628	0.4081	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Stripe rust plant response - 0-9 Mc Neal scale	0.1303	1306	30	3018	False	0.5791	0.225	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SWWpanel	Stripe rust severity - %	0.2075	1306	30	3018	False	0.7001	0.2964	0.0928	0.1166
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Anthesis time - Julian date (JD)	0.16	1091	234	3252	False	0.78	0.2051	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Grain number per spike - grain/spike	-0.1524	65	137	3252	False	0.0855	-1.7839	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Grain protein content -  %	0.0957	510	234	3252	False	0.4111	0.2328	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Grain test weight - g/L	0.1379	482	232	3252	False	0.7152	0.1928	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels - g/1000 grain	0.3384	1418	234	3252	False	0.6527	0.5184	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Grain yield - kg/ha	0.1498	514	234	3252	False	0.4531	0.3307	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Heading time - Julian date (JD)	0.2375	621	234	3252	False	0.4993	0.4756	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Lodging incidence - %	0.2741	87	234	3252	False	0.1005	2.7258	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Lodging incidence - 0-9 percentage scale	0.0008	176	228	3252	False	0.4584	0.0017	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.47	1100	234	3252	False	0.4784	0.9824	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Spikelet number - spikelet/spike	-0.0023	548	124	3252	False	0.2628	-0.0086	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Stripe rust plant response - 0-9 Mc Neal scale	0.1703	1306	137	3252	False	0.5791	0.2941	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_SpringAM_panel	Stripe rust severity - %	0.0378	1306	234	3252	False	0.7001	0.0539	0.076	0.1294
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_YQV14	Anthesis time - Julian date (JD)	0.1115	1091	199	2414	False	0.78	0.1429	0.108	0.1393
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_YQV14	Grain protein content -  %	0.0678	510	219	2414	False	0.4111	0.1648	0.108	0.1393
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_YQV14	Grain test weight - g/L	-0.1014	482	171	2414	False	0.7152	-0.1418	0.108	0.1393
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_YQV14	Grain yield - kg/ha	0.0118	514	199	2414	False	0.4531	0.026	0.108	0.1393
+T3_NSGCwheat9K_winter_fac	T3_TCAP90K_YQV14	Plant height - cm	-0.0831	1100	219	2414	False	0.4784	-0.1738	0.108	0.1393
+T3_NSGCwheat9K_winter_fac	T3_WDP	Anthesis time - Julian date (JD)	-0.1049	1091	77	3903	False	0.78	-0.1345	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Grain number per spike - grain/spike	-0.1727	65	105	3903	False	0.0855	-2.0215	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Grain protein content -  %	0.0063	510	83	3903	False	0.4111	0.0154	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Grain test weight - g/L	0.119	482	77	3903	False	0.7152	0.1664	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Grain weight - 1000 kernels - g/1000 grain	0.2936	1418	83	3903	False	0.6527	0.4499	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Grain yield - kg/ha	0.0348	514	104	3903	False	0.4531	0.0768	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Heading time - Julian date (JD)	0.178	621	77	3903	False	0.4993	0.3566	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Heading time - day	0.0066	1510	77	3903	False	0.8119	0.0081	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Lodging incidence - %	0.2106	87	83	3903	False	0.1005	2.0948	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Lodging incidence - 0-9 percentage scale	-0.0187	176	81	3903	False	0.4584	-0.0407	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Plant height - cm	-0.0076	1100	105	3903	False	0.4784	-0.0159	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Rachis length - mm	-0.2975	580	16	3903	False	0.4838	-0.615	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Spikelet number - spikelet/spike	-0.0597	548	83	3903	False	0.2628	-0.2271	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Stem rust severity - 0-9 percentage scale	0.4476	46	15	3903	False	0.4758	0.9407	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Stripe rust plant response - 0-9 Mc Neal scale	0.1109	1306	105	3903	False	0.5791	0.1915	0.0919	0.0647
+T3_NSGCwheat9K_winter_fac	T3_WDP	Stripe rust severity - %	0.088	1306	105	3903	False	0.7001	0.1256	0.0919	0.0647
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_4X	Anthesis time - Julian date (JD)	0.2464	120	472	2052	False	0.3269	0.7538	0.1082	0.3765
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_4X	Plant height - cm	-0.0315	120	485	2052	False	0.2265	-0.1392	0.1082	0.3765
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_spring	Anthesis time - Julian date (JD)	0.0431	120	2085	2534	False	0.3269	0.132	0.1053	0.1392
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_spring	Grain protein content -  %	-0.0288	120	518	2534	False	0.2542	-0.1132	0.1053	0.1392
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_spring	Grain test weight - g/L	-0.0046	120	518	2534	False	0.411	-0.0111	0.1053	0.1392
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_spring	Grain yield - kg/ha	-0.0478	120	518	2534	False	0.1962	-0.2434	0.1053	0.1392
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_spring	Plant height - cm	0.0478	120	1149	2534	False	0.2265	0.2109	0.1053	0.1392
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_winter_fac	Anthesis time - Julian date (JD)	0.2113	120	1091	2444	False	0.3269	0.6464	0.1401	0.1304
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_winter_fac	Grain protein content -  %	-0.2077	120	510	2444	False	0.2542	-0.8173	0.1401	0.1304
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_winter_fac	Grain test weight - g/L	0.2691	120	482	2444	False	0.411	0.6547	0.1401	0.1304
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_winter_fac	Grain yield - kg/ha	0.1253	120	514	2444	False	0.1962	0.6387	0.1401	0.1304
+T3_TCAP90K_CSRVAL14	T3_NSGCwheat9K_winter_fac	Plant height - cm	0.0187	120	1100	2444	False	0.2265	0.0824	0.1401	0.1304
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_HWWAMP	Anthesis time - Julian date (JD)	0.0545	120	282	14473	True	0.3269	0.1666	0.0762	0.0287
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_HWWAMP	Grain protein content -  %	0.2333	120	281	14473	True	0.2542	0.918	0.0762	0.0287
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_HWWAMP	Grain test weight - g/L	-0.0006	120	282	14473	True	0.411	-0.0015	0.0762	0.0287
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_HWWAMP	Grain yield - kg/ha	-0.1397	120	282	14473	True	0.1962	-0.7119	0.0762	0.0287
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_HWWAMP	Plant height - cm	0.2379	120	281	14473	True	0.2265	1.0505	0.0762	0.0287
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_LeafRustPanel	Anthesis time - Julian date (JD)	-0.4092	120	30	12805	True	0.3269	-1.2519	0.0329	0.1429
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_LeafRustPanel	Grain protein content -  %	-0.0778	120	30	12805	True	0.2542	-0.3063	0.0329	0.1429
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_LeafRustPanel	Grain test weight - g/L	0.0451	120	30	12805	True	0.411	0.1097	0.0329	0.1429
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_LeafRustPanel	Grain yield - kg/ha	-0.3436	120	30	12805	True	0.1962	-1.7513	0.0329	0.1429
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_LeafRustPanel	Plant height - cm	0.4823	120	30	12805	True	0.2265	2.1291	0.0329	0.1429
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_SWWpanel	Grain test weight - g/L	-0.0001	120	18	12112	True	0.411	-0.0003	0.0318	0.1409
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_SWWpanel	Grain yield - kg/ha	0.0463	120	258	12112	True	0.1962	0.2361	0.0318	0.1409
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_SWWpanel	Plant height - cm	0.1918	120	259	12112	True	0.2265	0.847	0.0318	0.1409
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_SpringAM_panel	Anthesis time - Julian date (JD)	-0.0132	120	234	12938	True	0.3269	-0.0402	0.014	0.1505
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_SpringAM_panel	Grain protein content -  %	-0.0129	120	234	12938	True	0.2542	-0.0506	0.014	0.1505
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_SpringAM_panel	Grain test weight - g/L	0.1244	120	232	12938	True	0.411	0.3026	0.014	0.1505
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_SpringAM_panel	Grain yield - kg/ha	-0.3168	120	234	12938	True	0.1962	-1.6147	0.014	0.1505
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.4565	120	234	12938	True	0.2265	2.0154	0.014	0.1505
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_YQV14	Anthesis time - Julian date (JD)	0.4815	120	199	13305	True	0.3269	1.4731	0.0699	0.0489
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_YQV14	Grain protein content -  %	0.0541	120	219	13305	True	0.2542	0.2127	0.0699	0.0489
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_YQV14	Grain test weight - g/L	0.1775	120	171	13305	True	0.411	0.4319	0.0699	0.0489
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_YQV14	Grain yield - kg/ha	0.2057	120	199	13305	True	0.1962	1.0488	0.0699	0.0489
+T3_TCAP90K_CSRVAL14	T3_TCAP90K_YQV14	Plant height - cm	0.2781	120	219	13305	True	0.2265	1.2279	0.0699	0.0489
+T3_TCAP90K_CSRVAL14	T3_WDP	Anthesis time - Julian date (JD)	0.0314	120	77	2678	True	0.3269	0.0959	0.1163	0.0664
+T3_TCAP90K_CSRVAL14	T3_WDP	Grain protein content -  %	0.163	120	83	2678	True	0.2542	0.6412	0.1163	0.0664
+T3_TCAP90K_CSRVAL14	T3_WDP	Grain test weight - g/L	-0.1183	120	77	2678	True	0.411	-0.2878	0.1163	0.0664
+T3_TCAP90K_CSRVAL14	T3_WDP	Grain yield - kg/ha	-0.0564	120	104	2678	True	0.1962	-0.2873	0.1163	0.0664
+T3_TCAP90K_CSRVAL14	T3_WDP	Plant height - cm	-0.0769	120	105	2678	True	0.2265	-0.3396	0.1163	0.0664
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_4X	Anthesis time - Julian date (JD)	0.0263	282	472	2156	False	0.2588	0.1016	0.0153	0.3809
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_4X	Grain number per spike - grain/spike	-0.0461	282	25	2156	False	0.4913	-0.0938	0.0153	0.3809
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_4X	Grain weight - 1000 kernels - g/1000 grain	0.0231	282	468	2156	False	0.2848	0.0811	0.0153	0.3809
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_4X	Heading time - Julian date (JD)	-0.1669	282	485	2156	False	0.3027	-0.5515	0.0153	0.3809
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_4X	Heading time - day	0.2146	282	37	2156	False	0.6602	0.325	0.0153	0.3809
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_4X	Plant height - cm	-0.0147	281	485	2156	False	0.6082	-0.0242	0.0153	0.3809
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_4X	Spikelet number - spikelet/spike	-0.0272	282	148	2156	False	0.4493	-0.0606	0.0153	0.3809
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_4X	Stripe rust severity - %	-0.2482	41	485	2156	False	0.1854	-1.3388	0.0153	0.3809
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Anthesis time - Julian date (JD)	-0.0138	282	2085	2672	False	0.2588	-0.0533	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Grain number per spike - grain/spike	0.2406	282	24	2672	False	0.4913	0.4897	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Grain protein content -  %	-0.1009	281	518	2672	False	0.3235	-0.312	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Grain test weight - g/L	0.0688	282	518	2672	False	0.1279	0.5378	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Grain weight - 1000 kernels - g/1000 grain	0.1243	282	1955	2672	False	0.2848	0.4365	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Grain weight - single kernel - mg	-0.0688	281	24	2672	False	0.358	-0.1922	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Grain yield - kg/ha	-0.0724	282	518	2672	False	0.5043	-0.1435	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Heading time - Julian date (JD)	0.0161	282	901	2672	False	0.3027	0.0533	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Maturity time - physiological - Julian date (JD)	0.2545	281	24	2672	False	0.5058	0.5032	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Plant height - cm	0.1878	281	1149	2672	False	0.6082	0.3087	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Spike number - spike/m2	0.3245	281	24	2672	False	0.3497	0.9279	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Spikelet number - spikelet/spike	0.0247	282	868	2672	False	0.4493	0.0549	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_spring	Stripe rust severity - %	-0.0267	41	2092	2672	False	0.1854	-0.1442	0.0923	0.131
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Anthesis time - Julian date (JD)	-0.1649	282	1091	2588	False	0.2588	-0.6372	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Grain number per spike - grain/spike	-0.0292	282	65	2588	False	0.4913	-0.0595	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Grain protein content -  %	-0.2464	281	510	2588	False	0.3235	-0.7616	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Grain test weight - g/L	0.281	282	482	2588	False	0.1279	2.1962	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Grain weight - 1000 kernels - g/1000 grain	0.0209	282	1418	2588	False	0.2848	0.0733	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Grain yield - kg/ha	0.0345	282	514	2588	False	0.5043	0.0683	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Heading time - Julian date (JD)	-0.2083	282	621	2588	False	0.3027	-0.6881	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Heading time - day	-0.1626	282	1510	2588	False	0.6602	-0.2462	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Plant height - cm	0.3293	281	1100	2588	False	0.6082	0.5415	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Spikelet number - spikelet/spike	0.0462	282	548	2588	False	0.4493	0.1029	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_NSGCwheat9K_winter_fac	Stripe rust severity - %	-0.3818	41	1306	2588	False	0.1854	-2.0593	0.1195	0.122
+T3_TCAP90K_HWWAMP	T3_TCAP90K_CSRVAL14	Anthesis time - Julian date (JD)	0.203	282	120	14473	True	0.2588	0.7844	0.0762	0.0287
+T3_TCAP90K_HWWAMP	T3_TCAP90K_CSRVAL14	Grain protein content -  %	0.2374	281	120	14473	True	0.3235	0.7338	0.0762	0.0287
+T3_TCAP90K_HWWAMP	T3_TCAP90K_CSRVAL14	Grain test weight - g/L	-0.0243	282	120	14473	True	0.1279	-0.1896	0.0762	0.0287
+T3_TCAP90K_HWWAMP	T3_TCAP90K_CSRVAL14	Grain yield - kg/ha	-0.0798	282	120	14473	True	0.5043	-0.1583	0.0762	0.0287
+T3_TCAP90K_HWWAMP	T3_TCAP90K_CSRVAL14	Maturity time - physiological - Julian date (JD)	0.1355	281	22	14473	True	0.5058	0.2679	0.0762	0.0287
+T3_TCAP90K_HWWAMP	T3_TCAP90K_CSRVAL14	Plant height - cm	0.2155	281	120	14473	True	0.6082	0.3542	0.0762	0.0287
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Aboveground biomass at maturity - g	0.0797	281	30	13050	True	0.2152	0.3706	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Anthesis time - Julian date (JD)	0.3996	282	30	13050	True	0.2588	1.5443	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Flag leaf senescence time - day	-0.3064	282	30	13050	True	0.4194	-0.7305	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Flag leaf stay-green time - day	0.0624	282	30	13050	True	0.2372	0.263	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain filling period - day	-0.117	282	30	13050	True	0.2564	-0.4563	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain hardness - skcs index	0.1064	282	30	13050	True	0.139	0.7654	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain number per spike - grain/spike	-0.2763	282	16	13050	True	0.4913	-0.5624	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain protein content -  %	-0.1588	281	30	13050	True	0.3235	-0.4907	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain test weight - g/L	0.0301	282	30	13050	True	0.1279	0.2356	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels - g/1000 grain	0.0685	282	30	13050	True	0.2848	0.2406	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain weight - g	0.0926	280	30	13050	True	0.432	0.2144	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain weight - single kernel - mg	0.5433	281	16	13050	True	0.358	1.5176	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain width - mm	0.3676	282	30	13050	True	0.1995	1.8429	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Grain yield - kg/ha	0.4043	282	30	13050	True	0.5043	0.8018	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Harvest index - index	0.162	282	30	13050	True	0.5146	0.3148	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Heading time - Julian date (JD)	0.4325	282	30	13050	True	0.3027	1.4288	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Infertile spike number - 0-10 Rating	0.1181	282	30	13050	True	0.5088	0.2321	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Maturity time - physiological - Julian date (JD)	0.3555	281	30	13050	True	0.5058	0.7028	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Plant height - cm	0.3141	281	30	13050	True	0.6082	0.5165	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Spike length - cm	-0.14	282	30	13050	True	0.4537	-0.3085	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Spike number - spike/m2	-0.0777	281	30	13050	True	0.3497	-0.2222	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_LeafRustPanel	Spikelet number - spikelet/spike	0.0223	282	30	13050	True	0.4493	0.0497	0.0189	0.1405
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Aboveground biomass at maturity - g	-0.0393	281	259	12327	True	0.2152	-0.1826	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Barley yellow dwarf incidence - 0-9 percentage scale	-0.2846	66	23	12327	True	0.0735	-3.8731	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Grain moisture content - %	0.4493	41	19	12327	True	-0.0358	-12.5498	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Grain number per spike - grain/spike	0.4695	282	30	12327	True	0.4913	0.9556	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Grain test weight - g/L	0.3295	282	18	12327	True	0.1279	2.5755	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Grain weight - 1000 kernels - g/1000 grain	-0.0084	282	259	12327	True	0.2848	-0.0296	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Grain weight - single kernel - mg	0.2852	281	30	12327	True	0.358	0.7967	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Grain yield - g/plot	-0.0431	67	19	12327	True	0.0342	-1.2587	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Grain yield - kg/ha	0.1075	282	258	12327	True	0.5043	0.2133	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Heading time - Julian date (JD)	-0.092	282	255	12327	True	0.3027	-0.3041	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Maturity time - physiological - Julian date (JD)	-0.0024	281	259	12327	True	0.5058	-0.0048	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Plant height - cm	0.1442	281	259	12327	True	0.6082	0.237	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Spike number - spike/m2	0.1175	281	258	12327	True	0.3497	0.3361	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Spikelet number - spikelet/spike	0.1525	282	30	12327	True	0.4493	0.3394	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SWWpanel	Stripe rust severity - %	-0.2203	41	30	12327	True	0.1854	-1.1881	0.008	0.1494
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Aboveground biomass at maturity - g	-0.0713	281	233	13189	True	0.2152	-0.3312	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Anthesis time - Julian date (JD)	0.1955	282	234	13189	True	0.2588	0.7557	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Canopy Cover - UAS - %	0.0856	41	123	13189	True	-0.1394	-0.6139	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Canopy ExGI - UAS - index	0.1251	67	123	13189	True	-0.1915	-0.6535	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Canopy Height - UAS - m	0.0139	67	123	13189	True	-0.2391	-0.058	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Canopy NDRE - UAS - index	0.1188	67	123	13189	True	0.3283	0.3617	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Canopy NDVI - UAS - index	-0.0176	67	123	13189	True	0.094	-0.187	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Canopy Volume - UAS - m3	0.053	67	123	13189	True	-0.1618	-0.3275	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Flag leaf senescence time - day	-0.1147	282	216	13189	True	0.4194	-0.2734	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Flag leaf stay-green time - day	0.1041	282	216	13189	True	0.2372	0.4388	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain filling period - day	0.0664	282	233	13189	True	0.2564	0.2591	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain hardness - skcs index	0.0271	282	233	13189	True	0.139	0.1953	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain moisture content - %	0.0251	41	124	13189	True	-0.0358	-0.6999	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain number per spike - grain/spike	0.0059	282	137	13189	True	0.4913	0.012	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain protein content -  %	-0.0787	281	234	13189	True	0.3235	-0.2433	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain test weight - g/L	-0.0028	282	232	13189	True	0.1279	-0.0216	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels - g/1000 grain	0.2733	282	234	13189	True	0.2848	0.9595	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain weight - g	0.0306	280	233	13189	True	0.432	0.0709	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain weight - single kernel - mg	0.3426	281	137	13189	True	0.358	0.957	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain width - mm	-0.0444	282	233	13189	True	0.1995	-0.2225	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Grain yield - kg/ha	0.3473	282	234	13189	True	0.5043	0.6887	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Harvest index - index	0.1559	282	228	13189	True	0.5146	0.303	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Heading time - Julian date (JD)	0.2497	282	234	13189	True	0.3027	0.8249	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Infertile spike number - 0-10 Rating	0.1368	282	234	13189	True	0.5088	0.2689	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Maturity time - physiological - Julian date (JD)	0.1293	281	234	13189	True	0.5058	0.2556	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.4238	281	234	13189	True	0.6082	0.6968	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Spike length - cm	0.07	282	234	13189	True	0.4537	0.1544	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Spike number - spike/m2	0.0923	281	233	13189	True	0.3497	0.264	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Spikelet number - spikelet/spike	0.0696	282	124	13189	True	0.4493	0.1549	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_SpringAM_panel	Stripe rust severity - %	0.0583	41	234	13189	True	0.1854	0.3143	0.0119	0.146
+T3_TCAP90K_HWWAMP	T3_TCAP90K_YQV14	Anthesis time - Julian date (JD)	0.0557	282	199	14000	True	0.2588	0.2151	0.0845	0.0282
+T3_TCAP90K_HWWAMP	T3_TCAP90K_YQV14	Grain protein content -  %	0.1904	281	219	14000	True	0.3235	0.5887	0.0845	0.0282
+T3_TCAP90K_HWWAMP	T3_TCAP90K_YQV14	Grain test weight - g/L	0.1043	282	171	14000	True	0.1279	0.8155	0.0845	0.0282
+T3_TCAP90K_HWWAMP	T3_TCAP90K_YQV14	Grain yield - kg/ha	-0.2863	282	199	14000	True	0.5043	-0.5678	0.0845	0.0282
+T3_TCAP90K_HWWAMP	T3_TCAP90K_YQV14	Maturity time - physiological - Julian date (JD)	0.1492	281	219	14000	True	0.5058	0.295	0.0845	0.0282
+T3_TCAP90K_HWWAMP	T3_TCAP90K_YQV14	Plant height - cm	0.5655	281	219	14000	True	0.6082	0.9299	0.0845	0.0282
+T3_TCAP90K_HWWAMP	T3_TCAP90K_YQV14	Plant stand - 0-9 density scale	-0.0865	281	219	14000	True	-0.0217	3.9904	0.0845	0.0282
+T3_TCAP90K_HWWAMP	T3_WDP	Aboveground biomass at maturity - g	-0.0926	281	84	2826	True	0.2152	-0.4303	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Anthesis time - Julian date (JD)	0.9034	282	77	2826	True	0.2588	3.4909	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Barley yellow dwarf incidence - 0-9 percentage scale	0.006	66	77	2826	True	0.0735	0.0823	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Canopy Cover - UAS - %	-0.0231	41	52	2826	True	-0.1394	0.1657	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Canopy ExGI - UAS - index	0.0635	67	52	2826	True	-0.1915	-0.3319	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Canopy Height - UAS - m	-0.1684	67	52	2826	True	-0.2391	0.7044	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Canopy NDRE - UAS - index	0.1001	67	52	2826	True	0.3283	0.3048	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Canopy NDVI - UAS - index	-0.0565	67	52	2826	True	0.094	-0.6017	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Canopy Volume - UAS - m3	-0.0046	67	52	2826	True	-0.1618	0.0285	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Flag leaf senescence time - day	0.7395	282	78	2826	True	0.4194	1.7631	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Flag leaf stay-green time - day	0.1377	282	78	2826	True	0.2372	0.5803	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Forage NDF content - %	0.4591	282	77	2826	True	0.0453	10.142	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Forage ash content - %	0.3899	282	77	2826	True	0.1118	3.4884	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Forage dry matter - at heading - kg/ha	0.4911	282	77	2826	True	0.0154	31.8133	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Forage fiber content - %	0.5812	282	77	2826	True	0.1007	5.7689	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Forage moisture content - %	0.4116	282	77	2826	True	-0.1034	-3.9827	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Forage protein content - %	0.6375	282	77	2826	True	0.0653	9.7676	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Forage starch content - %	0.6265	282	77	2826	True	0.0357	17.5562	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Arsenic content - ppm	0.4903	282	77	2826	True	0.0303	16.155	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Cadmium content - ppm	0.7573	281	77	2826	True	0.4414	1.7158	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Calcium content - ppm	0.4019	282	77	2826	True	0.1244	3.2314	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Cobalt content - ppm	0.429	282	77	2826	True	-0.0547	-7.8393	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Copper content - ppm	0.6521	281	77	2826	True	0.4164	1.5661	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Iron content - ppm	0.6126	282	77	2826	True	0.2631	2.3288	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Lithium content - ppm	0.6636	282	77	2826	True	0.3763	1.7636	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Magnesium content - ppm	0.4948	282	77	2826	True	0.0934	5.298	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Manganese content - ppm	0.6638	281	77	2826	True	0.2451	2.7084	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Molybdenum content - ppm	0.4502	282	77	2826	True	0.1609	2.7974	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Nickel content - ppm	0.467	281	77	2826	True	0.0757	6.1709	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Potassium content - ppm	0.4132	282	77	2826	True	0.1376	3.0026	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Sulphur content - ppm	0.4395	282	77	2826	True	-0.0231	-19.0616	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain Zinc content - ppm	0.6916	281	77	2826	True	0.3054	2.2648	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain filling period - day	-0.1206	282	77	2826	True	0.2564	-0.4704	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain hardness - skcs index	0.3089	282	84	2826	True	0.139	2.2224	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain lead content - ppm	0.1592	282	77	2826	True	-0.116	-1.372	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain number per spike - grain/spike	0.2147	282	105	2826	True	0.4913	0.437	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain phosphorous content - ppm	0.4203	282	77	2826	True	0.0474	8.8679	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain protein content -  %	0.1991	281	83	2826	True	0.3235	0.6155	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain test weight - g/L	0.8917	282	77	2826	True	0.1279	6.97	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain weight - 1000 kernels - g/1000 grain	-0.1182	282	83	2826	True	0.2848	-0.4148	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain weight - g	0.8082	280	77	2826	True	0.432	1.8705	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain weight - single kernel - mg	0.2836	281	105	2826	True	0.358	0.7923	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain width - mm	0.4297	282	77	2826	True	0.1995	2.1544	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Grain yield - kg/ha	-0.0153	282	104	2826	True	0.5043	-0.0303	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Harvest index - index	-0.0733	282	84	2826	True	0.5146	-0.1425	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Heading time - Julian date (JD)	0.912	282	77	2826	True	0.3027	3.013	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Heading time - day	0.8204	282	77	2826	True	0.6602	1.2426	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Infertile spike number - 0-10 Rating	0.1389	282	83	2826	True	0.5088	0.273	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Maturity time - physiological - Julian date (JD)	0.1075	281	106	2826	True	0.5058	0.2126	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Plant height - cm	0.0632	281	105	2826	True	0.6082	0.1039	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Plant stand - 0-9 density scale	0.4776	281	77	2826	True	-0.0217	-22.0224	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Spike Color - 1-5 Color Rating	0.7235	277	77	2826	True	0.4364	1.6579	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Spike dry weight - g	0.7318	281	77	2826	True	0.3682	1.9873	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Spike length - cm	0.1727	282	83	2826	True	0.4537	0.3806	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Spike number - spike/m2	0.3343	281	105	2826	True	0.3497	0.9558	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Spikelet number - spikelet/spike	-0.0737	282	83	2826	True	0.4493	-0.1641	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Stripe rust severity - %	0.0197	41	105	2826	True	0.1854	0.1062	0.105	0.0599
+T3_TCAP90K_HWWAMP	T3_WDP	Vegetative protein content at maturity - %	0.6517	281	77	2826	True	0.3629	1.7957	0.105	0.0599
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_4X	Anthesis time - Julian date (JD)	0.1539	30	472	2792	False			0.0105	0.2914
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_4X	Flag leaf angle - 1-9 Leaf Angle Rating	0.0065	30	485	2792	False			0.0105	0.2914
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_4X	Glaucousness - 1-9 Glaucousness Rating	0.2123	30	482	2792	False			0.0105	0.2914
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_4X	Grain weight - 1000 kernels - g/1000 grain	0.099	30	468	2792	False			0.0105	0.2914
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_4X	Heading time - Julian date (JD)	0.113	30	485	2792	False			0.0105	0.2914
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_4X	Lodging incidence - 0-9 percentage scale	0.0362	30	150	2792	False			0.0105	0.2914
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_4X	Plant height - cm	0.0336	30	485	2792	False			0.0105	0.2914
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_4X	Spikelet number - spikelet/spike	0.1074	30	148	2792	False			0.0105	0.2914
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Anthesis time - Julian date (JD)	0.0121	30	2085	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Flag leaf angle - 1-9 Leaf Angle Rating	-0.072	30	1139	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Flag leaf chlorophyll content - spad	-0.0528	30	24	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Flag leaf lamina length - cm	-0.1728	30	866	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Flag leaf lamina width - cm	-0.0542	30	866	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Glaucousness - 1-9 Glaucousness Rating	0.1983	30	1147	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Grain protein content -  %	0.0734	30	518	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Grain test weight - g/L	-0.0709	30	518	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Grain weight - 1000 kernels - g/1000 grain	0.2191	30	1955	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Grain yield - kg/ha	0.1348	30	518	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Heading time - Julian date (JD)	0.1478	30	901	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Lodging incidence - %	0.3558	30	518	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Lodging incidence - 0-9 percentage scale	-0.2272	30	518	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Maturity time - physiological - Julian date (JD)	0.2905	30	24	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Peduncle length - cm	0.1206	30	983	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Plant height - cm	0.172	30	1149	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Spike number - spike/m2	0.0796	30	24	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_spring	Spikelet number - spikelet/spike	-0.0327	30	868	3496	False			0.1144	0.1161
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Anthesis time - Julian date (JD)	-0.1508	30	1091	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Grain protein content -  %	0.1944	30	510	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Grain test weight - g/L	-0.2678	30	482	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Grain weight - 1000 kernels - g/1000 grain	0.0578	30	1418	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Grain yield - kg/ha	0.0172	30	514	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Heading time - Julian date (JD)	0.0092	30	621	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Lodging incidence - %	-0.1358	30	87	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Lodging incidence - 0-9 percentage scale	-0.0615	30	176	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Plant height - cm	0.1148	30	1100	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_NSGCwheat9K_winter_fac	Spikelet number - spikelet/spike	-0.0775	30	548	3186	False			0.0708	0.148
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_CSRVAL14	Anthesis time - Julian date (JD)	-0.1393	30	120	12805	True			0.0329	0.1429
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_CSRVAL14	Grain protein content -  %	-0.0383	30	120	12805	True			0.0329	0.1429
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_CSRVAL14	Grain test weight - g/L	0.0222	30	120	12805	True			0.0329	0.1429
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_CSRVAL14	Grain yield - kg/ha	-0.1956	30	120	12805	True			0.0329	0.1429
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_CSRVAL14	Maturity time - physiological - Julian date (JD)	0.2137	30	22	12805	True			0.0329	0.1429
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_CSRVAL14	Plant height - cm	0.2132	30	120	12805	True			0.0329	0.1429
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Aboveground biomass at maturity - g	0.0651	30	281	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Anthesis time - Julian date (JD)	0.2275	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Canopy senescence - %	0.3306	30	17	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Flag leaf senescence time - day	-0.0654	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Flag leaf stay-green time - day	0.0235	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Grain filling period - day	0.0429	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Grain hardness - skcs index	0.0159	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Grain protein content -  %	-0.1105	30	281	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Grain test weight - g/L	-0.0429	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Grain weight - 1000 kernels - g/1000 grain	0.0822	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Grain weight - g	0.0394	30	280	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Grain width - mm	0.1244	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Grain yield - kg/ha	-0.014	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Harvest index - index	0.1583	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Heading time - Julian date (JD)	0.2592	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Infertile spike number - 0-10 Rating	0.0228	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Lodging incidence - %	-0.2691	30	15	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Maturity time - physiological - Julian date (JD)	0.353	30	281	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Plant height - cm	0.1073	30	281	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Spike length - cm	-0.0923	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Spike number - spike/m2	0.0231	30	281	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_HWWAMP	Spikelet number - spikelet/spike	-0.0775	30	282	13050	True			0.0189	0.1405
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Aboveground biomass at maturity - g	0.0746	30	259	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Flag leaf angle - 1-9 Leaf Angle Rating	-0.2035	30	30	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Flag leaf chlorophyll content - spad	-0.2244	30	30	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Grain test weight - g/L	-0.1591	30	18	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Grain weight - 1000 kernels - g/1000 grain	0.1435	30	259	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Grain yield - kg/ha	0.0332	30	258	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Heading time - Julian date (JD)	0.0006	30	255	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Lodging incidence - 0-9 percentage scale	0.2077	30	19	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Maturity time - physiological - Julian date (JD)	-0.0016	30	259	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Plant height - cm	0.0223	30	259	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Spike number - spike/m2	0.0199	30	258	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SWWpanel	Spikelet number - spikelet/spike	-0.3125	30	30	17779	True			0.02	0.1487
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Aboveground biomass - g	0.2236	30	228	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Aboveground biomass at maturity - g	0.1727	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Anthesis time - Julian date (JD)	0.367	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Canopy senescence - %	0.1752	30	228	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Canopy temperature - Anthesis - degrees C	0.2643	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Canopy temperature - Grain Fill - degrees C	0.1425	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Canopy temperature depression - Anthesis - degrees C	0.222	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Canopy temperature depression - Grain Fill - degrees C	0.0759	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Flag leaf angle - 1-9 Leaf Angle Rating	0.1409	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Flag leaf chlorophyll content - spad	0.1077	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Flag leaf lamina length - cm	0.1274	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Flag leaf lamina width - cm	0.2218	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Flag leaf senescence time - day	0.1516	30	216	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Flag leaf stay-green time - day	0.1788	30	216	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Flour SDS sedimentation - ml	0.4388	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Glaucousness - 1-9 Glaucousness Rating	0.1083	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain filling period - day	0.0964	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain hardness - skcs index	0.1766	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain number - grain	0.1011	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain number per spikelet - grain/spikelet	0.3063	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain protein content -  %	0.5758	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain test weight - g/L	0.4005	30	232	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels - g/1000 grain	0.4049	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels, main tillers - g	0.368	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain weight - g	0.2487	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain width - mm	0.2409	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain yield - kg/ha	0.4995	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Grain yield - main tillers - kg/ha	0.3724	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Harvest index - index	0.1016	30	228	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Heading time - Julian date (JD)	0.4452	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Infertile spike number - 0-10 Rating	0.5705	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Leaf chlorophyll content - spad	0.4154	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Leaf rust plant response - 0-1 response	0.7725	289	29	20925	True	0.3922	1.9696	0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Leaf rust seedling response - CA1.2 - 0-9 Mc Neal scale	0.6949	265	29	20925	True	0.5386	1.2902	0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Leaf rust seedling response - Field Mix - 0-9 Mc Neal scale	0.8693	260	27	20925	True	0.4121	2.1096	0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Leaf rust seedling response - Race 1 - 0-9 Mc Neal scale	0.7339	265	28	20925	True	0.5677	1.2929	0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Leaf rust severity - %	0.6842	284	30	20925	True	0.4919	1.3907	0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Lodging incidence - %	0.5001	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Lodging incidence - 0-9 percentage scale	0.1608	30	228	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Lodging incidence - Z50 - %	0.4517	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Lodging incidence - Z55 - %	0.5889	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Maturity time - canopy estimation - Julian date (JD)	0.1969	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Maturity time - physiological - Julian date (JD)	0.2569	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Maturity time - spike estimation - Julian date (JD)	0.2729	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Peduncle length - cm	0.2652	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Plant growth habit - 1-4 Growth Habit Rating	0.2722	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.5322	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Spike glaucousness - 1-9 Glaucousness Rating	-0.0557	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Spike length - cm	0.1614	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Spike number - spike/m2	0.189	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Spikelet number - spikelet/spike	-0.0138	30	124	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Stem diameter - 1-9 Thickness Rating	0.2874	30	234	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Stem rust incidence - %	0.3587	30	228	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_SpringAM_panel	Stem solidness - 5 Stem Adjusted 5-25 Solidness Rating	0.1398	30	233	20925	True			0.1189	0.0346
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_YQV14	Anthesis time - Julian date (JD)	0.0822	30	199	12092	True			0.0115	0.1568
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_YQV14	Grain protein content -  %	-0.0739	30	219	12092	True			0.0115	0.1568
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_YQV14	Grain test weight - g/L	0.039	30	171	12092	True			0.0115	0.1568
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_YQV14	Grain yield - kg/ha	0.0451	30	199	12092	True			0.0115	0.1568
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_YQV14	Maturity time - physiological - Julian date (JD)	-0.0177	30	219	12092	True			0.0115	0.1568
+T3_TCAP90K_LeafRustPanel	T3_TCAP90K_YQV14	Plant height - cm	-0.0262	30	219	12092	True			0.0115	0.1568
+T3_TCAP90K_LeafRustPanel	T3_WDP	Aboveground biomass - g	0.224	30	81	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Aboveground biomass at maturity - g	0.0208	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Anthesis time - Julian date (JD)	0.283	30	77	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Canopy senescence - %	0.17	30	79	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Canopy temperature - Anthesis - degrees C	0.6437	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Canopy temperature - Grain Fill - degrees C	0.2521	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Canopy temperature depression - Anthesis - degrees C	0.2929	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Canopy temperature depression - Grain Fill - degrees C	0.3874	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Flag leaf angle - 1-9 Leaf Angle Rating	0.1594	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Flag leaf chlorophyll content - spad	0.1961	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Flag leaf lamina length - cm	0.0907	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Flag leaf lamina width - cm	0.198	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Flag leaf senescence time - day	0.0144	30	78	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Flag leaf stay-green time - day	0.1394	30	78	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Flour SDS sedimentation - ml	0.4797	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Glaucousness - 1-9 Glaucousness Rating	-0.0457	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain filling period - day	-0.1013	30	77	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain hardness - skcs index	0.3819	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain number - grain	0.1347	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain number per spikelet - grain/spikelet	0.2699	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain protein content -  %	0.6658	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain test weight - g/L	-0.201	30	77	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain weight - 1000 kernels - g/1000 grain	0.3713	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain weight - 1000 kernels, main tillers - g	0.3519	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain weight - g	0.1698	30	77	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain width - mm	0.0767	30	77	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain yield - kg/ha	-0.1711	30	104	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Grain yield - main tillers - kg/ha	0.4054	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Harvest index - index	0.2839	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Heading time - Julian date (JD)	0.2904	30	77	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Infertile spike number - 0-10 Rating	0.4047	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Leaf chlorophyll content - spad	0.3355	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Leaf rust plant response - 0-1 response	0.7287	289	34	3645	True	0.3922	1.8578	0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Leaf rust seedling response - CA1.2 - 0-9 Mc Neal scale	0.8169	265	33	3645	True	0.5386	1.5167	0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Leaf rust seedling response - Field Mix - 0-9 Mc Neal scale	0.7415	260	32	3645	True	0.4121	1.7993	0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Leaf rust seedling response - Race 1 - 0-9 Mc Neal scale	0.7844	265	32	3645	True	0.5677	1.3817	0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Leaf rust severity - %	0.6502	284	32	3645	True	0.4919	1.3217	0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Lodging incidence - %	0.3798	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Lodging incidence - 0-9 percentage scale	0.3065	30	81	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Lodging incidence - Z50 - %	0.3197	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Lodging incidence - Z55 - %	0.7048	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Maturity time - canopy estimation - Julian date (JD)	0.4997	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Maturity time - physiological - Julian date (JD)	-0.0346	30	106	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Maturity time - spike estimation - Julian date (JD)	0.5136	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Peduncle length - cm	0.3117	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Plant growth habit - 1-4 Growth Habit Rating	0.1083	30	84	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Plant height - cm	-0.1036	30	105	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Spike glaucousness - 1-9 Glaucousness Rating	-0.0414	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Spike length - cm	0.2857	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Spike number - spike/m2	-0.1298	30	105	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Spikelet number - spikelet/spike	0.3631	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Stem diameter - 1-9 Thickness Rating	0.5102	30	83	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Stem rust incidence - %	0.48	30	82	3645	True			0.1081	0.0671
+T3_TCAP90K_LeafRustPanel	T3_WDP	Stem solidness - 5 Stem Adjusted 5-25 Solidness Rating	0.3148	30	72	3645	True			0.1081	0.0671
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Flag leaf angle - 1-9 Leaf Angle Rating	0.0434	30	485	2604	False			0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Grain number per spike - grain/spike	-0.4693	30	25	2604	False			0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Grain weight - 1000 kernels - g/1000 grain	-0.0519	259	468	2604	False	0.3172	-0.1637	0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Heading time - Julian date (JD)	-0.065	255	485	2604	False	0.5488	-0.1183	0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Plant height - cm	0.0938	259	485	2604	False	0.5305	0.1768	0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Spike shattering - %	0.0405	30	485	2604	False			0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Spikelet number - spikelet/spike	-0.056	30	148	2604	False			0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Stripe rust plant response - 0-9 Mc Neal scale	0.0618	30	485	2604	False			0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_4X	Stripe rust severity - %	-0.0183	30	485	2604	False			0.0181	0.3355
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Canopy NDVI - index	0.101	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Canopy normalized water index 3 - index	0.3575	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Fertile spikelet number - spikelet/spike	0.4893	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Flag leaf angle - 1-9 Leaf Angle Rating	-0.024	30	1139	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Flag leaf chlorophyll content - spad	-0.105	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.6563	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Flag leaf senescence score - 0-9 percentage scale	-0.1131	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Frost damage - 0-3 injury scale	0.3149	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Grain number per spike - grain/spike	0.6315	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Grain weight - 1000 kernels - g/1000 grain	0.0108	259	1955	3170	False	0.3172	0.0341	0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Grain weight - single kernel - mg	0.5155	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Grain weight per spike - g	0.4199	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Grain yield - kg/ha	-0.0875	258	518	3170	False	0.4313	-0.2029	0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Heading time - Julian date (JD)	0.0132	255	901	3170	False	0.5488	0.024	0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Infertile spike number - spikelet/spike	-0.0419	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Maturity time - physiological - Julian date (JD)	-0.4868	259	24	3170	False	0.5296	-0.9192	0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Peduncle glaucousness - 0-4 Glaucousness Rating	0.646	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Plant height - cm	0.0645	259	1149	3170	False	0.5305	0.1216	0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Spike glaucousness - 0-1 Absence/Presence	0.1345	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Spike number - spike/m2	0.4339	258	24	3170	False	0.4055	1.07	0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Spike shattering - %	-0.0569	30	1149	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Spike shattering - 0-9 percentage scale	-0.0481	30	24	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Spikelet number - spikelet/spike	0.0473	30	868	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Stripe rust plant response - 0-9 Mc Neal scale	0.1283	30	2092	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_spring	Stripe rust severity - %	-0.1471	30	2092	3170	False			0.0769	0.116
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_winter_fac	Grain number per spike - grain/spike	0.0254	30	65	3018	False			0.0928	0.1166
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_winter_fac	Grain weight - 1000 kernels - g/1000 grain	-0.0474	259	1418	3018	False	0.3172	-0.1495	0.0928	0.1166
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_winter_fac	Grain yield - kg/ha	0.0427	258	514	3018	False	0.4313	0.0989	0.0928	0.1166
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_winter_fac	Heading time - Julian date (JD)	0.0492	255	621	3018	False	0.5488	0.0897	0.0928	0.1166
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_winter_fac	Plant height - cm	0.2374	259	1100	3018	False	0.5305	0.4476	0.0928	0.1166
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_winter_fac	Spikelet number - spikelet/spike	0.0194	30	548	3018	False			0.0928	0.1166
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_winter_fac	Stripe rust plant response - 0-9 Mc Neal scale	0.2735	30	1306	3018	False			0.0928	0.1166
+T3_TCAP90K_SWWpanel	T3_NSGCwheat9K_winter_fac	Stripe rust severity - %	-0.0488	30	1306	3018	False			0.0928	0.1166
+T3_TCAP90K_SWWpanel	T3_TCAP90K_CSRVAL14	Grain yield - kg/ha	0.0317	258	120	12112	True	0.4313	0.0735	0.0318	0.1409
+T3_TCAP90K_SWWpanel	T3_TCAP90K_CSRVAL14	Maturity time - physiological - Julian date (JD)	-0.1325	259	22	12112	True	0.5296	-0.2501	0.0318	0.1409
+T3_TCAP90K_SWWpanel	T3_TCAP90K_CSRVAL14	Plant height - cm	0.0782	259	120	12112	True	0.5305	0.1474	0.0318	0.1409
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Aboveground biomass at maturity - g	0.0876	259	281	12327	True	0.2246	0.3898	0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Grain number per spike - grain/spike	0.2036	30	282	12327	True			0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Grain weight - 1000 kernels - g/1000 grain	0.0365	259	282	12327	True	0.3172	0.1151	0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Grain weight - single kernel - mg	0.0948	30	281	12327	True			0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Grain yield - kg/ha	0.1097	258	282	12327	True	0.4313	0.2544	0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Heading time - Julian date (JD)	0.0734	255	282	12327	True	0.5488	0.1338	0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Maturity time - physiological - Julian date (JD)	0.1067	259	281	12327	True	0.5296	0.2014	0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Plant height - cm	0.1667	259	281	12327	True	0.5305	0.3142	0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Spike number - spike/m2	0.0668	258	281	12327	True	0.4055	0.1647	0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Spikelet number - spikelet/spike	0.0862	30	282	12327	True			0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_HWWAMP	Stripe rust severity - %	-0.2583	30	41	12327	True			0.008	0.1494
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Aboveground biomass at maturity - g	-0.0958	259	30	17779	True	0.2246	-0.4262	0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Canopy NDVI - index	-0.2595	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Canopy normalized water index 3 - index	-0.6126	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Fertile spikelet number - spikelet/spike	-0.0746	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Flag leaf angle - 1-9 Leaf Angle Rating	-0.029	30	30	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Flag leaf chlorophyll content - spad	0.153	30	30	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.3351	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Flag leaf senescence score - 0-9 percentage scale	-0.4115	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Frost damage - 0-3 injury scale	-0.4198	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Grain number per spike - grain/spike	-0.0631	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels - g/1000 grain	0.2853	259	30	17779	True	0.3172	0.8995	0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Grain weight - single kernel - mg	0.4123	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Grain weight per spike - g	0.5156	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Grain yield - kg/ha	0.1991	258	30	17779	True	0.4313	0.4617	0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Heading time - Julian date (JD)	0.0928	255	30	17779	True	0.5488	0.1692	0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Infertile spike number - spikelet/spike	0.1897	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Maturity time - physiological - Julian date (JD)	0.0917	259	30	17779	True	0.5296	0.1732	0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Peduncle glaucousness - 0-4 Glaucousness Rating	0.7232	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Plant height - cm	0.1699	259	30	17779	True	0.5305	0.3202	0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Spike number - spike/m2	-0.018	258	30	17779	True	0.4055	-0.0445	0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Spike shattering - %	0.1933	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Spike shattering - 0-9 percentage scale	-0.2183	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Spikelet number - spikelet/spike	-0.057	30	30	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_LeafRustPanel	Stripe rust plant response - 0-9 Mc Neal scale	-0.3594	30	16	17779	True			0.02	0.1487
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Aboveground biomass at maturity - g	-0.0019	259	233	17988	True	0.2246	-0.0085	0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Canopy NDVI - index	0.2684	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Canopy normalized water index 3 - index	0.0271	30	138	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Fertile spikelet number - spikelet/spike	0.0081	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Flag leaf angle - 1-9 Leaf Angle Rating	-0.2475	30	234	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Flag leaf chlorophyll content - spad	0.0007	30	234	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.3883	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Flag leaf senescence score - 0-9 percentage scale	-0.1496	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Frost damage - 0-3 injury scale	0.0766	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Grain number per spike - grain/spike	0.3483	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels - g/1000 grain	0.3292	259	234	17988	True	0.3172	1.0379	0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Grain weight - single kernel - mg	0.2159	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Grain weight per spike - g	0.4606	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Grain yield - kg/ha	0.0868	258	234	17988	True	0.4313	0.2013	0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Heading time - Julian date (JD)	0.1982	255	234	17988	True	0.5488	0.3611	0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Infertile spike number - spikelet/spike	-0.0485	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Maturity time - physiological - Julian date (JD)	-0.0219	259	234	17988	True	0.5296	-0.0413	0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Peduncle glaucousness - 0-4 Glaucousness Rating	0.1657	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.3556	259	234	17988	True	0.5305	0.6704	0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Spike glaucousness - 0-1 Absence/Presence	0.443	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Spike number - spike/m2	0.0672	258	233	17988	True	0.4055	0.1657	0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Spike shattering - %	-0.0008	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Spike shattering - 0-9 percentage scale	0.0574	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Spikelet number - spikelet/spike	0.1187	30	124	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Stripe rust plant response - 0-9 Mc Neal scale	0.1326	30	137	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_SpringAM_panel	Stripe rust severity - %	0.2449	30	234	17988	True			0.0118	0.1369
+T3_TCAP90K_SWWpanel	T3_TCAP90K_YQV14	Grain yield - kg/ha	-0.152	258	199	11483	True	0.4313	-0.3524	-0.0022	0.1597
+T3_TCAP90K_SWWpanel	T3_TCAP90K_YQV14	Maturity time - physiological - Julian date (JD)	-0.0418	259	219	11483	True	0.5296	-0.0789	-0.0022	0.1597
+T3_TCAP90K_SWWpanel	T3_TCAP90K_YQV14	Plant height - cm	-0.0408	259	219	11483	True	0.5305	-0.077	-0.0022	0.1597
+T3_TCAP90K_SWWpanel	T3_WDP	Aboveground biomass at maturity - g	0.1152	259	84	3371	True	0.2246	0.5128	0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Canopy NDVI - index	0.2164	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Canopy normalized water index 3 - index	0.276	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Fertile spikelet number - spikelet/spike	0.1745	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Flag leaf angle - 1-9 Leaf Angle Rating	-0.0682	30	83	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Flag leaf chlorophyll content - spad	-0.2034	30	83	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.3436	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Flag leaf senescence score - 0-9 percentage scale	-0.1752	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Frost damage - 0-3 injury scale	0.0539	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Grain number per spike - grain/spike	0.2879	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Grain weight - 1000 kernels - g/1000 grain	0.2259	259	83	3371	True	0.3172	0.7122	0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Grain weight - single kernel - mg	0.3905	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Grain weight per spike - g	0.3817	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Grain yield - kg/ha	-0.0299	258	104	3371	True	0.4313	-0.0694	0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Heading time - Julian date (JD)	0.1649	255	77	3371	True	0.5488	0.3005	0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Infertile spike number - spikelet/spike	-0.0032	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Maturity time - physiological - Julian date (JD)	0.0468	259	106	3371	True	0.5296	0.0883	0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Peduncle glaucousness - 0-4 Glaucousness Rating	0.2146	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Plant height - cm	0.1649	259	105	3371	True	0.5305	0.3109	0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Spike glaucousness - 0-1 Absence/Presence	0.1726	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Spike number - spike/m2	0.0461	258	105	3371	True	0.4055	0.1137	0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Spike shattering - %	-0.0105	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Spike shattering - 0-9 percentage scale	-0.0879	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Spikelet number - spikelet/spike	-0.0757	30	83	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Stripe rust plant response - 0-9 Mc Neal scale	0.0906	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SWWpanel	T3_WDP	Stripe rust severity - %	0.1538	30	105	3371	True			0.0943	0.0552
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Anthesis time - Julian date (JD)	-0.0653	234	472	2861	False	0.5184	-0.126	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Flag leaf angle - 1-9 Leaf Angle Rating	0.1548	234	485	2861	False	0.3955	0.3914	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Glaucousness - 1-9 Glaucousness Rating	0.1182	234	482	2861	False	0.6082	0.1943	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Grain number per spike - grain/spike	-0.3335	137	25	2861	False	0.3763	-0.8861	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Grain weight - 1000 kernels - g/1000 grain	0.096	234	468	2861	False	0.6018	0.1594	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Heading time - Julian date (JD)	-0.2687	234	485	2861	False	0.538	-0.4995	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Lodging incidence - 0-9 percentage scale	-0.0674	228	150	2861	False	0.2566	-0.2628	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Plant height - cm	-0.1263	234	485	2861	False	0.7061	-0.1789	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Spike shattering - %	0.071	137	485	2861	False	0.3215	0.2208	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Spikelet number - spikelet/spike	0.1166	124	148	2861	False	0.2132	0.5471	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Stripe rust plant response - 0-9 Mc Neal scale	-0.062	137	485	2861	False	0.296	-0.2095	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_4X	Stripe rust severity - %	-0.0813	234	485	2861	False	0.3364	-0.2418	0.0415	0.2887
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Anthesis time - Julian date (JD)	0.1029	234	2085	3574	False	0.5184	0.1984	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Canopy NDVI - index	0.2289	137	24	3574	False	0.3364	0.6803	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Canopy normalized water index 3 - index	0.1404	138	24	3574	False	0.2208	0.6361	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Fertile spikelet number - spikelet/spike	0.463	137	24	3574	False	0.3039	1.5236	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Flag leaf angle - 1-9 Leaf Angle Rating	0.1408	234	1139	3574	False	0.3955	0.356	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Flag leaf chlorophyll content - spad	0.2761	234	24	3574	False	0.394	0.7008	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.3223	137	24	3574	False	0.5623	0.5733	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Flag leaf lamina length - cm	0.1004	234	866	3574	False	0.1437	0.6988	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Flag leaf lamina width - cm	-0.0295	234	866	3574	False	0.1591	-0.1857	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Flag leaf senescence score - 0-9 percentage scale	0.4265	137	24	3574	False	0.2194	1.9437	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Frost damage - 0-3 injury scale	0.2352	137	24	3574	False	0.353	0.6661	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Glaucousness - 1-9 Glaucousness Rating	-0.0542	234	1147	3574	False	0.6082	-0.0891	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Grain number per spike - grain/spike	0.6986	137	24	3574	False	0.3763	1.8563	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Grain protein content -  %	0.0491	234	518	3574	False	0.8214	0.0598	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Grain test weight - g/L	-0.0604	232	518	3574	False	0.3872	-0.156	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Grain weight - 1000 kernels - g/1000 grain	0.1266	234	1955	3574	False	0.6018	0.2104	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Grain weight - single kernel - mg	0.0812	137	24	3574	False	0.5557	0.1461	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Grain weight per spike - g	0.5977	137	24	3574	False	0.3987	1.499	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Grain yield - kg/ha	0.1047	234	518	3574	False	0.6013	0.1741	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Heading time - Julian date (JD)	0.1155	234	901	3574	False	0.538	0.2147	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Infertile spike number - spikelet/spike	-0.184	137	24	3574	False	0.3647	-0.5046	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Lodging incidence - %	0.1693	234	518	3574	False	0.5207	0.3252	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Lodging incidence - 0-9 percentage scale	0.4893	228	518	3574	False	0.2566	1.9073	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Maturity time - physiological - Julian date (JD)	0.3156	234	24	3574	False	0.4987	0.6329	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Peduncle glaucousness - 0-4 Glaucousness Rating	0.0087	137	24	3574	False	0.6119	0.0141	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Peduncle length - cm	0.1812	234	983	3574	False	0.3373	0.5372	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Plant height - cm	0.3198	234	1149	3574	False	0.7061	0.4529	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Spike glaucousness - 0-1 Absence/Presence	0.0056	137	24	3574	False	0.369	0.0151	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Spike number - spike/m2	-0.1158	233	24	3574	False	0.1375	-0.8425	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Spike shattering - %	0.0012	137	1149	3574	False	0.3215	0.0037	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Spike shattering - 0-9 percentage scale	0.2817	137	24	3574	False	0.3977	0.7084	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Spikelet number - spikelet/spike	0.0008	124	868	3574	False	0.2132	0.0037	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Stripe rust plant response - 0-9 Mc Neal scale	-0.0795	137	2092	3574	False	0.296	-0.2686	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_spring	Stripe rust severity - %	0.0815	234	2092	3574	False	0.3364	0.2422	0.112	0.0902
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Anthesis time - Julian date (JD)	0.0912	234	1091	3252	False	0.5184	0.1759	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Grain number per spike - grain/spike	-0.0472	137	65	3252	False	0.3763	-0.1255	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Grain protein content -  %	0.0432	234	510	3252	False	0.8214	0.0526	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Grain test weight - g/L	0.263	232	482	3252	False	0.3872	0.6791	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Grain weight - 1000 kernels - g/1000 grain	0.0492	234	1418	3252	False	0.6018	0.0818	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Grain yield - kg/ha	0.135	234	514	3252	False	0.6013	0.2245	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Heading time - Julian date (JD)	-0.0221	234	621	3252	False	0.538	-0.041	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Lodging incidence - %	0.1094	234	87	3252	False	0.5207	0.2101	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Lodging incidence - 0-9 percentage scale	0.2624	228	176	3252	False	0.2566	1.0229	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Plant height - cm	0.152	234	1100	3252	False	0.7061	0.2152	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Spikelet number - spikelet/spike	0.0493	124	548	3252	False	0.2132	0.2313	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Stripe rust plant response - 0-9 Mc Neal scale	0.1627	137	1306	3252	False	0.296	0.5495	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_NSGCwheat9K_winter_fac	Stripe rust severity - %	0.2578	234	1306	3252	False	0.3364	0.7664	0.076	0.1294
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_CSRVAL14	Anthesis time - Julian date (JD)	0.0029	234	120	12938	True	0.5184	0.0057	0.014	0.1505
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_CSRVAL14	Grain protein content -  %	-0.0416	234	120	12938	True	0.8214	-0.0507	0.014	0.1505
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_CSRVAL14	Grain test weight - g/L	0.1939	232	120	12938	True	0.3872	0.5007	0.014	0.1505
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_CSRVAL14	Grain yield - kg/ha	0.0322	234	120	12938	True	0.6013	0.0535	0.014	0.1505
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_CSRVAL14	Maturity time - physiological - Julian date (JD)	0.011	234	22	12938	True	0.4987	0.0221	0.014	0.1505
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_CSRVAL14	Plant height - cm	0.1954	234	120	12938	True	0.7061	0.2767	0.014	0.1505
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Aboveground biomass at maturity - g	-0.025	233	281	13189	True	0.1018	-0.246	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Anthesis time - Julian date (JD)	0.1725	234	282	13189	True	0.5184	0.3327	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Canopy Cover - UAS - %	0.2959	123	41	13189	True	0.2396	1.2351	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Canopy ExGI - UAS - index	0.0821	123	67	13189	True	0.2854	0.2878	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Canopy Height - UAS - m	0.009	123	67	13189	True	0.3047	0.0294	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Canopy NDRE - UAS - index	0.2307	123	67	13189	True	0.2999	0.7694	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Canopy NDVI - UAS - index	0.108	123	67	13189	True	0.174	0.6206	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Canopy Volume - UAS - m3	0.0277	123	67	13189	True	0.2517	0.1102	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Canopy senescence - %	0.2811	228	17	13189	True	0.4469	0.6291	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Flag leaf senescence time - day	-0.079	216	282	13189	True	0.3984	-0.1982	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Flag leaf stay-green time - day	0.0151	216	282	13189	True	0.368	0.0411	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain filling period - day	-0.0617	233	282	13189	True	0.3992	-0.1546	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain hardness - skcs index	-0.0944	233	282	13189	True	0.7242	-0.1304	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain moisture content - %	0.0805	124	41	13189	True	-0.1416	-0.5688	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain number per spike - grain/spike	-0.0095	137	282	13189	True	0.3763	-0.0251	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain protein content -  %	0.008	234	281	13189	True	0.8214	0.0098	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain test weight - g/L	-0.0808	232	282	13189	True	0.3872	-0.2087	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain weight - 1000 kernels - g/1000 grain	0.1885	234	282	13189	True	0.6018	0.3132	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain weight - g	0.1328	233	280	13189	True	0.0862	1.5395	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain weight - single kernel - mg	0.1076	137	281	13189	True	0.5557	0.1936	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain width - mm	-0.0221	233	282	13189	True	0.4463	-0.0496	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Grain yield - kg/ha	0.0558	234	282	13189	True	0.6013	0.0928	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Harvest index - index	0.2077	228	282	13189	True	0.2331	0.8911	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Heading time - Julian date (JD)	0.1981	234	282	13189	True	0.538	0.3683	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Infertile spike number - 0-10 Rating	-0.0539	234	282	13189	True	0.6099	-0.0883	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Lodging incidence - %	-0.2364	234	15	13189	True	0.5207	-0.454	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Maturity time - physiological - Julian date (JD)	0.1962	234	281	13189	True	0.4987	0.3934	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Plant height - cm	0.2332	234	281	13189	True	0.7061	0.3302	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Spike length - cm	0.1043	234	282	13189	True	0.3368	0.3098	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Spike number - spike/m2	0.0795	233	281	13189	True	0.1375	0.5783	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Spikelet number - spikelet/spike	-0.0218	124	282	13189	True	0.2132	-0.1021	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_HWWAMP	Stripe rust severity - %	0.0425	234	41	13189	True	0.3364	0.1265	0.0119	0.146
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Aboveground biomass - g	0.7944	228	30	20925	True	0.3312	2.3984	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Aboveground biomass at maturity - g	0.5581	233	30	20925	True	0.1018	5.4847	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Anthesis time - Julian date (JD)	0.8667	234	30	20925	True	0.5184	1.6718	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Canopy NDVI - index	0.9274	137	16	20925	True	0.3364	2.7567	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Canopy normalized water index 3 - index	0.1457	138	16	20925	True	0.2208	0.6598	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Canopy senescence - %	0.6246	228	30	20925	True	0.4469	1.3976	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Canopy temperature - Anthesis - degrees C	0.761	233	30	20925	True	-0.0721	-10.5605	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Canopy temperature - Grain Fill - degrees C	0.4253	233	30	20925	True	-0.0654	-6.5014	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Canopy temperature depression - Anthesis - degrees C	0.7109	233	30	20925	True	0.0567	12.5337	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Canopy temperature depression - Grain Fill - degrees C	0.3194	233	30	20925	True	0.0006	536.3973	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Fertile spikelet number - spikelet/spike	0.8959	137	16	20925	True	0.3039	2.9484	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flag leaf angle - 1-9 Leaf Angle Rating	0.8455	234	30	20925	True	0.3955	2.1379	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flag leaf chlorophyll content - spad	0.8464	234	30	20925	True	0.394	2.1478	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.8924	137	16	20925	True	0.5623	1.587	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flag leaf lamina length - cm	0.6767	234	30	20925	True	0.1437	4.7101	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flag leaf lamina width - cm	0.7171	234	30	20925	True	0.1591	4.5088	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flag leaf senescence score - 0-9 percentage scale	0.8888	137	16	20925	True	0.2194	4.0503	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flag leaf senescence time - day	0.1662	216	30	20925	True	0.3984	0.4172	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flag leaf stay-green time - day	0.7243	216	30	20925	True	0.368	1.9682	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Flour SDS sedimentation - ml	0.9527	233	30	20925	True	0.5953	1.6004	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Frost damage - 0-3 injury scale	0.9458	137	16	20925	True	0.353	2.679	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Glaucousness - 1-9 Glaucousness Rating	0.8473	234	30	20925	True	0.6082	1.3933	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain filling period - day	0.2291	233	30	20925	True	0.3992	0.5739	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain hardness - skcs index	0.9156	233	30	20925	True	0.7242	1.2644	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain number - grain	0.6087	233	30	20925	True	0.4864	1.2516	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain number per spike - grain/spike	0.7901	137	16	20925	True	0.3763	2.0996	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain number per spikelet - grain/spikelet	0.6934	233	30	20925	True	0.5381	1.2884	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain protein content -  %	0.7669	234	30	20925	True	0.8214	0.9337	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain test weight - g/L	0.9409	232	30	20925	True	0.3872	2.4299	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels - g/1000 grain	0.8747	234	30	20925	True	0.6018	1.4534	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels, main tillers - g	0.7394	233	30	20925	True	0.4767	1.5511	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain weight - g	0.5894	233	30	20925	True	0.0862	6.8344	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain weight - single kernel - mg	0.8986	137	16	20925	True	0.5557	1.617	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain weight per spike - g	0.8441	137	16	20925	True	0.3987	2.117	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain width - mm	0.8271	233	30	20925	True	0.4463	1.8533	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain yield - kg/ha	0.9297	234	30	20925	True	0.6013	1.5459	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Grain yield - main tillers - kg/ha	0.6952	233	30	20925	True	0.6331	1.0981	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Harvest index - index	0.1282	228	30	20925	True	0.2331	0.5498	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Heading time - Julian date (JD)	0.9332	234	30	20925	True	0.538	1.7347	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Infertile spike number - 0-10 Rating	0.931	234	30	20925	True	0.6099	1.5266	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Infertile spike number - spikelet/spike	-0.2106	137	16	20925	True	0.3647	-0.5774	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Leaf chlorophyll content - spad	0.8563	233	30	20925	True	0.5642	1.5178	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Leaf rust severity - %	0.289	30	284	20925	True			0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Lodging incidence - %	0.9449	234	30	20925	True	0.5207	1.8145	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Lodging incidence - 0-9 percentage scale	0.7678	228	30	20925	True	0.2566	2.9926	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Lodging incidence - Z50 - %	0.91	234	30	20925	True	0.5264	1.7287	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Lodging incidence - Z55 - %	0.9298	234	30	20925	True	0.676	1.3755	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Maturity time - canopy estimation - Julian date (JD)	0.8255	234	30	20925	True	0.4496	1.8361	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Maturity time - physiological - Julian date (JD)	0.8499	234	30	20925	True	0.4987	1.7041	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Maturity time - spike estimation - Julian date (JD)	0.8625	234	30	20925	True	0.5468	1.5774	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Peduncle glaucousness - 0-4 Glaucousness Rating	0.875	137	16	20925	True	0.6119	1.4301	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Peduncle length - cm	0.8839	234	30	20925	True	0.3373	2.6204	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Plant growth habit - 1-4 Growth Habit Rating	0.7601	233	30	20925	True	0.2805	2.7096	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Plant height - cm	0.9508	234	30	20925	True	0.7061	1.3465	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Spike glaucousness - 1-9 Glaucousness Rating	0.9217	234	30	20925	True	0.4425	2.083	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Spike length - cm	0.689	234	30	20925	True	0.3368	2.0458	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Spike number - spike/m2	0.4887	233	30	20925	True	0.1375	3.5548	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Spike shattering - %	0.6211	137	16	20925	True	0.3215	1.932	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Spike shattering - 0-9 percentage scale	0.8819	137	16	20925	True	0.3977	2.2176	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Spikelet number - spikelet/spike	-0.1795	124	30	20925	True	0.2132	-0.8418	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Stem diameter - 1-9 Thickness Rating	0.8904	234	30	20925	True	0.3034	2.9348	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Stem rust incidence - %	0.9676	228	30	20925	True	0.4181	2.3142	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Stem solidness - 5 Stem Adjusted 5-25 Solidness Rating	0.3914	233	30	20925	True	0.7315	0.5351	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_LeafRustPanel	Stripe rust plant response - 0-9 Mc Neal scale	0.3238	137	16	20925	True	0.296	1.0939	0.1189	0.0346
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Aboveground biomass at maturity - g	0.0585	233	259	17988	True	0.1018	0.5751	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Canopy NDVI - index	0.3548	137	30	17988	True	0.3364	1.0547	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Canopy normalized water index 3 - index	0.1056	138	30	17988	True	0.2208	0.4785	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Fertile spikelet number - spikelet/spike	0.14	137	30	17988	True	0.3039	0.4607	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Flag leaf angle - 1-9 Leaf Angle Rating	-0.1544	234	30	17988	True	0.3955	-0.3905	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Flag leaf chlorophyll content - spad	-0.2655	234	30	17988	True	0.394	-0.6737	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.4892	137	30	17988	True	0.5623	0.87	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Flag leaf senescence score - 0-9 percentage scale	-0.1087	137	30	17988	True	0.2194	-0.4952	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Frost damage - 0-3 injury scale	0.3423	137	30	17988	True	0.353	0.9697	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Grain moisture content - %	0.0707	124	19	17988	True	-0.1416	-0.4993	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Grain number per spike - grain/spike	0.3324	137	30	17988	True	0.3763	0.8832	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Grain test weight - g/L	-0.0515	232	18	17988	True	0.3872	-0.1331	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Grain weight - 1000 kernels - g/1000 grain	0.0664	234	259	17988	True	0.6018	0.1103	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Grain weight - single kernel - mg	-0.017	137	30	17988	True	0.5557	-0.0307	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Grain weight per spike - g	0.3985	137	30	17988	True	0.3987	0.9994	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Grain yield - kg/ha	0.0682	234	258	17988	True	0.6013	0.1134	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Heading time - Julian date (JD)	-0.0156	234	255	17988	True	0.538	-0.029	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Infertile spike number - spikelet/spike	0.0664	137	30	17988	True	0.3647	0.182	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Lodging incidence - 0-9 percentage scale	0.2262	228	19	17988	True	0.2566	0.8815	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Maturity time - physiological - Julian date (JD)	0.0681	234	259	17988	True	0.4987	0.1365	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Peduncle glaucousness - 0-4 Glaucousness Rating	0.0101	137	30	17988	True	0.6119	0.0166	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Plant height - cm	0.224	234	259	17988	True	0.7061	0.3172	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Spike glaucousness - 0-1 Absence/Presence	0.437	137	30	17988	True	0.369	1.1843	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Spike number - spike/m2	0.0584	233	258	17988	True	0.1375	0.4245	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Spike shattering - %	-0.0262	137	30	17988	True	0.3215	-0.0816	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Spike shattering - 0-9 percentage scale	-0.0698	137	30	17988	True	0.3977	-0.1756	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Spikelet number - spikelet/spike	0.2356	124	30	17988	True	0.2132	1.1052	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Stripe rust plant response - 0-9 Mc Neal scale	0.3597	137	30	17988	True	0.296	1.2151	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_SWWpanel	Stripe rust severity - %	0.3135	234	30	17988	True	0.3364	0.9319	0.0118	0.1369
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_YQV14	Anthesis time - Julian date (JD)	0.1592	234	199	12222	True	0.5184	0.3071	0.0022	0.1489
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_YQV14	Grain protein content -  %	0.1361	234	219	12222	True	0.8214	0.1657	0.0022	0.1489
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_YQV14	Grain test weight - g/L	0.1677	232	171	12222	True	0.3872	0.4332	0.0022	0.1489
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_YQV14	Grain yield - kg/ha	-0.0382	234	199	12222	True	0.6013	-0.0636	0.0022	0.1489
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_YQV14	Maturity time - physiological - Julian date (JD)	0.3084	234	219	12222	True	0.4987	0.6184	0.0022	0.1489
+T3_TCAP90K_SpringAM_panel	T3_TCAP90K_YQV14	Plant height - cm	-0.0856	234	219	12222	True	0.7061	-0.1212	0.0022	0.1489
+T3_TCAP90K_SpringAM_panel	T3_WDP	Aboveground biomass - g	0.7465	228	81	3719	True	0.3312	2.2538	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Aboveground biomass at maturity - g	0.5436	233	84	3719	True	0.1018	5.3416	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Anthesis time - Julian date (JD)	0.1643	234	77	3719	True	0.5184	0.3169	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy Cover - UAS - %	0.5307	123	52	3719	True	0.2396	2.2148	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy ExGI - UAS - index	0.512	123	52	3719	True	0.2854	1.794	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy Height - UAS - m	0.6116	123	52	3719	True	0.3047	2.0072	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy NDRE - UAS - index	0.5038	123	52	3719	True	0.2999	1.68	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy NDVI - UAS - index	0.5307	123	52	3719	True	0.174	3.0494	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy NDVI - index	0.5689	137	105	3719	True	0.3364	1.691	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy Volume - UAS - m3	0.5993	123	52	3719	True	0.2517	2.3812	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy normalized water index 3 - index	0.2832	138	105	3719	True	0.2208	1.2826	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy senescence - %	0.7348	228	79	3719	True	0.4469	1.6441	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy temperature - Anthesis - degrees C	0.4953	233	84	3719	True	-0.0721	-6.8741	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy temperature - Grain Fill - degrees C	0.4415	233	84	3719	True	-0.0654	-6.7497	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy temperature depression - Anthesis - degrees C	0.5443	233	84	3719	True	0.0567	9.597	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Canopy temperature depression - Grain Fill - degrees C	0.027	233	84	3719	True	0.0006	45.2777	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Fertile spikelet number - spikelet/spike	0.1347	137	105	3719	True	0.3039	0.4433	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flag leaf angle - 1-9 Leaf Angle Rating	0.7854	234	83	3719	True	0.3955	1.9861	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flag leaf chlorophyll content - spad	0.6575	234	83	3719	True	0.394	1.6685	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.6911	137	105	3719	True	0.5623	1.229	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flag leaf lamina length - cm	0.5544	234	83	3719	True	0.1437	3.8586	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flag leaf lamina width - cm	0.5618	234	83	3719	True	0.1591	3.5318	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flag leaf senescence score - 0-9 percentage scale	0.5635	137	105	3719	True	0.2194	2.5677	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flag leaf senescence time - day	-0.0187	216	78	3719	True	0.3984	-0.047	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flag leaf stay-green time - day	-0.212	216	78	3719	True	0.368	-0.5762	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Flour SDS sedimentation - ml	0.8305	233	84	3719	True	0.5953	1.3952	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Frost damage - 0-3 injury scale	0.6017	137	105	3719	True	0.353	1.7045	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Glaucousness - 1-9 Glaucousness Rating	0.8205	234	83	3719	True	0.6082	1.3491	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain filling period - day	0.0287	233	77	3719	True	0.3992	0.0719	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain hardness - skcs index	0.9773	233	84	3719	True	0.7242	1.3495	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain number - grain	0.7229	233	83	3719	True	0.4864	1.4862	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain number per spike - grain/spike	0.5562	137	105	3719	True	0.3763	1.478	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain number per spikelet - grain/spikelet	0.7913	233	83	3719	True	0.5381	1.4705	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain protein content -  %	0.9617	234	83	3719	True	0.8214	1.1708	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain test weight - g/L	-0.2363	232	77	3719	True	0.3872	-0.6103	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain weight - 1000 kernels - g/1000 grain	0.807	234	83	3719	True	0.6018	1.3408	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain weight - 1000 kernels, main tillers - g	0.7823	233	83	3719	True	0.4767	1.641	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain weight - g	0.0536	233	77	3719	True	0.0862	0.6219	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain weight - single kernel - mg	0.6328	137	105	3719	True	0.5557	1.1387	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain weight per spike - g	0.6301	137	105	3719	True	0.3987	1.5803	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain width - mm	-0.0684	233	77	3719	True	0.4463	-0.1532	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain yield - kg/ha	0.1141	234	104	3719	True	0.6013	0.1897	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Grain yield - main tillers - kg/ha	0.8146	233	83	3719	True	0.6331	1.2867	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Harvest index - index	0.1481	228	84	3719	True	0.2331	0.6353	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Heading time - Julian date (JD)	0.1711	234	77	3719	True	0.538	0.3181	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Infertile spike number - 0-10 Rating	0.6185	234	83	3719	True	0.6099	1.0141	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Infertile spike number - spikelet/spike	0.3902	137	105	3719	True	0.3647	1.07	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Leaf chlorophyll content - spad	0.8331	233	83	3719	True	0.5642	1.4766	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Leaf rust severity - %	0.3006	30	32	3719	True			0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Lodging incidence - %	0.8001	234	83	3719	True	0.5207	1.5366	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Lodging incidence - 0-9 percentage scale	0.6333	228	81	3719	True	0.2566	2.4683	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Lodging incidence - Z50 - %	0.6849	234	83	3719	True	0.5264	1.301	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Lodging incidence - Z55 - %	0.8955	234	83	3719	True	0.676	1.3248	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Maturity time - canopy estimation - Julian date (JD)	0.7972	234	83	3719	True	0.4496	1.7731	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Maturity time - physiological - Julian date (JD)	0.4343	234	106	3719	True	0.4987	0.8708	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Maturity time - spike estimation - Julian date (JD)	0.9123	234	83	3719	True	0.5468	1.6686	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Peduncle glaucousness - 0-4 Glaucousness Rating	0.6786	137	105	3719	True	0.6119	1.109	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Peduncle length - cm	0.7215	234	83	3719	True	0.3373	2.1389	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Plant growth habit - 1-4 Growth Habit Rating	0.6694	233	84	3719	True	0.2805	2.3862	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Plant height - cm	0.5823	234	105	3719	True	0.7061	0.8246	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Spike glaucousness - 0-1 Absence/Presence	0.4495	137	105	3719	True	0.369	1.2181	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Spike glaucousness - 1-9 Glaucousness Rating	0.8564	234	83	3719	True	0.4425	1.9353	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Spike length - cm	0.7377	234	83	3719	True	0.3368	2.1903	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Spike number - spike/m2	0.2522	233	105	3719	True	0.1375	1.8345	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Spike shattering - %	0.5672	137	105	3719	True	0.3215	1.7644	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Spike shattering - 0-9 percentage scale	0.5814	137	105	3719	True	0.3977	1.4619	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Spikelet number - spikelet/spike	-0.0171	124	83	3719	True	0.2132	-0.08	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Stem diameter - 1-9 Thickness Rating	0.7963	234	83	3719	True	0.3034	2.6248	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Stem rust incidence - %	0.8667	228	82	3719	True	0.4181	2.0728	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Stem solidness - 5 Stem Adjusted 5-25 Solidness Rating	0.2081	233	72	3719	True	0.7315	0.2846	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Stripe rust plant response - 0-9 Mc Neal scale	0.3193	137	105	3719	True	0.296	1.0787	0.1154	0.0521
+T3_TCAP90K_SpringAM_panel	T3_WDP	Stripe rust severity - %	0.2527	234	105	3719	True	0.3364	0.7512	0.1154	0.0521
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_4X	Anthesis time - Julian date (JD)	0.0523	199	472	2045	False	0.4805	0.1089	0.0477	0.3939
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_4X	Plant height - cm	0.0207	219	485	2045	False	0.572	0.0361	0.0477	0.3939
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_spring	Anthesis time - Julian date (JD)	0.0524	199	2085	2495	False	0.4805	0.1091	0.0852	0.1358
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_spring	Grain protein content -  %	-0.0391	219	518	2495	False	0.519	-0.0753	0.0852	0.1358
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_spring	Grain test weight - g/L	-0.0312	171	518	2495	False	0.262	-0.119	0.0852	0.1358
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_spring	Grain yield - kg/ha	0.0303	199	518	2495	False	0.4734	0.0641	0.0852	0.1358
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_spring	Maturity time - physiological - Julian date (JD)	-0.1301	219	24	2495	False	0.4426	-0.2939	0.0852	0.1358
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_spring	Plant height - cm	0.0519	219	1149	2495	False	0.572	0.0908	0.0852	0.1358
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_winter_fac	Anthesis time - Julian date (JD)	0.2564	199	1091	2414	False	0.4805	0.5336	0.108	0.1393
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_winter_fac	Grain protein content -  %	0.0119	219	510	2414	False	0.519	0.0229	0.108	0.1393
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_winter_fac	Grain test weight - g/L	-0.1062	171	482	2414	False	0.262	-0.4055	0.108	0.1393
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_winter_fac	Grain yield - kg/ha	-0.0572	199	514	2414	False	0.4734	-0.1208	0.108	0.1393
+T3_TCAP90K_YQV14	T3_NSGCwheat9K_winter_fac	Plant height - cm	0.2265	219	1100	2414	False	0.572	0.396	0.108	0.1393
+T3_TCAP90K_YQV14	T3_TCAP90K_CSRVAL14	Anthesis time - Julian date (JD)	0.4108	199	120	13305	True	0.4805	0.8549	0.0699	0.0489
+T3_TCAP90K_YQV14	T3_TCAP90K_CSRVAL14	Bacterial leaf streak severity - 0-9 percentage scale	-0.1011	219	22	13305	True	0.3965	-0.255	0.0699	0.0489
+T3_TCAP90K_YQV14	T3_TCAP90K_CSRVAL14	Grain protein content -  %	0.1762	219	120	13305	True	0.519	0.3394	0.0699	0.0489
+T3_TCAP90K_YQV14	T3_TCAP90K_CSRVAL14	Grain test weight - g/L	0.1076	171	120	13305	True	0.262	0.4108	0.0699	0.0489
+T3_TCAP90K_YQV14	T3_TCAP90K_CSRVAL14	Grain yield - kg/ha	0.0619	199	120	13305	True	0.4734	0.1307	0.0699	0.0489
+T3_TCAP90K_YQV14	T3_TCAP90K_CSRVAL14	Maturity time - physiological - Julian date (JD)	0.2686	219	22	13305	True	0.4426	0.6068	0.0699	0.0489
+T3_TCAP90K_YQV14	T3_TCAP90K_CSRVAL14	Plant height - cm	0.2105	219	120	13305	True	0.572	0.3679	0.0699	0.0489
+T3_TCAP90K_YQV14	T3_TCAP90K_HWWAMP	Anthesis time - Julian date (JD)	0.0623	199	282	14000	True	0.4805	0.1296	0.0845	0.0282
+T3_TCAP90K_YQV14	T3_TCAP90K_HWWAMP	Grain protein content -  %	0.1906	219	281	14000	True	0.519	0.3672	0.0845	0.0282
+T3_TCAP90K_YQV14	T3_TCAP90K_HWWAMP	Grain test weight - g/L	-0.0098	171	282	14000	True	0.262	-0.0373	0.0845	0.0282
+T3_TCAP90K_YQV14	T3_TCAP90K_HWWAMP	Grain yield - kg/ha	-0.2317	199	282	14000	True	0.4734	-0.4893	0.0845	0.0282
+T3_TCAP90K_YQV14	T3_TCAP90K_HWWAMP	Maturity time - physiological - Julian date (JD)	0.2021	219	281	14000	True	0.4426	0.4567	0.0845	0.0282
+T3_TCAP90K_YQV14	T3_TCAP90K_HWWAMP	Plant height - cm	0.2065	219	281	14000	True	0.572	0.3609	0.0845	0.0282
+T3_TCAP90K_YQV14	T3_TCAP90K_HWWAMP	Plant stand - 0-9 density scale	-0.0635	219	281	14000	True	0.2229	-0.285	0.0845	0.0282
+T3_TCAP90K_YQV14	T3_TCAP90K_LeafRustPanel	Anthesis time - Julian date (JD)	-0.2836	199	30	12092	True	0.4805	-0.5901	0.0115	0.1568
+T3_TCAP90K_YQV14	T3_TCAP90K_LeafRustPanel	Grain protein content -  %	-0.2056	219	30	12092	True	0.519	-0.3962	0.0115	0.1568
+T3_TCAP90K_YQV14	T3_TCAP90K_LeafRustPanel	Grain test weight - g/L	0.112	171	30	12092	True	0.262	0.4275	0.0115	0.1568
+T3_TCAP90K_YQV14	T3_TCAP90K_LeafRustPanel	Grain yield - kg/ha	0.1637	199	30	12092	True	0.4734	0.3458	0.0115	0.1568
+T3_TCAP90K_YQV14	T3_TCAP90K_LeafRustPanel	Maturity time - physiological - Julian date (JD)	-0.2652	219	30	12092	True	0.4426	-0.5992	0.0115	0.1568
+T3_TCAP90K_YQV14	T3_TCAP90K_LeafRustPanel	Plant height - cm	-0.2311	219	30	12092	True	0.572	-0.404	0.0115	0.1568
+T3_TCAP90K_YQV14	T3_TCAP90K_SWWpanel	Grain test weight - g/L	0.0444	171	18	11483	True	0.262	0.1697	-0.0022	0.1597
+T3_TCAP90K_YQV14	T3_TCAP90K_SWWpanel	Grain yield - kg/ha	-0.0071	199	258	11483	True	0.4734	-0.015	-0.0022	0.1597
+T3_TCAP90K_YQV14	T3_TCAP90K_SWWpanel	Maturity time - physiological - Julian date (JD)	0.1635	219	259	11483	True	0.4426	0.3694	-0.0022	0.1597
+T3_TCAP90K_YQV14	T3_TCAP90K_SWWpanel	Plant height - cm	0.0085	219	259	11483	True	0.572	0.0148	-0.0022	0.1597
+T3_TCAP90K_YQV14	T3_TCAP90K_SpringAM_panel	Anthesis time - Julian date (JD)	0.0199	199	234	12222	True	0.4805	0.0414	0.0022	0.1489
+T3_TCAP90K_YQV14	T3_TCAP90K_SpringAM_panel	Grain protein content -  %	-0.3239	219	234	12222	True	0.519	-0.6241	0.0022	0.1489
+T3_TCAP90K_YQV14	T3_TCAP90K_SpringAM_panel	Grain test weight - g/L	0.2473	171	232	12222	True	0.262	0.9439	0.0022	0.1489
+T3_TCAP90K_YQV14	T3_TCAP90K_SpringAM_panel	Grain yield - kg/ha	-0.0611	199	234	12222	True	0.4734	-0.1291	0.0022	0.1489
+T3_TCAP90K_YQV14	T3_TCAP90K_SpringAM_panel	Maturity time - physiological - Julian date (JD)	0.1557	219	234	12222	True	0.4426	0.3519	0.0022	0.1489
+T3_TCAP90K_YQV14	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.0906	219	234	12222	True	0.572	0.1584	0.0022	0.1489
+T3_TCAP90K_YQV14	T3_WDP	Anthesis time - Julian date (JD)	-0.0229	199	77	2635	True	0.4805	-0.0477	0.0952	0.0714
+T3_TCAP90K_YQV14	T3_WDP	Grain protein content -  %	-0.0815	219	83	2635	True	0.519	-0.157	0.0952	0.0714
+T3_TCAP90K_YQV14	T3_WDP	Grain test weight - g/L	-0.15	171	77	2635	True	0.262	-0.5726	0.0952	0.0714
+T3_TCAP90K_YQV14	T3_WDP	Grain yield - kg/ha	0.027	199	104	2635	True	0.4734	0.057	0.0952	0.0714
+T3_TCAP90K_YQV14	T3_WDP	Maturity time - physiological - Julian date (JD)	-0.0408	219	106	2635	True	0.4426	-0.0923	0.0952	0.0714
+T3_TCAP90K_YQV14	T3_WDP	Plant height - cm	0.0813	219	105	2635	True	0.572	0.1422	0.0952	0.0714
+T3_TCAP90K_YQV14	T3_WDP	Plant stand - 0-9 density scale	-0.1777	219	77	2635	True	0.2229	-0.7976	0.0952	0.0714
+T3_WDP	T3_NSGCwheat9K_4X	Anthesis time - Julian date (JD)	-0.0649	77	472	3472	False	0.0175	-3.7064	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Flag leaf angle - 1-9 Leaf Angle Rating	0.1053	83	485	3472	False	0.2672	0.3941	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Glaucousness - 1-9 Glaucousness Rating	-0.1556	83	482	3472	False	0.4753	-0.3274	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Grain number per spike - grain/spike	-0.0681	105	25	3472	False	0.2478	-0.275	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Grain weight - 1000 kernels - g/1000 grain	0.0237	83	468	3472	False	0.3712	0.0638	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Heading time - Julian date (JD)	0.015	77	485	3472	False	0.2604	0.0575	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Heading time - day	0.2306	77	37	3472	False	0.5049	0.4568	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Lodging incidence - 0-9 percentage scale	0.0432	81	150	3472	False	0.0896	0.4819	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Plant height - cm	-0.0209	105	485	3472	False	0.4392	-0.0476	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Spike shattering - %	0.0993	105	485	3472	False	0.3341	0.2973	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Spikelet number - spikelet/spike	0.112	83	148	3472	False	0.4215	0.2656	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Stripe rust plant response - 0-9 Mc Neal scale	-0.1041	105	485	3472	False	0.3134	-0.3322	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_4X	Stripe rust severity - %	-0.1752	105	485	3472	False	0.2376	-0.7374	-0.0273	0.3178
+T3_WDP	T3_NSGCwheat9K_spring	Anthesis time - Julian date (JD)	-0.007	77	2085	4248	False	0.0175	-0.3986	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Canopy NDVI - index	-0.1103	105	24	4248	False	0.1852	-0.5957	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Canopy normalized water index 3 - index	-0.1663	105	24	4248	False	0.3121	-0.5327	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	FHB disease index - %	0.0242	37	189	4248	False			0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Fertile spikelet number - spikelet/spike	0.5132	105	24	4248	False	0.2949	1.7402	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Flag leaf angle - 1-9 Leaf Angle Rating	0.0236	83	1139	4248	False	0.2672	0.0883	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Flag leaf chlorophyll content - spad	0.4321	83	24	4248	False	0.3332	1.2968	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.4729	105	24	4248	False	0.4024	1.1751	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Flag leaf lamina length - cm	-0.0255	83	866	4248	False	0.0529	-0.4827	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Flag leaf lamina width - cm	0.0674	83	866	4248	False	-0.0344	-1.9561	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Flag leaf senescence score - 0-9 percentage scale	0.3384	105	24	4248	False	0.3498	0.9676	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Frost damage - 0-3 injury scale	0.3275	105	24	4248	False	0.3779	0.8665	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Glaucousness - 1-9 Glaucousness Rating	-0.2163	83	1147	4248	False	0.4753	-0.455	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Grain number per spike - grain/spike	0.6621	105	24	4248	False	0.2478	2.672	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Grain protein content -  %	0.0573	83	518	4248	False	0.8255	0.0694	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Grain test weight - g/L	0.0566	77	518	4248	False	0.4487	0.1261	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Grain weight - 1000 kernels - g/1000 grain	0.0797	83	1955	4248	False	0.3712	0.2148	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Grain weight - single kernel - mg	0.1902	105	24	4248	False	0.4587	0.4147	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Grain weight per spike - g	0.6087	105	24	4248	False	0.4726	1.2881	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Grain yield - kg/ha	0.0079	104	518	4248	False	0.4051	0.0196	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Heading time - Julian date (JD)	0.0156	77	901	4248	False	0.2604	0.0601	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Infertile spike number - spikelet/spike	-0.3818	105	24	4248	False	0.1122	-3.4034	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Lodging incidence - %	-0.3218	83	518	4248	False	0.4185	-0.7689	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Lodging incidence - 0-9 percentage scale	0.2238	81	518	4248	False	0.0896	2.4969	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Maturity time - physiological - Julian date (JD)	0.306	106	24	4248	False	0.4861	0.6296	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Peduncle glaucousness - 0-4 Glaucousness Rating	0.1141	105	24	4248	False	0.3758	0.3035	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Peduncle length - cm	-0.2349	83	983	4248	False	0.1106	-2.1235	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Plant height - cm	0.1138	105	1149	4248	False	0.4392	0.2592	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Spike glaucousness - 0-1 Absence/Presence	-0.0085	105	24	4248	False	-0.0846	0.1008	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Spike number - spike/m2	0.34	105	24	4248	False	0.3492	0.9739	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Spike shattering - %	0.1598	105	1149	4248	False	0.3341	0.4782	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Spike shattering - 0-9 percentage scale	-0.0437	105	24	4248	False	0.3517	-0.1242	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Spikelet number - spikelet/spike	0.0186	83	868	4248	False	0.4215	0.044	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Stripe rust plant response - 0-9 Mc Neal scale	-0.0469	105	2092	4248	False	0.3134	-0.1496	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_spring	Stripe rust severity - %	-0.0537	105	2092	4248	False	0.2376	-0.2259	0.0893	0.0516
+T3_WDP	T3_NSGCwheat9K_winter_fac	Anthesis time - Julian date (JD)	-0.2069	77	1091	3903	False	0.0175	-11.8093	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Grain number per spike - grain/spike	-0.0927	105	65	3903	False	0.2478	-0.3742	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Grain protein content -  %	0.0967	83	510	3903	False	0.8255	0.1172	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Grain test weight - g/L	0.3907	77	482	3903	False	0.4487	0.8709	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Grain weight - 1000 kernels - g/1000 grain	-0.0686	83	1418	3903	False	0.3712	-0.1849	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Grain yield - kg/ha	0.0429	104	514	3903	False	0.4051	0.1059	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Heading time - Julian date (JD)	-0.1865	77	621	3903	False	0.2604	-0.7164	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Heading time - day	0.1184	77	1510	3903	False	0.5049	0.2344	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Lodging incidence - %	0.1444	83	87	3903	False	0.4185	0.345	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Lodging incidence - 0-9 percentage scale	0.2011	81	176	3903	False	0.0896	2.2437	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Plant height - cm	-0.049	105	1100	3903	False	0.4392	-0.1116	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Spikelet number - spikelet/spike	-0.122	83	548	3903	False	0.4215	-0.2895	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Stripe rust plant response - 0-9 Mc Neal scale	0.0672	105	1306	3903	False	0.3134	0.2145	0.0919	0.0647
+T3_WDP	T3_NSGCwheat9K_winter_fac	Stripe rust severity - %	0.1593	105	1306	3903	False	0.2376	0.6702	0.0919	0.0647
+T3_WDP	T3_TCAP90K_CSRVAL14	Anthesis time - Julian date (JD)	0.1255	77	120	2678	True	0.0175	7.1674	0.1163	0.0664
+T3_WDP	T3_TCAP90K_CSRVAL14	Grain protein content -  %	-0.1026	83	120	2678	True	0.8255	-0.1243	0.1163	0.0664
+T3_WDP	T3_TCAP90K_CSRVAL14	Grain test weight - g/L	-0.0125	77	120	2678	True	0.4487	-0.028	0.1163	0.0664
+T3_WDP	T3_TCAP90K_CSRVAL14	Grain yield - kg/ha	0.0586	104	120	2678	True	0.4051	0.1446	0.1163	0.0664
+T3_WDP	T3_TCAP90K_CSRVAL14	Maturity time - physiological - Julian date (JD)	-0.0623	106	22	2678	True	0.4861	-0.1282	0.1163	0.0664
+T3_WDP	T3_TCAP90K_CSRVAL14	Plant height - cm	-0.0044	105	120	2678	True	0.4392	-0.0101	0.1163	0.0664
+T3_WDP	T3_TCAP90K_HWWAMP	Aboveground biomass at maturity - g	-0.0775	84	281	2826	True	0.2005	-0.3867	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Anthesis time - Julian date (JD)	0.6811	77	282	2826	True	0.0175	38.885	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Barley yellow dwarf incidence - 0-9 percentage scale	-0.0214	77	66	2826	True	0.1069	-0.2001	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Canopy Cover - UAS - %	-0.0979	52	41	2826	True	0.1478	-0.6628	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Canopy ExGI - UAS - index	0.0921	52	67	2826	True	0.187	0.4925	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Canopy Height - UAS - m	-0.1911	52	67	2826	True	0.075	-2.5476	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Canopy NDRE - UAS - index	0.0448	52	67	2826	True	0.6262	0.0716	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Canopy NDVI - UAS - index	-0.0135	52	67	2826	True	0.4859	-0.0278	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Canopy Volume - UAS - m3	-0.155	52	67	2826	True	0.0677	-2.2913	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Canopy senescence - %	0.0419	79	17	2826	True	0.4179	0.1004	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Flag leaf senescence time - day	0.4486	78	282	2826	True	0.3954	1.1344	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Flag leaf stay-green time - day	0.0322	78	282	2826	True	0.2801	0.1148	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Forage NDF content - %	0.2497	77	282	2826	True	-0.2413	-1.0348	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Forage ash content - %	0.3052	77	282	2826	True	-0.2702	-1.1295	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Forage dry matter - at heading - kg/ha	0.2362	77	282	2826	True	0.0693	3.4089	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Forage fiber content - %	0.3466	77	282	2826	True	0.2117	1.6373	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Forage moisture content - %	0.1982	77	282	2826	True	-0.0113	-17.528	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Forage protein content - %	0.2819	77	282	2826	True	0.0819	3.4429	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Forage starch content - %	0.3507	77	282	2826	True	0.1561	2.247	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Arsenic content - ppm	0.2973	77	282	2826	True	0.0342	8.7038	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Cadmium content - ppm	0.4459	77	281	2826	True	0.1643	2.7141	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Calcium content - ppm	0.2253	77	282	2826	True	-0.0744	-3.0268	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Cobalt content - ppm	0.2125	77	282	2826	True	-0.1707	-1.2451	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Copper content - ppm	0.3694	77	281	2826	True	0.2	1.8472	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Iron content - ppm	0.4283	77	282	2826	True	0.2048	2.0911	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Lithium content - ppm	0.4778	77	282	2826	True	0.2371	2.0152	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Magnesium content - ppm	0.289	77	282	2826	True	-0.0258	-11.2138	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Manganese content - ppm	0.4017	77	281	2826	True	0.2277	1.7644	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Molybdenum content - ppm	0.2087	77	282	2826	True	0.0912	2.2873	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Nickel content - ppm	0.2127	77	281	2826	True	-0.0031	-68.7744	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Potassium content - ppm	0.2846	77	282	2826	True	0.0916	3.1073	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Sulphur content - ppm	0.2784	77	282	2826	True	0.0253	10.9873	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain Zinc content - ppm	0.4214	77	281	2826	True	0.1073	3.9284	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain filling period - day	0.0051	77	282	2826	True	-0.0399	-0.1267	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain hardness - skcs index	0.0072	84	282	2826	True	0.8286	0.0087	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain lead content - ppm	0.0608	77	282	2826	True	-0.0832	-0.7309	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain number per spike - grain/spike	0.1075	105	282	2826	True	0.2478	0.4339	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain phosphorous content - ppm	0.2869	77	282	2826	True	0.0529	5.4286	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain protein content -  %	0.0175	83	281	2826	True	0.8255	0.0213	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain test weight - g/L	0.633	77	282	2826	True	0.4487	1.4108	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain weight - 1000 kernels - g/1000 grain	0.0351	83	282	2826	True	0.3712	0.0945	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain weight - g	0.5323	77	280	2826	True	0.4704	1.1316	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain weight - single kernel - mg	0.1293	105	281	2826	True	0.4587	0.2819	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain width - mm	0.155	77	282	2826	True	0.2476	0.626	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Grain yield - kg/ha	-0.0598	104	282	2826	True	0.4051	-0.1476	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Harvest index - index	-0.1	84	282	2826	True	-0.077	1.3	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Heading time - Julian date (JD)	0.6791	77	282	2826	True	0.2604	2.608	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Heading time - day	0.6253	77	282	2826	True	0.5049	1.2387	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Infertile spike number - 0-10 Rating	0.1638	83	282	2826	True	0.2615	0.6263	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Lodging incidence - %	-0.0274	83	15	2826	True	0.4185	-0.0654	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Maturity time - physiological - Julian date (JD)	-0.0723	106	281	2826	True	0.4861	-0.1487	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Plant height - cm	-0.0039	105	281	2826	True	0.4392	-0.0089	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Plant stand - 0-9 density scale	0.2468	77	281	2826	True	0.0478	5.1595	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Spike Color - 1-5 Color Rating	0.5247	77	277	2826	True	0.1919	2.734	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Spike dry weight - g	0.3935	77	281	2826	True	0.3992	0.9856	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Spike length - cm	0.1983	83	282	2826	True	0.2643	0.7505	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Spike number - spike/m2	0.148	105	281	2826	True	0.3492	0.4239	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Spikelet number - spikelet/spike	-0.1411	83	282	2826	True	0.4215	-0.3347	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Stripe rust severity - %	0.0247	105	41	2826	True	0.2376	0.1038	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Vegetative protein content at maturity - %	0.3764	77	281	2826	True	0.0809	4.6534	0.105	0.0599
+T3_WDP	T3_TCAP90K_HWWAMP	Winter kill damage - %	0.3625	30	17	2826	True			0.105	0.0599
+T3_WDP	T3_TCAP90K_LeafRustPanel	Aboveground biomass - g	0.6396	81	30	3645	True	0.5507	1.1613	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Aboveground biomass at maturity - g	0.0876	84	30	3645	True	0.2005	0.4368	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Anthesis time - Julian date (JD)	0.1613	77	30	3645	True	0.0175	9.2097	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Canopy NDVI - index	0.661	105	16	3645	True	0.1852	3.57	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Canopy normalized water index 3 - index	0.3684	105	16	3645	True	0.3121	1.1804	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Canopy senescence - %	0.1888	79	30	3645	True	0.4179	0.4519	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Canopy temperature - Anthesis - degrees C	0.7352	84	30	3645	True	0.328	2.2412	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Canopy temperature - Grain Fill - degrees C	0.4036	84	30	3645	True	-0.0674	-5.9872	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Canopy temperature depression - Anthesis - degrees C	0.5463	84	30	3645	True	0.0444	12.3091	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Canopy temperature depression - Grain Fill - degrees C	0.5708	84	30	3645	True	0.1605	3.5558	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Fertile spikelet number - spikelet/spike	0.2477	105	16	3645	True	0.2949	0.8397	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flag leaf angle - 1-9 Leaf Angle Rating	0.467	83	30	3645	True	0.2672	1.7476	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flag leaf chlorophyll content - spad	0.2786	83	30	3645	True	0.3332	0.8361	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.5654	105	16	3645	True	0.4024	1.4049	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flag leaf lamina length - cm	0.4656	83	30	3645	True	0.0529	8.799	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flag leaf lamina width - cm	0.4645	83	30	3645	True	-0.0344	-13.486	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flag leaf senescence score - 0-9 percentage scale	0.5048	105	16	3645	True	0.3498	1.4433	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flag leaf senescence time - day	0.1125	78	30	3645	True	0.3954	0.2846	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flag leaf stay-green time - day	-0.1304	78	30	3645	True	0.2801	-0.4656	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Flour SDS sedimentation - ml	0.7572	84	30	3645	True	0.5554	1.3634	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Frost damage - 0-3 injury scale	0.6464	105	16	3645	True	0.3779	1.7105	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Glaucousness - 1-9 Glaucousness Rating	0.6227	83	30	3645	True	0.4753	1.3101	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain filling period - day	0.1404	77	30	3645	True	-0.0399	-3.5162	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain hardness - skcs index	0.4979	84	30	3645	True	0.8286	0.6009	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain number - grain	0.4709	83	30	3645	True	0.1964	2.3981	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain number per spike - grain/spike	0.6353	105	16	3645	True	0.2478	2.5641	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain number per spikelet - grain/spikelet	0.5807	83	30	3645	True	0.3461	1.6776	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain protein content -  %	0.4915	83	30	3645	True	0.8255	0.5955	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain test weight - g/L	-0.1865	77	30	3645	True	0.4487	-0.4157	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels - g/1000 grain	0.7587	83	30	3645	True	0.3712	2.044	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain weight - 1000 kernels, main tillers - g	0.6172	83	30	3645	True	0.2565	2.4057	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain weight - g	0.0756	77	30	3645	True	0.4704	0.1608	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain weight - single kernel - mg	0.8195	105	16	3645	True	0.4587	1.7865	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain weight per spike - g	0.8202	105	16	3645	True	0.4726	1.7356	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain width - mm	-0.031	77	30	3645	True	0.2476	-0.1251	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain yield - kg/ha	0.0386	104	30	3645	True	0.4051	0.0952	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Grain yield - main tillers - kg/ha	0.5893	83	30	3645	True	0.4048	1.4558	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Harvest index - index	0.5013	84	30	3645	True	-0.077	-6.5136	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Heading time - Julian date (JD)	0.2205	77	30	3645	True	0.2604	0.847	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Infertile spike number - 0-10 Rating	0.6698	83	30	3645	True	0.2615	2.5608	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Infertile spike number - spikelet/spike	-0.0464	105	16	3645	True	0.1122	-0.4133	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Leaf chlorophyll content - spad	0.7715	83	30	3645	True	0.5269	1.4641	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Leaf rust plant response - 0-1 response	0.3371	34	289	3645	True			0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Leaf rust seedling response - CA1.2 - 0-9 Mc Neal scale	0.4752	33	265	3645	True			0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Leaf rust seedling response - Field Mix - 0-9 Mc Neal scale	0.3674	32	260	3645	True			0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Leaf rust seedling response - Race 1 - 0-9 Mc Neal scale	0.4935	32	265	3645	True			0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Leaf rust severity - %	0.3766	32	284	3645	True			0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Lodging incidence - %	0.6221	83	30	3645	True	0.4185	1.4867	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Lodging incidence - 0-9 percentage scale	0.521	81	30	3645	True	0.0896	5.8122	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Lodging incidence - Z50 - %	0.4674	83	30	3645	True	0.4273	1.094	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Lodging incidence - Z55 - %	0.8623	83	30	3645	True	0.5996	1.4381	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Maturity time - canopy estimation - Julian date (JD)	0.6889	83	30	3645	True	0.6359	1.0834	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Maturity time - physiological - Julian date (JD)	0.1869	106	30	3645	True	0.4861	0.3846	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Maturity time - spike estimation - Julian date (JD)	0.666	83	30	3645	True	0.6343	1.0499	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Peduncle glaucousness - 0-4 Glaucousness Rating	0.7614	105	16	3645	True	0.3758	2.0259	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Peduncle length - cm	0.3954	83	30	3645	True	0.1106	3.5752	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Plant growth habit - 1-4 Growth Habit Rating	0.4821	84	30	3645	True	0.3675	1.3119	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Plant height - cm	0.4264	105	30	3645	True	0.4392	0.9708	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Spike glaucousness - 1-9 Glaucousness Rating	0.5411	83	30	3645	True	0.4659	1.1615	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Spike length - cm	0.3739	83	30	3645	True	0.2643	1.4148	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Spike number - spike/m2	-0.0664	105	30	3645	True	0.3492	-0.1901	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Spike shattering - %	0.8272	105	16	3645	True	0.3341	2.476	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Spike shattering - 0-9 percentage scale	0.6082	105	16	3645	True	0.3517	1.7292	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Spikelet number - spikelet/spike	0.797	83	30	3645	True	0.4215	1.8908	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Stem diameter - 1-9 Thickness Rating	0.6215	83	30	3645	True	0.4327	1.4365	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Stem rust incidence - %	0.6999	82	30	3645	True	0.5551	1.2608	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Stem solidness - 5 Stem Adjusted 5-25 Solidness Rating	0.6352	72	30	3645	True	0.43	1.4773	0.1081	0.0671
+T3_WDP	T3_TCAP90K_LeafRustPanel	Stripe rust plant response - 0-9 Mc Neal scale	0.0974	105	16	3645	True	0.3134	0.3108	0.1081	0.0671
+T3_WDP	T3_TCAP90K_SWWpanel	Aboveground biomass at maturity - g	-0.051	84	259	3371	True	0.2005	-0.2544	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Barley yellow dwarf incidence - 0-9 percentage scale	0.0937	77	23	3371	True	0.1069	0.8757	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Canopy NDVI - index	0.4318	105	30	3371	True	0.1852	2.3318	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Canopy normalized water index 3 - index	0.359	105	30	3371	True	0.3121	1.1502	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	FHB DON content - ppm	0.1645	37	17	3371	True			0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	FHB disease index - %	-0.0324	37	18	3371	True			0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Fertile spikelet number - spikelet/spike	0.1536	105	30	3371	True	0.2949	0.5209	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Flag leaf angle - 1-9 Leaf Angle Rating	-0.0899	83	30	3371	True	0.2672	-0.3363	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Flag leaf chlorophyll content - spad	-0.2171	83	30	3371	True	0.3332	-0.6517	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.6188	105	30	3371	True	0.4024	1.5378	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Flag leaf senescence score - 0-9 percentage scale	-0.1155	105	30	3371	True	0.3498	-0.3302	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Frost damage - 0-3 injury scale	0.0592	105	30	3371	True	0.3779	0.1566	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Grain number per spike - grain/spike	0.1471	105	30	3371	True	0.2478	0.5935	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Grain test weight - g/L	0.437	77	18	3371	True	0.4487	0.9739	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Grain weight - 1000 kernels - g/1000 grain	0.104	83	259	3371	True	0.3712	0.2803	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Grain weight - single kernel - mg	0.4472	105	30	3371	True	0.4587	0.9749	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Grain weight per spike - g	0.0397	105	30	3371	True	0.4726	0.0841	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Grain yield - kg/ha	0.0235	104	258	3371	True	0.4051	0.0581	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Heading time - Julian date (JD)	-0.0481	77	255	3371	True	0.2604	-0.1846	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Infertile spike number - spikelet/spike	0.2033	105	30	3371	True	0.1122	1.8127	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Lodging incidence - 0-9 percentage scale	-0.1436	81	19	3371	True	0.0896	-1.6021	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Maturity time - physiological - Julian date (JD)	0.0724	106	259	3371	True	0.4861	0.149	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Peduncle glaucousness - 0-4 Glaucousness Rating	0.3485	105	30	3371	True	0.3758	0.9272	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Plant height - cm	0.3232	105	259	3371	True	0.4392	0.7358	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Spike glaucousness - 0-1 Absence/Presence	0.3124	105	30	3371	True	-0.0846	-3.6908	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Spike number - spike/m2	-0.0319	105	258	3371	True	0.3492	-0.0912	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Spike shattering - %	0.1268	105	30	3371	True	0.3341	0.3795	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Spike shattering - 0-9 percentage scale	0.0188	105	30	3371	True	0.3517	0.0534	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Spikelet number - spikelet/spike	0.0297	83	30	3371	True	0.4215	0.0705	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Stripe rust plant response - 0-9 Mc Neal scale	0.2086	105	30	3371	True	0.3134	0.6656	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SWWpanel	Stripe rust severity - %	0.4062	105	30	3371	True	0.2376	1.7093	0.0943	0.0552
+T3_WDP	T3_TCAP90K_SpringAM_panel	Aboveground biomass - g	0.4973	81	228	3719	True	0.5507	0.903	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Aboveground biomass at maturity - g	0.293	84	233	3719	True	0.2005	1.4616	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Anthesis time - Julian date (JD)	0.1486	77	234	3719	True	0.0175	8.4849	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy Cover - UAS - %	0.3376	52	123	3719	True	0.1478	2.2845	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy ExGI - UAS - index	0.32	52	123	3719	True	0.187	1.7111	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy Height - UAS - m	0.3742	52	123	3719	True	0.075	4.9896	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy NDRE - UAS - index	0.4088	52	123	3719	True	0.6262	0.6528	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy NDVI - UAS - index	0.3741	52	123	3719	True	0.4859	0.7698	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy NDVI - index	0.5106	105	137	3719	True	0.1852	2.7576	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy Volume - UAS - m3	0.3359	52	123	3719	True	0.0677	4.9645	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy normalized water index 3 - index	0.2517	105	138	3719	True	0.3121	0.8064	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy senescence - %	0.4233	79	228	3719	True	0.4179	1.0129	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy temperature - Anthesis - degrees C	0.1874	84	233	3719	True	0.328	0.5712	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy temperature - Grain Fill - degrees C	0.2854	84	233	3719	True	-0.0674	-4.2334	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy temperature depression - Anthesis - degrees C	0.2953	84	233	3719	True	0.0444	6.6537	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Canopy temperature depression - Grain Fill - degrees C	0.0426	84	233	3719	True	0.1605	0.2655	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Fertile spikelet number - spikelet/spike	0.1898	105	137	3719	True	0.2949	0.6437	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flag leaf angle - 1-9 Leaf Angle Rating	0.4904	83	234	3719	True	0.2672	1.8352	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flag leaf chlorophyll content - spad	0.4111	83	234	3719	True	0.3332	1.2338	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flag leaf glaucousness - 0-10 Glaucousness Rating	0.6615	105	137	3719	True	0.4024	1.6438	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flag leaf lamina length - cm	0.3688	83	234	3719	True	0.0529	6.9696	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flag leaf lamina width - cm	0.3874	83	234	3719	True	-0.0344	-11.2463	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flag leaf senescence score - 0-9 percentage scale	0.4906	105	137	3719	True	0.3498	1.4026	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flag leaf senescence time - day	-0.2153	78	216	3719	True	0.3954	-0.5445	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flag leaf stay-green time - day	-0.0828	78	216	3719	True	0.2801	-0.2955	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Flour SDS sedimentation - ml	0.5297	84	233	3719	True	0.5554	0.9538	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Frost damage - 0-3 injury scale	0.5852	105	137	3719	True	0.3779	1.5485	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Glaucousness - 1-9 Glaucousness Rating	0.6289	83	234	3719	True	0.4753	1.3233	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain filling period - day	0.0837	77	233	3719	True	-0.0399	-2.0951	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain hardness - skcs index	0.7378	84	233	3719	True	0.8286	0.8904	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain number - grain	0.5238	83	233	3719	True	0.1964	2.6678	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain number per spike - grain/spike	0.4774	105	137	3719	True	0.2478	1.9266	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain number per spikelet - grain/spikelet	0.5959	83	233	3719	True	0.3461	1.7217	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain protein content -  %	0.8175	83	234	3719	True	0.8255	0.9903	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain test weight - g/L	-0.1842	77	232	3719	True	0.4487	-0.4106	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels - g/1000 grain	0.6237	83	234	3719	True	0.3712	1.6801	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain weight - 1000 kernels, main tillers - g	0.6166	83	233	3719	True	0.2565	2.4036	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain weight - g	0.051	77	233	3719	True	0.4704	0.1085	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain weight - single kernel - mg	0.6005	105	137	3719	True	0.4587	1.3091	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain weight per spike - g	0.5126	105	137	3719	True	0.4726	1.0846	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain width - mm	-0.1243	77	233	3719	True	0.2476	-0.502	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain yield - kg/ha	0.2025	104	234	3719	True	0.4051	0.4999	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Grain yield - main tillers - kg/ha	0.6746	83	233	3719	True	0.4048	1.6666	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Harvest index - index	0.1276	84	228	3719	True	-0.077	-1.6586	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Heading time - Julian date (JD)	0.1538	77	234	3719	True	0.2604	0.5908	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Infertile spike number - 0-10 Rating	0.5118	83	234	3719	True	0.2615	1.9568	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Infertile spike number - spikelet/spike	0.3199	105	137	3719	True	0.1122	2.8521	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Leaf chlorophyll content - spad	0.6537	83	233	3719	True	0.5269	1.2407	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Leaf rust plant response - 0-1 response	0.6718	34	29	3719	True			0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Leaf rust seedling response - CA1.2 - 0-9 Mc Neal scale	0.5618	33	29	3719	True			0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Leaf rust seedling response - Field Mix - 0-9 Mc Neal scale	0.6973	32	27	3719	True			0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Leaf rust seedling response - Race 1 - 0-9 Mc Neal scale	0.6922	32	28	3719	True			0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Leaf rust severity - %	0.4647	32	30	3719	True			0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Lodging incidence - %	0.5485	83	234	3719	True	0.4185	1.3108	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Lodging incidence - 0-9 percentage scale	0.4667	81	228	3719	True	0.0896	5.2064	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Lodging incidence - Z50 - %	0.5183	83	234	3719	True	0.4273	1.213	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Lodging incidence - Z55 - %	0.7218	83	234	3719	True	0.5996	1.2038	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Maturity time - canopy estimation - Julian date (JD)	0.4193	83	234	3719	True	0.6359	0.6593	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Maturity time - physiological - Julian date (JD)	0.1485	106	234	3719	True	0.4861	0.3055	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Maturity time - spike estimation - Julian date (JD)	0.5632	83	234	3719	True	0.6343	0.8878	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Peduncle glaucousness - 0-4 Glaucousness Rating	0.6657	105	137	3719	True	0.3758	1.7713	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Peduncle length - cm	0.2084	83	234	3719	True	0.1106	1.8842	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Plant growth habit - 1-4 Growth Habit Rating	0.5091	84	233	3719	True	0.3675	1.3854	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Plant height - cm	0.4959	105	234	3719	True	0.4392	1.129	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Spike glaucousness - 0-1 Absence/Presence	0.4534	105	137	3719	True	-0.0846	-5.3577	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Spike glaucousness - 1-9 Glaucousness Rating	0.4441	83	234	3719	True	0.4659	0.9532	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Spike length - cm	0.374	83	234	3719	True	0.2643	1.4154	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Spike number - spike/m2	0.1612	105	233	3719	True	0.3492	0.4617	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Spike shattering - %	0.5641	105	137	3719	True	0.3341	1.6884	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Spike shattering - 0-9 percentage scale	0.5355	105	137	3719	True	0.3517	1.5223	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Spikelet number - spikelet/spike	-0.0134	83	124	3719	True	0.4215	-0.0317	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Stem diameter - 1-9 Thickness Rating	0.4203	83	234	3719	True	0.4327	0.9714	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Stem rust incidence - %	0.5755	82	228	3719	True	0.5551	1.0367	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Stem solidness - 5 Stem Adjusted 5-25 Solidness Rating	0.1122	72	233	3719	True	0.43	0.2609	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Stripe rust plant response - 0-9 Mc Neal scale	0.2941	105	137	3719	True	0.3134	0.9384	0.1154	0.0521
+T3_WDP	T3_TCAP90K_SpringAM_panel	Stripe rust severity - %	0.2587	105	234	3719	True	0.2376	1.0887	0.1154	0.0521
+T3_WDP	T3_TCAP90K_YQV14	Anthesis time - Julian date (JD)	-0.1897	77	199	2635	True	0.0175	-10.8307	0.0952	0.0714
+T3_WDP	T3_TCAP90K_YQV14	Grain protein content -  %	0.0893	83	219	2635	True	0.8255	0.1082	0.0952	0.0714
+T3_WDP	T3_TCAP90K_YQV14	Grain test weight - g/L	-0.0291	77	171	2635	True	0.4487	-0.065	0.0952	0.0714
+T3_WDP	T3_TCAP90K_YQV14	Grain yield - kg/ha	0.0498	104	199	2635	True	0.4051	0.1229	0.0952	0.0714
+T3_WDP	T3_TCAP90K_YQV14	Maturity time - physiological - Julian date (JD)	-0.0322	106	219	2635	True	0.4861	-0.0663	0.0952	0.0714
+T3_WDP	T3_TCAP90K_YQV14	Plant height - cm	-0.2057	105	219	2635	True	0.4392	-0.4683	0.0952	0.0714
+T3_WDP	T3_TCAP90K_YQV14	Plant stand - 0-9 density scale	-0.1107	77	219	2635	True	0.0478	-2.3136	0.0952	0.0714

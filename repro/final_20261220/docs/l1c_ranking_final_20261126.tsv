@@ -1,0 +1,25 @@
+model	scheme	n	mean_r	delta_r	lo	hi	excludes_zero	n_pairs
+rrblup	fold_random	3028	0.3952					
+rkhs	fold_random	3028	0.4027	0.0074	0.0031	0.0115	True	3028.0
+rf	fold_random	3028	0.4124	0.0172	0.0024	0.0359	True	3028.0
+lightgbm	fold_random	3009	0.3863	-0.0104	-0.0211	0.0029	False	3009.0
+menet	fold_random	3029	0.3873	-0.0079	-0.0165	0.002	False	3028.0
+dnngp	fold_random	3029	0.3508	-0.0444	-0.0628	-0.0252	True	3028.0
+rrblup	fold_grouped	2330	0.3174					
+rkhs	fold_grouped	2330	0.3267	0.0093	0.0008	0.0193	True	2330.0
+rf	fold_grouped	2330	0.3315	0.0141	0.001	0.0293	True	2330.0
+lightgbm	fold_grouped	2312	0.3144	-0.0047	-0.0203	0.0112	False	2312.0
+menet	fold_grouped	2330	0.308	-0.0095	-0.018	-0.0008	True	2330.0
+dnngp	fold_grouped	2330	0.2658	-0.0516	-0.0796	-0.0313	True	2330.0
+rrblup	fold_env	778	0.4514					
+rkhs	fold_env	778	0.4523	0.0009	-0.0078	0.0108	False	778.0
+rf	fold_env	778	0.4756	0.0242	0.0109	0.0451	True	778.0
+lightgbm	fold_env	775	0.4582	0.0054	-0.0094	0.026	False	775.0
+menet	fold_env	778	0.4577	0.0063	-0.007	0.0254	False	778.0
+dnngp	fold_env	778	0.4456	-0.0058	-0.0207	0.014	False	778.0
+rrblup	pooled	6136	0.3728					
+rkhs	pooled	6136	0.3801	0.0073	0.0023	0.0128	True	6136.0
+rf	pooled	6136	0.3897	0.0169	0.005	0.0316	True	6136.0
+lightgbm	pooled	6096	0.3681	-0.0062	-0.0171	0.0069	False	6096.0
+menet	pooled	6137	0.3661	-0.0067	-0.0132	0.0004	False	6136.0
+dnngp	pooled	6137	0.3305	-0.0422	-0.0604	-0.027	True	6136.0

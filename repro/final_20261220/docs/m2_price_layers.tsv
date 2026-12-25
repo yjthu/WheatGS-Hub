@@ -1,0 +1,6 @@
+layer	n_units	mean_gain	median_gain	share_gt0	basis
+1 apparent (best of six, all folds)	567	0.0644	0.0359	0.85	m2_selection_bias.tsv gain_naive
+2 honest (leave-one-fold-out pick)	567	0.0269	0.007	0.527	m2_selection_bias.tsv gain_lofo
+2b same, units with <=3 folds	92	0.0149	-0.0002	0.478	m2_selection_bias.tsv gain_lofo, n_folds<=3
+3 deployable route	357	-0.0001	0.0	0.106	m2_route_selfcheck.tsv r_routed - r_default
+selection optimism	567	0.0374	0.0192	0.646	m2_selection_bias.tsv optimism

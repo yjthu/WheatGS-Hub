@@ -1,0 +1,37 @@
+panel	n_input_markers	min_coverage	verdict	n_candidates	n_aligned	n_mismatched	n_excluded_broken	excluded_panels	first_panel	first_coverage
+T3_TCAP90K_SWWpanel	22326	0.9	no_candidate	0	NA	NA	0			
+T3_TCAP90K_SWWpanel	22326	0.85	ok	2	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8792
+T3_TCAP90K_SWWpanel	22326	0.8	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8792
+T3_TCAP90K_SWWpanel	22326	0.75	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8792
+T3_TCAP90K_SWWpanel	22326	0.7	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8792
+T3_TCAP90K_SWWpanel	22326	0.65	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8792
+T3_TCAP90K_SWWpanel	22326	0.6	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8792
+T3_TCAP90K_SWWpanel	22326	0.55	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8792
+T3_TCAP90K_SWWpanel	22326	0.5	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8792
+T3_NSGCwheat9K_spring	5036	0.9	no_candidate	0	NA	NA	0			
+T3_NSGCwheat9K_spring	5036	0.85	ok	2	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8641
+T3_NSGCwheat9K_spring	5036	0.8	ok	2	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8641
+T3_NSGCwheat9K_spring	5036	0.75	ok	2	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8641
+T3_NSGCwheat9K_spring	5036	0.7	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8641
+T3_NSGCwheat9K_spring	5036	0.65	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8641
+T3_NSGCwheat9K_spring	5036	0.6	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8641
+T3_NSGCwheat9K_spring	5036	0.55	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8641
+T3_NSGCwheat9K_spring	5036	0.5	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.8641
+T3_NSGCwheat9K_winter_fac	4571	0.9	no_candidate	0	NA	NA	0			
+T3_NSGCwheat9K_winter_fac	4571	0.85	no_candidate	0	NA	NA	0			
+T3_NSGCwheat9K_winter_fac	4571	0.8	ok	1	NA	NA	0		MERGED_WDP_plus_HWWAMP	0.8262
+T3_NSGCwheat9K_winter_fac	4571	0.75	ok	2	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.7952
+T3_NSGCwheat9K_winter_fac	4571	0.7	ok	2	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.7952
+T3_NSGCwheat9K_winter_fac	4571	0.65	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.7952
+T3_NSGCwheat9K_winter_fac	4571	0.6	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.7952
+T3_NSGCwheat9K_winter_fac	4571	0.55	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.7952
+T3_NSGCwheat9K_winter_fac	4571	0.5	ok	3	NA	NA	0		MERGED_WDP_plus_SpringAM_panel	0.7952
+CIMMYT_130K	5439	0.9	no_candidate	0	NA	NA	0			
+CIMMYT_130K	5439	0.85	no_candidate	0	NA	NA	0			
+CIMMYT_130K	5439	0.8	no_candidate	0	NA	NA	0			
+CIMMYT_130K	5439	0.75	no_candidate	0	NA	NA	0			
+CIMMYT_130K	5439	0.7	no_candidate	0	NA	NA	0			
+CIMMYT_130K	5439	0.65	no_candidate	0	NA	NA	0			
+CIMMYT_130K	5439	0.6	no_candidate	0	NA	NA	0			
+CIMMYT_130K	5439	0.55	ok	1	NA	NA	0		CIMMYT_GCA1205	0.5546
+CIMMYT_130K	5439	0.5	ok	1	NA	NA	0		CIMMYT_GCA1205	0.5546

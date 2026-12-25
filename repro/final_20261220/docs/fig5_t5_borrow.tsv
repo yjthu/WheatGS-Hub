@@ -1,0 +1,5 @@
+tier	src	dst	trait	column	r_expected	model	cov	n_cross	r_cross	r_dstCV	transfer_eff	col_pair
+T5	MERGED_WDP_plus_SpringAM_panel	T3_NSGCwheat9K_spring	Grain yield - kg/ha	Grain yield - kg/ha	0.5462	lightgbm	0.8641	529	0.01	0.5178	0.019	pooled
+T5	MERGED_WDP_plus_SpringAM_panel	T3_NSGCwheat9K_spring	Grain weight - 1000 kernels - g/1000 grain	Grain weight - 1000 kernels - g/1000 grain	0.6071	rf	0.8641	1960	0.1695	0.775	0.219	pooled
+T5	MERGED_WDP_plus_SpringAM_panel	T3_NSGCwheat9K_spring	Grain number per spike - grain/spike	Grain number per spike - grain/spike	0.4127	menet	0.8641	122	0.4418	0.6793	0.65	pooled
+T5	MERGED_WDP_plus_SpringAM_panel	T3_NSGCwheat9K_spring	Glaucousness - 1-9 Glaucousness Rating	Glaucousness - 1-9 Glaucousness Rating	0.6372	rf	0.8641	2113	-0.1009	0.5335	-0.189	pooled

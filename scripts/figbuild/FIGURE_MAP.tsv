@@ -1,0 +1,14 @@
+delivered_figure	builder_script(s)	output_stem	notes
+Fig. 1	scripts/figbuild/fig1_overview.py	Fig1_overview	
+Fig. 2	scripts/figbuild/fig2_governance.py	Fig2_governance	data build: _build_fig2_data.py, _build_fig2_ld_bins.py
+Fig. 3	scripts/figbuild/fig3_model_library.py	Fig3_model_library	acceptance data: _build_fig3_acceptance.py
+Fig. 4	scripts/figbuild/fig4_evaluation.py	Fig4_evaluation	
+Fig. 5	scripts/figbuild/fig5_match.py	Fig5_match	
+Fig. 6	scripts/figbuild/fig6_merge.py	Fig6_merge	
+Fig. 7	scripts/figbuild/fig7a_workflow.py; fig7_v4_panels.py; fig7_tight_compose.py	Fig7_external_panels	parts: Fig7a_pipeline, Fig7b_genotype, Fig7c_phenotype, Fig7_models, Fig7d_cv_vs_test, Fig7e_ceiling
+Fig. S1	scripts/figbuild/figS1_assets.py	FigS1_assets	data: scripts/figS1_data.py
+Fig. S2	scripts/figbuild/figS2_phenotype.py	FigS2_phenotype	data: scripts/figS2_data.py, figS2_gp502_extract.py
+Fig. S3	scripts/figS3_selection.py	FigS3_dnngp	hyperparameter selection; builder sits in scripts/ (not scripts/figbuild/)
+Fig. S4	scripts/figbuild/figS4_coverage.py	FigS4_coverage	data: scripts/figS4_data.py
+Fig. S5	scripts/figbuild/figS4_criteria.py	FigS5_criteria	builder keeps an earlier figS4 file name; outputs Fig. S5
+Fig. S6	scripts/figbuild/figS6_bc.py; figS6_de.py; figS6_compose.py	FigS6_crossspecies	
